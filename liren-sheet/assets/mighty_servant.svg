@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bgMS" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#221933"/>
+      <stop offset="65%" stop-color="#110e19"/>
+      <stop offset="100%" stop-color="#060509"/>
+    </radialGradient>
+    <linearGradient id="darkMetal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e4663"/>
+      <stop offset="50%" stop-color="#231f2e"/>
+      <stop offset="100%" stop-color="#0f0d14"/>
+    </linearGradient>
+    <linearGradient id="brassMS" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae0a8"/>
+      <stop offset="55%" stop-color="#b67d32"/>
+      <stop offset="100%" stop-color="#5a3811"/>
+    </linearGradient>
+    <filter id="glowMS" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgMS)"/>
+  <!-- Heavy Shoulder Pauldrons & Torso -->
+  <path d="M135 190 L225 145 L375 145 L465 190 L440 285 L395 270 L375 375 L225 375 L205 270 L160 285 Z" fill="url(#darkMetal)" stroke="url(#brassMS)" stroke-width="6"/>
+  <!-- Cockpit Dome & Glowing Visor -->
+  <path d="M238 145 C238 85, 362 85, 362 145 Z" fill="#181523" stroke="url(#brassMS)" stroke-width="6"/>
+  <rect x="260" y="112" width="80" height="18" rx="6" fill="#38e8ff" filter="url(#glowMS)"/>
+  <!-- Chest Reactor -->
+  <circle cx="300" cy="235" r="42" fill="#110f1a" stroke="url(#brassMS)" stroke-width="6"/>
+  <circle cx="300" cy="235" r="24" fill="#b67cff" filter="url(#glowMS)"/>
+  <circle cx="300" cy="235" r="10" fill="#ffffff"/>
+  <!-- Left & Right Thunder Gauntlets -->
+  <rect x="92" y="265" width="76" height="125" rx="14" fill="url(#darkMetal)" stroke="url(#brassMS)" stroke-width="5"/>
+  <circle cx="130" cy="365" r="18" fill="#38e8ff" filter="url(#glowMS)" opacity="0.85"/>
+  <rect x="432" y="265" width="76" height="125" rx="14" fill="url(#darkMetal)" stroke="url(#brassMS)" stroke-width="5"/>
+  <circle cx="470" cy="365" r="18" fill="#38e8ff" filter="url(#glowMS)" opacity="0.85"/>
+  <!-- Hydraulic Legs -->
+  <rect x="215" y="375" width="66" height="135" rx="10" fill="url(#darkMetal)" stroke="url(#brassMS)" stroke-width="5"/>
+  <rect x="319" y="375" width="66" height="135" rx="10" fill="url(#darkMetal)" stroke="url(#brassMS)" stroke-width="5"/>
+  <text x="300" y="562" text-anchor="middle" fill="#d4a259" font-family="Georgia, serif" font-size="20" letter-spacing="2">МОГУТНІЙ СЛУГА ЛЕЙК-О</text>
+</svg>

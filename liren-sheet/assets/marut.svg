@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bgMR" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#2a2216"/>
+      <stop offset="65%" stop-color="#121016"/>
+      <stop offset="100%" stop-color="#060508"/>
+    </radialGradient>
+    <linearGradient id="goldMR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0b8"/>
+      <stop offset="50%" stop-color="#d4a259"/>
+      <stop offset="100%" stop-color="#6e4b1a"/>
+    </linearGradient>
+    <filter id="glowMR" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgMR)"/>
+  <!-- Sigil Cosmic Halo Wheel -->
+  <circle cx="300" cy="240" r="170" fill="none" stroke="url(#goldMR)" stroke-width="10" stroke-dasharray="18 10"/>
+  <circle cx="300" cy="240" r="142" fill="none" stroke="#38e8ff" stroke-opacity="0.45" stroke-width="3"/>
+  <!-- Inevitable Torso -->
+  <polygon points="185,180 415,180 370,380 230,380" fill="#23212c" stroke="url(#goldMR)" stroke-width="7"/>
+  <!-- Chest Law Tablet / Seal -->
+  <circle cx="300" cy="272" r="46" fill="#121118" stroke="url(#goldMR)" stroke-width="5"/>
+  <polygon points="300,236 332,272 300,308 268,272" fill="#ffe169" filter="url(#glowMR)"/>
+  <!-- Head & Mask -->
+  <polygon points="260,104 340,104 352,180 248,180" fill="#2d2938" stroke="url(#goldMR)" stroke-width="6"/>
+  <circle cx="280" cy="138" r="8" fill="#ffffff" filter="url(#glowMR)"/>
+  <circle cx="320" cy="138" r="8" fill="#ffffff" filter="url(#glowMR)"/>
+  <!-- Unerring Fists -->
+  <circle cx="132" cy="300" r="44" fill="#2d2938" stroke="url(#goldMR)" stroke-width="7"/>
+  <circle cx="132" cy="300" r="20" fill="#38e8ff" filter="url(#glowMR)"/>
+  <circle cx="468" cy="300" r="44" fill="#2d2938" stroke="url(#goldMR)" stroke-width="7"/>
+  <circle cx="468" cy="300" r="20" fill="#38e8ff" filter="url(#glowMR)"/>
+  <!-- Greaves -->
+  <rect x="232" y="380" width="54" height="125" rx="8" fill="#23212c" stroke="url(#goldMR)" stroke-width="5"/>
+  <rect x="314" y="380" width="54" height="125" rx="8" fill="#23212c" stroke="url(#goldMR)" stroke-width="5"/>
+  <text x="300" y="562" text-anchor="middle" fill="#ffe169" font-family="Georgia, serif" font-size="22" letter-spacing="3">МАРУТ (НЕМИНУЧІСТЬ)</text>
+</svg>
