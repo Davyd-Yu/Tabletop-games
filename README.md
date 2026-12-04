@@ -7,43 +7,43 @@
 ####**Бойовий лист**
 
 ![](screenshots/battle-list-1.png)
-![](/screenshots/battle-list-2.png)
-[](screenshots/battle-list-3.png)
+![](screenshots/battle-list-2.png)
+![](screenshots/battle-list-3.png)
 
 ####**Конструкти та сутності**
 
-[](screenshots/constructs-entities-1.png)
-[](screenshots/constructs-entities-2.png)
-[](screenshots/constructs-entities-3.png)
+![](screenshots/constructs-entities-1.png)
+![](screenshots/constructs-entities-2.png)
+![](screenshots/constructs-entities-3.png)
 
 ####**Риси та епічні дари**
 
-[](screenshots/traits-gifts.png)
+![](screenshots/traits-gifts.png)
 
 ####**7 підкласів**
 
-[](screenshots/subclesses.png)
+![](screenshots/subclesses.png)
 
 ####**Ультимативні артефакти**
 
-[](screenshots/ultimate-artifacts.png)
+![](screenshots/ultimate-artifacts.png)
 
 ####**Фантастичні машини**
 
-[](screenshots/fantastic-machines.png)
+![](screenshots/fantastic-machines.png)
 
 ####**Майстерня та інфузії**
 
-[](screenshots/workshop-infusions.png)
+![](screenshots/workshop-infusions.png)
 
 ####**Закляття та замовляння**
 
-[](screenshots/spells.chants.png)
+![](screenshots/spells.chants.png)
 
 ####**Амулет душ і раси**
 
-[](screenshots/soul-amulet.png)
+![](screenshots/soul-amulet.png)
 
-№№№№**Історія та кошмари**
+####**Історія та кошмари**
 
-[](screenshots/background-nightmares.png)
+![](screenshots/background-nightmares.png)
