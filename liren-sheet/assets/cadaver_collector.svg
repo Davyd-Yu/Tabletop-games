@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bgCC" cx="50%" cy="48%" r="70%">
+      <stop offset="0%" stop-color="#19282d"/>
+      <stop offset="65%" stop-color="#0f1217"/>
+      <stop offset="100%" stop-color="#060709"/>
+    </radialGradient>
+    <linearGradient id="steelCC" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#75848c"/>
+      <stop offset="50%" stop-color="#394147"/>
+      <stop offset="100%" stop-color="#181c20"/>
+    </linearGradient>
+    <filter id="necroCC" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgCC)"/>
+  <!-- Back Spikes -->
+  <polygon points="150,180 95,95 190,145" fill="#5e6970" stroke="#d4a259" stroke-width="3"/>
+  <polygon points="220,145 195,55 265,130" fill="#5e6970" stroke="#d4a259" stroke-width="3"/>
+  <polygon points="380,145 405,55 335,130" fill="#5e6970" stroke="#d4a259" stroke-width="3"/>
+  <polygon points="450,180 505,95 410,145" fill="#5e6970" stroke="#d4a259" stroke-width="3"/>
+  <!-- Hulking Construct Torso -->
+  <polygon points="165,165 435,165 390,375 210,375" fill="url(#steelCC)" stroke="#d4a259" stroke-width="6"/>
+  <!-- Necro-Galvanic Ribcage Core -->
+  <circle cx="300" cy="265" r="46" fill="#111618" stroke="#44e59b" stroke-width="4"/>
+  <circle cx="300" cy="265" r="24" fill="#44e59b" filter="url(#necroCC)"/>
+  <!-- Galvanic Lightning Arcs -->
+  <polyline points="120,235 160,255 140,290 190,310" fill="none" stroke="#38e8ff" stroke-width="4" filter="url(#necroCC)"/>
+  <polyline points="480,235 440,255 460,290 410,310" fill="none" stroke="#38e8ff" stroke-width="4" filter="url(#necroCC)"/>
+  <!-- Skull-Mask Head -->
+  <rect x="260" y="102" width="80" height="68" rx="14" fill="url(#steelCC)" stroke="#d4a259" stroke-width="5"/>
+  <circle cx="282" cy="132" r="8" fill="#44e59b" filter="url(#necroCC)"/>
+  <circle cx="318" cy="132" r="8" fill="#44e59b" filter="url(#necroCC)"/>
+  <!-- Heavy Limbs -->
+  <rect x="105" y="190" width="55" height="170" rx="10" fill="url(#steelCC)" stroke="#d4a259" stroke-width="5"/>
+  <rect x="440" y="190" width="55" height="170" rx="10" fill="url(#steelCC)" stroke="#d4a259" stroke-width="5"/>
+  <rect x="215" y="375" width="65" height="130" rx="8" fill="url(#steelCC)" stroke="#d4a259" stroke-width="5"/>
+  <rect x="320" y="375" width="65" height="130" rx="8" fill="url(#steelCC)" stroke="#d4a259" stroke-width="5"/>
+  <text x="300" y="562" text-anchor="middle" fill="#44e59b" font-family="Georgia, serif" font-size="22" letter-spacing="3">ЗБИРАЧ ТРУПІВ</text>
+</svg>

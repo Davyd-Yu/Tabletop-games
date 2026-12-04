@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bgOR" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#17243b"/>
+      <stop offset="65%" stop-color="#0d111d"/>
+      <stop offset="100%" stop-color="#05070c"/>
+    </radialGradient>
+    <linearGradient id="brassOR" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe7a6"/>
+      <stop offset="50%" stop-color="#c98e3b"/>
+      <stop offset="100%" stop-color="#623e13"/>
+    </linearGradient>
+    <filter id="glowOR" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgOR)"/>
+  <!-- Outer Compass & Armillary Rings -->
+  <circle cx="300" cy="285" r="195" fill="none" stroke="url(#brassOR)" stroke-width="8"/>
+  <circle cx="300" cy="285" r="175" fill="none" stroke="#38e8ff" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 8"/>
+  <ellipse cx="300" cy="285" rx="185" ry="72" transform="rotate(-28 300 285)" fill="none" stroke="url(#brassOR)" stroke-width="6"/>
+  <ellipse cx="300" cy="285" rx="185" ry="72" transform="rotate(28 300 285)" fill="none" stroke="url(#brassOR)" stroke-width="6"/>
+  <ellipse cx="300" cy="285" rx="72" ry="185" fill="none" stroke="url(#brassOR)" stroke-width="5"/>
+  <!-- Pedestal Stand -->
+  <path d="M275 480 L325 480 L345 512 L255 512 Z" fill="url(#brassOR)"/>
+  <!-- Central Multiverse Star & 6 Relics -->
+  <circle cx="300" cy="285" r="38" fill="#ffe169" filter="url(#glowOR)"/>
+  <circle cx="300" cy="285" r="18" fill="#ffffff"/>
+  <g filter="url(#glowOR)">
+    <circle cx="300" cy="110" r="13" fill="#38e8ff"/>
+    <circle cx="452" cy="198" r="13" fill="#ff4b6e"/>
+    <circle cx="452" cy="372" r="13" fill="#44e59b"/>
+    <circle cx="300" cy="460" r="13" fill="#b67cff"/>
+    <circle cx="148" cy="372" r="13" fill="#ff9e3d"/>
+    <circle cx="148" cy="198" r="13" fill="#70f3ff"/>
+  </g>
+  <text x="300" y="562" text-anchor="middle" fill="#38e8ff" font-family="Georgia, serif" font-size="21" letter-spacing="2">ОРРЕРІЙ МАНДРІВНИКА</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bgIG" cx="50%" cy="48%" r="70%">
+      <stop offset="0%" stop-color="#192e22"/>
+      <stop offset="65%" stop-color="#101218"/>
+      <stop offset="100%" stop-color="#06070a"/>
+    </radialGradient>
+    <linearGradient id="goldIG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0a6"/>
+      <stop offset="50%" stop-color="#d49e38"/>
+      <stop offset="100%" stop-color="#694613"/>
+    </linearGradient>
+    <filter id="glowIG" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bgIG)"/>
+  <!-- Swirling Magic Vapor -->
+  <path d="M235 235 C185 160, 270 120, 255 68 C310 108, 365 108, 375 170 C395 215, 345 240, 315 245" fill="none" stroke="#44e59b" stroke-width="14" stroke-linecap="round" filter="url(#glowIG)" opacity="0.75"/>
+  <circle cx="255" cy="148" r="10" fill="#ffe169" filter="url(#glowIG)"/>
+  <circle cx="342" cy="132" r="8" fill="#b67cff" filter="url(#glowIG)"/>
+  <!-- Cauldron Feet -->
+  <path d="M195 430 L175 495 L205 495 L225 445 Z" fill="url(#goldIG)"/>
+  <path d="M405 430 L425 495 L395 495 L375 445 Z" fill="url(#goldIG)"/>
+  <rect x="285" y="450" width="30" height="50" rx="6" fill="url(#goldIG)"/>
+  <!-- Cauldron Body (Dual Gold/Iron) -->
+  <path d="M140 245 C120 385, 195 460, 300 460 C405 460, 480 385, 460 245 Z" fill="#1e1c24" stroke="url(#goldIG)" stroke-width="8"/>
+  <ellipse cx="300" cy="245" rx="162" ry="34" fill="#162b21" stroke="url(#goldIG)" stroke-width="7"/>
+  <ellipse cx="300" cy="248" rx="135" ry="21" fill="#44e59b" filter="url(#glowIG)" opacity="0.9"/>
+  <!-- Witchlight Medallions on Side -->
+  <circle cx="220" cy="340" r="20" fill="none" stroke="url(#goldIG)" stroke-width="4"/>
+  <circle cx="300" cy="355" r="26" fill="#44e59b" fill-opacity="0.25" stroke="url(#goldIG)" stroke-width="5"/>
+  <circle cx="380" cy="340" r="20" fill="none" stroke="url(#goldIG)" stroke-width="4"/>
+  <text x="300" y="562" text-anchor="middle" fill="#ffe169" font-family="Georgia, serif" font-size="22" letter-spacing="3">КАЗАН ІҐҐВІЛВ</text>
+</svg>

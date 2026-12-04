@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Лірен Скайглас — Лист Персонажа 30 Рівня | D&D 5e / Epic Legacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero-header">
+    <!-- Animated Background Steampunk Gears -->
+    <svg class="hero-gear-bg" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="34" fill="none" stroke="#d4a259" stroke-width="10" stroke-dasharray="10 6"/>
+      <circle cx="50" cy="50" r="18" fill="none" stroke="#38e8ff" stroke-width="4"/>
+    </svg>
+    <svg class="hero-gear-bg-2" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="50" r="32" fill="none" stroke="#d4a259" stroke-width="12" stroke-dasharray="8 7"/>
+      <circle cx="50" cy="50" r="14" fill="none" stroke="#d4a259" stroke-width="3"/>
+    </svg>
+
+    <div class="hero-inner">
+      <div class="portrait-frame">
+        <img src="assets/liren_portrait.jpg" alt="Лірен Скайглас" />
+        <span class="level-crown">РІВ. 30</span>
+      </div>
+
+      <div class="hero-title-block">
+        <h1>Лірен Скайглас</h1>
+        <div class="hero-subtitle">
+          Легконогий Напіврослик (із гном'ячою кров'ю) • Винахідник 20 / Арканік 10 (Усі 7 Спеціалізацій)
+        </div>
+        <div class="hero-badges">
+          <span class="badge">КД 18 / 22+ (Мех)</span>
+          <span class="badge crimson">ХП 92 (Травма ½ ХП)</span>
+          <span class="badge arcane">Сл. Заклять 26 • Атака +18</span>
+          <span class="badge emerald">Талант: +8d6 шкоди до всього</span>
+          <span class="badge violet" id="heroAmuletHolderBadge">Амулет Душ: на Лірені</span>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+          <button class="btn emerald" id="shortRestBtn" title="Відновлює короткі заряди">☕ Короткий відп.</button>
+          <button class="btn arcane" id="longRestBtn" title="Повні ХП, комірки та всі заряди">🌙 Довгий відп.</button>
+        </div>
+        <div style="display:flex; gap:6px; flex-wrap:wrap; justify-content:flex-end;">
+          <button class="quick-search-btn" id="openSearchModalBtn" title="Ctrl+K">🔍 Пошук (Ctrl+K)</button>
+          <button class="dice-toggle-btn" id="toggleDiceBtn">🎲 Кубики (+8d6)</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="nav-bar" aria-label="Розділи листа персонажа">
+    <div class="nav-inner">
+      <button class="nav-tab active" data-tab="overview">⚙️ Бойовий Лист</button>
+      <button class="nav-tab" data-tab="entities">🤖 Конструкти та Сутності</button>
+      <button class="nav-tab" data-tab="feats">🏆 Риси та Епічні Дари</button>
+      <button class="nav-tab" data-tab="subclasses">🔱 7 Підкласів (1–30)</button>
+      <button class="nav-tab" data-tab="artifacts">🏛️ Ультимативні Артефакти</button>
+      <button class="nav-tab" data-tab="machines">⚡ Фантастичні Машини</button>
+      <button class="nav-tab" data-tab="crafting">🛠️ Майстерня та Інфузії</button>
+      <button class="nav-tab" data-tab="spells">✨ Закляття (0–9)</button>
+      <button class="nav-tab" data-tab="amulet">💎 Амулет Душ і Раси</button>
+      <button class="nav-tab" data-tab="lore">📜 Історія та Кошмари</button>
+    </div>
+  </nav>
+
+  <main class="main-container">
+    <!-- TAB 1: OVERVIEW -->
+    <section id="tab-overview" class="tab-section active">
+      <div class="grid-overview">
+        <!-- Left Column -->
+        <div class="col-left">
+          <div class="card mb-2">
+            <h2 class="card-title">
+              <span>Характеристики</span>
+              <span class="badge">БМ +8</span>
+            </h2>
+            <div class="abilities-grid" id="abilitiesGrid"></div>
+            <p class="small muted mb-1">Натисніть на характеристику для швидкого кидка d20.</p>
+          </div>
+
+          <div class="card mb-2">
+            <h2 class="card-title"><span>Рятунки</span><span class="small muted">Душа Винаходу +6</span></h2>
+            <div class="stat-list" id="savesList"></div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title"><span>Навички та Інструменти</span></h2>
+            <div class="stat-list" id="skillsList"></div>
+          </div>
+        </div>
+
+        <!-- Center Column -->
+        <div class="col-center">
+          <div class="card mb-2">
+            <h2 class="card-title"><span>Бойові Показники</span><span class="badge arcane">Ініціатива +14 (Пильний)</span></h2>
+            <div class="combat-top">
+              <div class="metric-tile">
+                <div class="metric-val">18</div>
+                <div class="metric-label">Базовий КД</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-val">22–26</div>
+                <div class="metric-label">У Мех/Колосі</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-val">25 фт</div>
+                <div class="metric-label">Швидкість (90 фт політ)</div>
+              </div>
+              <div class="metric-tile">
+                <div class="metric-val">+8d6</div>
+                <div class="metric-label">Талант Лірена</div>
+              </div>
+            </div>
+
+            <div class="hp-tracker" id="hpTracker"></div>
+
+            <div class="attack-card" style="border-color: rgba(255,75,110,0.45); background: rgba(255,75,110,0.06);">
+              <div class="attack-header">
+                <span class="attack-name">⚠️ Травма: Низький Запас Здоров'я</span>
+                <span class="badge crimson">×0.5 до всього ХП</span>
+              </div>
+              <div class="small">
+                Лірен отримує у 2 рази менше ХП від статури, рівнів та предметів. На 30-му рівні базово: <strong>92 ХП</strong>. Зовнішні хіти конструктів (Слуга Лейк-о — 310 ХП, Колос — 550 ХП) не ріжуться.
+              </div>
+            </div>
+
+            <div class="attack-card" style="border-color: rgba(68,229,155,0.45); background: rgba(68,229,155,0.06);">
+              <div class="attack-header">
+                <span class="attack-name">⚡ Талант Винахідника (+8d6 до будь-якої шкоди)</span>
+                <button class="attack-roll-btn" onclick="rollCustomFormula('8d6', 'Талант Лірена (бонус шкоди)')">Кинути +8d6</button>
+              </div>
+              <div class="small">
+                Формула: <code>1d6 + floor(рівень / 4)d6</code>. Додається до кожної атаки, закляття, бомби, турелі чи конструкта!
+              </div>
+            </div>
+          </div>
+
+          <div class="card mb-2">
+            <h2 class="card-title"><span>Активні Здібності Класу</span><span class="small muted">Клік — використання заряду</span></h2>
+            <div id="activatableAbilitiesList"></div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title"><span>Атаки та Фірмова Зброя</span><span class="small muted">Клік — кидок з +8d6</span></h2>
+            <div id="attacksList"></div>
+          </div>
+        </div>
+
+        <!-- Right Column -->
+        <div class="col-right">
+          <div class="card mb-2">
+            <h2 class="card-title"><span>Скляна Пушка (Сигнатурна)</span></h2>
+            <img src="assets/glass_cannon.svg" alt="Скляна пушка" style="width:100%; border-radius:8px; border:1px solid rgba(212,162,89,0.35); margin-bottom:10px;" />
+            <p class="small">
+              Арканний пристрій зі сталевої латуні, кришталевих лінз і капсул вибухового пилу. <strong>+18 до влучання</strong>, дальність 120/360 фт, +1d8 до заклять Артилериста + <strong>+8d6</strong> Таланту!
+            </p>
+          </div>
+
+          <div class="card mb-2">
+            <h2 class="card-title"><span>Ключові Риси та Особливості</span></h2>
+            <div id="coreTraitsList"></div>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title"><span>Прогресія 1–30 Рівня</span></h2>
+            <div id="progressionSummary"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB: ENTITIES & STATBLOCKS -->
+    <section id="tab-entities" class="tab-section">
+      <div class="card mb-2">
+        <h2 class="card-title"><span>Повні Статблоки Конструктів, Створінь і Облогових Сутностей</span><span class="badge arcane">9 Бойових Одиниць</span></h2>
+        <p class="small muted">
+          Кожна сутність має незалежний трекер ХП, характеристики та клікабельні дії. Для <strong>Гомункула-Слуги</strong> ви можете активувати <strong>Амулет Душ як Ядро</strong> — тоді всі поглинуті расові здібності перейдуть від Лірена до Гомункула!
+        </p>
+      </div>
+      <div class="filter-bar">
+        <input type="text" class="search-input" id="entitySearch" placeholder="Пошук сутності (напр. Гомункул, Марут, Колос, Гармата)..." />
+      </div>
+      <div class="grid-auto" id="entitiesGrid"></div>
+    </section>
+
+    <!-- TAB: FEATS & EPIC BOONS -->
+    <section id="tab-feats" class="tab-section">
+      <div class="card mb-2">
+        <h2 class="card-title"><span>Риси (кожні 4 рівні), Дар D&D 2024 та Епічні Риси Спадщини (1–30)</span><span class="badge violet">8 Рис Активовано</span></h2>
+        <p class="small muted">
+          Підібрані для синергії Скляної пушки, концентрації, ініціативи та епічного винахідництва: стандартні риси (4, 8, 12, 16 рівні), <strong>Epic Boon D&D 2024</strong> (19 рівень) та <strong>Epic Feats з Epic Legacy</strong> (21, 25, 29 рівні).
+        </p>
+      </div>
+      <div class="grid-auto" id="featsGrid"></div>
+    </section>
+
+    <!-- TAB: ALL 7 SUBCLASSES -->
+    <section id="tab-subclasses" class="tab-section">
+      <div class="filter-bar">
+        <input type="text" class="search-input" id="subclassSearch" placeholder="Пошук здібності серед усіх 7 підкласів..." />
+        <div class="pill-filters" id="subclassLevelFilter">
+          <button class="pill-btn active" data-level="all">Усі рівні</button>
+          <button class="pill-btn" data-level="3">3 рів.</button>
+          <button class="pill-btn" data-level="5">5 рів.</button>
+          <button class="pill-btn" data-level="9">9 рів.</button>
+          <button class="pill-btn" data-level="15">15 рів.</button>
+          <button class="pill-btn" data-level="26">26 рів. (Епік)</button>
+        </div>
+      </div>
+      <div class="subclass-switcher" id="subclassSwitcher"></div>
+      <div id="subclassDetail"></div>
+    </section>
+
+    <!-- TAB: ULTIMATE ARTIFACTS -->
+    <section id="tab-artifacts" class="tab-section">
+      <div class="filter-bar">
+        <input type="text" class="search-input" id="artifactSearch" placeholder="Пошук артефакту, конструкта або здібності..." />
+        <div class="pill-filters" id="artifactTypeFilter">
+          <button class="pill-btn active" data-type="all">Усі</button>
+          <button class="pill-btn" data-type="Артефакт">Артефакти</button>
+          <button class="pill-btn" data-type="Конструкт">Конструкти</button>
+          <button class="pill-btn" data-type="Реліквія">Особисті реліквії</button>
+        </div>
+      </div>
+      <div class="grid-auto" id="artifactsGrid"></div>
+    </section>
+
+    <!-- TAB: FANTASTIC MACHINES -->
+    <section id="tab-machines" class="tab-section">
+      <div class="card mb-2">
+        <h2 class="card-title"><span>Фантастичні Машини Арканіка (Epic Legacy, 22–30 рівні)</span><span class="badge arcane">Імунітет до не-Епічного Anti-Magic</span></h2>
+        <p class="small muted">
+          На 30-му рівні Лірен може утримувати до <strong>5 активних Фантастичних Машин</strong> одночасно (Трифузійна Гіга-Бомба не займає ліміт). Усі машини можна активно використовувати кнопкою нижче.
+        </p>
+      </div>
+      <div class="filter-bar">
+        <input type="text" class="search-input" id="machineSearch" placeholder="Пошук машини..." />
+        <div class="pill-filters" id="machineCategoryFilter">
+          <button class="pill-btn active" data-cat="all">Усі машини</button>
+          <button class="pill-btn" data-cat="Бій">Бій та Зброя</button>
+          <button class="pill-btn" data-cat="Захист">Броня та Посилення</button>
+          <button class="pill-btn" data-cat="Магія">Магія та Аналіз</button>
+        </div>
+      </div>
+      <div class="grid-auto" id="machinesGrid"></div>
+    </section>
+
+    <!-- TAB: CRAFTING & INFUSIONS -->
+    <section id="tab-crafting" class="tab-section">
+      <div class="grid-2 mb-2">
+        <div class="card">
+          <h2 class="card-title"><span>Інтерактивна Майстерня Крафту</span><span class="badge">Швидкий Ремісник (28 рів.)</span></h2>
+          <div class="mb-2">
+            <div class="pill-filters mt-1" id="craftModePills">
+              <button class="pill-btn active" data-craft="elixir">🧪 Еліксири Алхіміка</button>
+              <button class="pill-btn" data-craft="bomb">💣 Заряди Фрагтолога</button>
+              <button class="pill-btn" data-craft="machine">⚙️ Фантастична Машина</button>
+              <button class="pill-btn" data-craft="expedient">⏱️ Прискорений Крафт (Сл. 30+)</button>
+            </div>
+          </div>
+          <div id="craftPanel"></div>
+          <div class="mt-2">
+            <h3 class="small" style="color:var(--brass-bright); margin-bottom:6px;">Створені предмети в поясі (готові до використання):</h3>
+            <div id="craftedBeltList"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">
+            <span>Журнал Винаходів та Бойових Подій</span>
+            <button class="btn crimson" id="clearCraftLogBtn">Очистити</button>
+          </h2>
+          <div class="craft-log" id="craftLog"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title"><span>Інфузії Винахідника та Аркатехнологічні Покращення</span><span class="badge arcane">До 6 активних (+5 у Магічних)</span></h2>
+        <div class="filter-bar">
+          <input type="text" class="search-input" id="infusionSearch" placeholder="Пошук інфузії..." />
+        </div>
+        <div class="grid-auto" id="infusionsGrid"></div>
+      </div>
+    </section>
+
+    <!-- TAB: SPELLS -->
+    <section id="tab-spells" class="tab-section">
+      <div class="card mb-2">
+        <h2 class="card-title">
+          <span>Магічні Комірки (Рівень 30 • Винахідник + Арканік + Рекомбобулятрон)</span>
+          <button class="btn emerald" id="restoreAllSlotsBtn">🌙 Довгий Відпочинок</button>
+        </h2>
+        <p class="small muted mb-2">Натискайте «Створити Закляття» на картці, щоб автоматично списати комірку відповідного кола та кинути кубики шкоди/ефекту.</p>
+        <div class="slots-grid" id="spellSlotsGrid"></div>
+      </div>
+
+      <div class="filter-bar">
+        <input type="text" class="search-input" id="spellSearch" placeholder="Пошук закляття українською або англійською..." />
+        <div class="pill-filters" id="spellLevelFilter">
+          <button class="pill-btn active" data-slevel="all">Усі</button>
+          <button class="pill-btn" data-slevel="0">Замовляння</button>
+          <button class="pill-btn" data-slevel="1">1</button>
+          <button class="pill-btn" data-slevel="2">2</button>
+          <button class="pill-btn" data-slevel="3">3</button>
+          <button class="pill-btn" data-slevel="4">4</button>
+          <button class="pill-btn" data-slevel="5">5</button>
+          <button class="pill-btn" data-slevel="6">6</button>
+          <button class="pill-btn" data-slevel="7">7</button>
+          <button class="pill-btn" data-slevel="8">8</button>
+          <button class="pill-btn" data-slevel="9">9</button>
+        </div>
+      </div>
+      <div class="grid-auto" id="spellsGrid"></div>
+    </section>
+
+    <!-- TAB: SOUL AMULET & RACES -->
+    <section id="tab-amulet" class="tab-section">
+      <div class="card mb-2">
+        <div class="amulet-banner">
+          <img class="amulet-img" src="assets/soul_amulet.svg" alt="Родинний Амулет Душ" />
+          <div>
+            <h2 class="card-title"><span>Родинний Амулет Душ</span><span class="badge violet" id="amuletCounterBadge">0 / 32 душ</span></h2>
+            <p class="small">
+              Усипаний десятками самоцвітів усіх кольорів. Щоразу, коли Лірен особисто вбиває представника нової раси, один із каменів спалахує, поглинаючи її душу.
+            </p>
+            <div class="hp-bar-wrap" style="height: 14px; margin: 10px 0;">
+              <div class="hp-bar-fill" id="amuletProgressBar" style="width: 0%; background: linear-gradient(90deg, #b67cff, #38e8ff, #44e59b);"></div>
+            </div>
+            <p class="small muted" id="amuletRewardStatus"></p>
+            <div class="hp-controls mt-1">
+              <button class="btn emerald" id="collectAllRacesBtn">✨ Заповнити всі камені</button>
+              <button class="btn crimson" id="resetRacesBtn">Скинути до базових</button>
+              <button class="btn arcane" id="toggleHomunculusCoreBtn">🤖 Вставити Амулет як Ядро в Гомункула</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <input type="text" class="search-input" id="raceSearch" placeholder="Пошук раси або здібності..." />
+        <div class="pill-filters" id="raceStatusFilter">
+          <button class="pill-btn active" data-rfilter="all">Усі раси</button>
+          <button class="pill-btn" data-rfilter="collected">Поглинуті</button>
+          <button class="pill-btn" data-rfilter="uncollected">Ще не поглинуті</button>
+        </div>
+      </div>
+      <div class="gem-grid" id="racesGrid"></div>
+    </section>
+
+    <!-- TAB: LORE & NIGHTMARES -->
+    <section id="tab-lore" class="tab-section">
+      <div class="grid-2">
+        <div class="card">
+          <h2 class="card-title"><span>Хроніка Лірена Скайгласа</span><span class="badge">Сталеварія → Безмежжя</span></h2>
+          <div class="lore-quote mb-2">
+            «Я хотів створити красу, що здатна захистити світ. Натомість за одну ніч Сталеварія перетворилася на попіл, а мій витвір досі крокує десь у пітьмі...»
+          </div>
+          <p class="small">
+            <strong>Походження:</strong> Легконогий піврослик із домішкою гном'ячої крові, від якої успадкував шалену пристрасть до шестерень, кристалів та алхімічної вибухівки. Його талант розквітнув у гном'ячому місті-кузні <strong>Сталеварія</strong>.
+          </p>
+          <p class="small">
+            <strong>Трагедія Сталеварії:</strong> Під час фінального запуску прототипу автономного конструкта-обладунка стався ланцюговий арканний пробій. Лабораторія вибухнула, місто зникло у полум'ї до світанку. Вижив лише Лірен — із покаліченим тілом (½ ХП) та розумом, надтріснутим провиною.
+          </p>
+          <p class="small">
+            <strong>Таємна мета:</strong> Попри образ веселого піротехніка-винахідника, Лірен таємно полює на свого вцілілого конструкта-обладунка, щоб остаточно знищити власний гріх.
+          </p>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title"><span>Психологія, Безумство та Кошмари</span><span class="badge crimson">Штрафи й Риси</span></h2>
+          <div id="loreTraitsContainer"></div>
+          <div class="card mt-2" style="background: rgba(10,9,14,0.7);">
+            <h3 class="small" style="color: var(--brass-bright); margin-bottom: 6px;">Особистісні якості (з листа):</h3>
+            <ul class="small" style="padding-left: 18px; margin: 0;">
+              <li><strong>Риси характеру:</strong> Ви вкрай обережні, завжди в очікуванні монстрів та інших небезпек.</li>
+              <li><strong>Ідеали:</strong> Чи зможете ви вкрасти торбу сплячого гіганта? Звісно, зможете!</li>
+              <li><strong>Прив'язаності:</strong> Ви носите із собою родинну реліквію (Амулет Душ), з якою ніколи не розлучаєтесь.</li>
+              <li><strong>Слабкості:</strong> Ви завжди суєте свого носа не в свої справи.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Stack -->
+  <div class="toast-stack" id="toastStack"></div>
+
+  <!-- Dice Roller Drawer -->
+  <aside class="dice-drawer" id="diceDrawer" aria-label="Кубики Лірена">
+    <div class="card-title" style="margin-bottom: 8px;">
+      <span>🎲 Дайс-Машина Лірена</span>
+      <button class="btn" id="closeDiceBtn" style="padding: 2px 8px;">✕</button>
+    </div>
+    <label class="small" style="display:flex; align-items:center; gap:8px; cursor:pointer; margin-bottom:8px;">
+      <input type="checkbox" id="talentToggle" checked />
+      <span>Автоматично додавати <strong>+8d6</strong> (Талант шкоди)</span>
+    </label>
+    <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:8px;">
+      <button class="btn" onclick="rollCustomFormula('1d20+18', 'Атака закляттям / Пушкою')">d20+18</button>
+      <button class="btn" onclick="rollCustomFormula('1d20+14', 'Ініціатива (Пильний)')">Ініціатива</button>
+      <button class="btn arcane" onclick="rollAttackDamage('3d8+10', 'Скляна пушка (вибухова)')">Пушка</button>
+      <button class="btn crimson" onclick="rollAttackDamage('4d12+10', 'Кулак Слуги Лейк-о')">Лейк-о</button>
+    </div>
+    <div style="display:flex; gap:6px;">
+      <input type="text" class="input-sm" id="customDiceInput" placeholder="Напр. 2d10+8" style="flex:1;" />
+      <button class="btn arcane" id="rollCustomBtn">Кинути</button>
+    </div>
+    <div class="dice-result-box" id="diceResultBox">
+      <div class="small muted">Натисніть на будь-яку атаку, рятунок або кнопку «Використати» для кидка.</div>
+    </div>
+    <div class="dice-history-list" id="diceHistoryList"></div>
+  </aside>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop" id="searchModal">
+    <div class="modal-panel">
+      <div class="card-title" style="margin-bottom: 10px;">
+        <span>🔍 Глобальний Пошук по Арсеналу Лірена</span>
+        <button class="btn" id="closeSearchModalBtn">Esc</button>
+      </div>
+      <input type="text" class="search-input" id="globalSearchInput" placeholder="Введіть назву риси, конструкта, підкласу, артефакта, машини, закляття або раси..." />
+      <div class="modal-results" id="globalSearchResults"></div>
+    </div>
+  </div>
+
+  <script src="icons.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
