@@ -1,0 +1,538 @@
+{
+  "name": "Веспер Тул Майстер Аркатеху (Vesper Thul)",
+  "epicTitle": "Великий Архітектор Веж Тул",
+  "playerName": "Гравець",
+  "alignment": "Хаотично-добрий (Chaotic Good)",
+  "notes": "Рівень 30 Арканік (Archanic) за правилами Campaign Codex (ст. 125–131): Картограф [2024 Forge of the Artificer] + Сталевий Захисник, Фантастичні машини, слоти 6–9 кола!",
+  "targetStartLevel": 30,
+  "tierRuleId": "trinity_2024",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "avg",
+  "initMode": "d20",
+  "sheetTheme": "astral_weave",
+  "classStyleId": "artificer",
+  "raceId": "rock_gnome",
+  "backgroundId": "artisan",
+  "originFeatId": "crafter_2024",
+  "extraHumanFeatId": "",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 10,
+    "dex": 14,
+    "con": 15,
+    "int": 15,
+    "wis": 12,
+    "cha": 10
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "int",
+  "originAsiPlus1A": "con",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "perception",
+    "athletics"
+  ],
+  "expertiseSkills": [
+    "arcana",
+    "investigation"
+  ],
+  "levels": [
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "Картограф (Cartographer) [Forge of the Artificer]",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "int"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "war_caster_2024",
+        "featStat": "int"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "con"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "con",
+        "stat2": "con"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "boon_dimensional_travel",
+        "featStat": "int"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "int"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_artifact_affinity",
+        "featStat": "int"
+      },
+      "epicSaveProf": "wis",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "int"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "int"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_alchemaestro",
+        "featStat": "int"
+      },
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": "Картограф (Cartographer) [Forge of the Artificer]"
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "con"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "con"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_mystic_sage",
+        "featStat": "int"
+      },
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "1",
+      "itemType": "magic",
+      "itemId": "fm_mechanized_battle_mail",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "2",
+      "itemType": "magic",
+      "itemId": "fm_war_matrix",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "3",
+      "itemType": "magic",
+      "itemId": "fm_arcatech_rifle",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "4",
+      "itemType": "magic",
+      "itemId": "fm_transmobile_siege",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "5",
+      "itemType": "magic",
+      "itemId": "fm_polyscope",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "6",
+      "itemType": "magic",
+      "itemId": "relic_forge_creation",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "7",
+      "itemType": "magic",
+      "itemId": "all_purpose_tool_2",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "8",
+      "itemType": "armor",
+      "itemId": "half_plate",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    }
+  ],
+  "spellsKnown": [
+    "fire_bolt",
+    "guidance",
+    "absorb_elements",
+    "sanctuary",
+    "web",
+    "fly",
+    "revivify",
+    "animate_objects",
+    "greater_restoration",
+    "epic_antimagic_ray",
+    "epic_genesis",
+    "epic_spell_sequencer",
+    "epic_translocation"
+  ],
+  "customSpells": []
+}

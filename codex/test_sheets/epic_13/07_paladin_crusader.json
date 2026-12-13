@@ -1,0 +1,499 @@
+{
+  "name": "Ауреліан Сяючий Хрестоносець (Aurelian Crusader)",
+  "epicTitle": "Меч Клятви Наглядача",
+  "playerName": "Гравець",
+  "alignment": "Хаотично-добрий (Chaotic Good)",
+  "notes": "Рівень 30 Хрестоносець (Crusader): Клятва наглядача [Epic Legacy CC] + Клятва помсти [BG3], повна прогресія 6–9 кола (4/3/3/3/2/2/2/1/1)!",
+  "targetStartLevel": 30,
+  "tierRuleId": "trinity_2024",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "avg",
+  "initMode": "d20",
+  "sheetTheme": "obsidian_gold",
+  "classStyleId": "paladin",
+  "raceId": "dragonborn",
+  "backgroundId": "noble",
+  "originFeatId": "alert_2024",
+  "extraHumanFeatId": "",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 15,
+    "dex": 10,
+    "con": 14,
+    "int": 8,
+    "wis": 10,
+    "cha": 15
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "cha",
+  "originAsiPlus1A": "str",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "perception",
+    "athletics"
+  ],
+  "expertiseSkills": [],
+  "levels": [
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "defense",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "Клятва наглядача (Oath of the Warden) [Epic Legacy CC]",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "gwm_2024",
+        "featStat": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "str"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "str"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "boon_irresistible_offense",
+        "featStat": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_cavalry_master",
+        "featStat": "cha"
+      },
+      "epicSaveProf": "con",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_force_of_will",
+        "featStat": "cha"
+      },
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": "Клятва наглядача (Oath of the Warden) [Epic Legacy CC]"
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "str"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "str"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_paragon",
+        "featStat": "cha"
+      },
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "paladin",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "1",
+      "itemType": "magic",
+      "itemId": "holy_avenger",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "2",
+      "itemType": "armor",
+      "itemId": "plate",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    },
+    {
+      "uid": "3",
+      "itemType": "magic",
+      "itemId": "relic_sin_all_father",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "4",
+      "itemType": "magic",
+      "itemId": "relic_peacemaker",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    }
+  ],
+  "spellsKnown": [
+    "bless",
+    "divine_smite_spell",
+    "find_steed",
+    "aid",
+    "revivify",
+    "death_ward",
+    "find_greater_steed",
+    "destructive_wave",
+    "heroes_feast"
+  ],
+  "customSpells": []
+}

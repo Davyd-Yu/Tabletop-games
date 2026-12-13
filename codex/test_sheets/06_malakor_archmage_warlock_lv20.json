@@ -1,0 +1,263 @@
+{
+  "name": "Малакор Вічний (Malakor the Eternal)",
+  "playerName": "Гравець",
+  "alignment": "Законослухняно-злий (Lawful Evil)",
+  "notes": "Створено за Кодексом Триєдності (без вимог мультикласування, вільна магія BG3).",
+  "targetStartLevel": 20,
+  "tierRuleId": "bg3_epic",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "avg",
+  "initMode": "d20",
+  "raceId": "shadar_kai",
+  "backgroundId": "acolyte",
+  "originFeatId": "lucky_2024",
+  "extraHumanFeatId": "",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 8,
+    "dex": 14,
+    "con": 14,
+    "int": 15,
+    "wis": 10,
+    "cha": 13
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "int",
+  "originAsiPlus1A": "con",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "arcana",
+    "perception"
+  ],
+  "expertiseSkills": [],
+  "levels": [
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 5,
+      "subclass": "Магія хронургії (Chronurgy Magic) [EGtW]",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "int"
+      }
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "con"
+      }
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "war_caster_2024",
+        "featStat": "cha"
+      }
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "alert_2014"
+      }
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "hpRoll": 5,
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "warlock",
+      "edition": "r2024",
+      "hpMode": "avg"
+    },
+    {
+      "classId": "warlock",
+      "edition": "r2024",
+      "hpMode": "avg"
+    },
+    {
+      "classId": "warlock",
+      "edition": "bg3",
+      "hpMode": "avg",
+      "subclass": "Великий Древній (The Great Old One)"
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "c6-1",
+      "itemType": "magic",
+      "itemId": "tome_clear_thought",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "c6-2",
+      "itemType": "magic",
+      "itemId": "robe_of_the_archmagi",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c6-3",
+      "itemType": "magic",
+      "itemId": "markoheshkir",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c6-4",
+      "itemType": "magic",
+      "itemId": "staff_of_power",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c6-5",
+      "itemType": "gear",
+      "itemId": "spellbook",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    }
+  ],
+  "spellsKnown": [
+    "eldritch_blast",
+    "mind_sliver",
+    "shield",
+    "find_familiar",
+    "misty_step",
+    "counterspell",
+    "haste",
+    "wall_of_force",
+    "conjure_elemental",
+    "chain_lightning",
+    "simulacrum",
+    "wish",
+    "foresight"
+  ],
+  "customSpells": []
+}

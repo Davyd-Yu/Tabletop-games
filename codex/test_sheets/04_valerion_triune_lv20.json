@@ -1,0 +1,249 @@
+{
+  "name": "Валеріон Арканум (Valerion Arcanum)",
+  "playerName": "Гравець",
+  "alignment": "Нейтральний (True Neutral)",
+  "notes": "Створено за Кодексом Триєдності (без вимог мультикласування, вільна магія BG3).",
+  "targetStartLevel": 20,
+  "tierRuleId": "bg3_epic",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "avg",
+  "initMode": "d20",
+  "raceId": "githyanki",
+  "backgroundId": "soldier",
+  "originFeatId": "tough_2024",
+  "extraHumanFeatId": "",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 15,
+    "dex": 12,
+    "con": 14,
+    "int": 15,
+    "wis": 10,
+    "cha": 8
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "str",
+  "originAsiPlus1A": "int",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "arcana",
+    "perception"
+  ],
+  "expertiseSkills": [],
+  "levels": [
+    {
+      "classId": "fighter",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "fightingStyle": "defense"
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2014",
+      "hpMode": "avg"
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "great_weapon",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "Майстер бою (Battle Master) [PHB 2024]",
+      "asiChoice": null
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "gwm_2024",
+        "featStat": "str"
+      }
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "tough_2014"
+      }
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "str"
+      }
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": ""
+    },
+    {
+      "classId": "artificer",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "Бойовий коваль (Battle Smith) [Forge of the Artificer]"
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "Співець клинка (Bladesinger) [Heroes of Faerûn]",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "boon_combat_prowess",
+        "featStat": "str"
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "c4-1",
+      "itemType": "magic",
+      "itemId": "baldurans_giantslayer",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c4-2",
+      "itemType": "magic",
+      "itemId": "helldusk_armour",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c4-3",
+      "itemType": "magic",
+      "itemId": "amulet_planes",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c4-4",
+      "itemType": "magic",
+      "itemId": "ring_of_protection",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "c4-5",
+      "itemType": "gear",
+      "itemId": "elixir_cloud_giant",
+      "equipped": false,
+      "attuned": false,
+      "fromTier": false
+    }
+  ],
+  "spellsKnown": [
+    "booming_blade",
+    "shield",
+    "misty_step",
+    "haste",
+    "counterspell",
+    "fireball"
+  ],
+  "customSpells": []
+}

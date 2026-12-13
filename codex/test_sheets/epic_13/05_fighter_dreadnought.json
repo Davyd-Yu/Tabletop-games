@@ -1,0 +1,477 @@
+{
+  "name": "Тайтус Незламний Бастіон (Titus Unbroken)",
+  "epicTitle": "Командор Шести Стійок",
+  "playerName": "Гравець",
+  "alignment": "Хаотично-добрий (Chaotic Good)",
+  "notes": "Рівень 30 Дредноут (Dreadnought): Псі-воїн [2024] + Трійця Воїна (2014 + 2024), режим кидка ХП.",
+  "targetStartLevel": 30,
+  "tierRuleId": "trinity_2024",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "roll",
+  "initMode": "d20",
+  "sheetTheme": "crimson_shadow",
+  "classStyleId": "fighter",
+  "raceId": "human",
+  "backgroundId": "soldier",
+  "originFeatId": "savage_attacker_2024",
+  "extraHumanFeatId": "tough_2024",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 15,
+    "dex": 12,
+    "con": 15,
+    "int": 10,
+    "wis": 12,
+    "cha": 10
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "str",
+  "originAsiPlus1A": "con",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "perception",
+    "athletics"
+  ],
+  "expertiseSkills": [],
+  "levels": [
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "great_weapon",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "Псі-воїн (Psi Warrior) [PHB 2024]",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "str"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "gwm_2014",
+        "featStat": "str"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "con"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2024",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "con",
+        "stat2": "con"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "Майстер бою (Battle Master) [PHB]",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "r2014",
+      "hpMode": "roll",
+      "hpRoll": 8,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "str"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_impenetrable_bulwark",
+        "featStat": "str"
+      },
+      "epicSaveProf": "dex",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "str"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "str"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_lord_of_war",
+        "featStat": "str"
+      },
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": "Псі-воїн (Psi Warrior) [PHB 2024]"
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "con"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "con"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_relentless_warrior",
+        "featStat": "str"
+      },
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "fighter",
+      "edition": "epic",
+      "hpMode": "roll",
+      "hpRoll": 9,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "1",
+      "itemType": "magic",
+      "itemId": "relic_brand_cataclysm",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "2",
+      "itemType": "magic",
+      "itemId": "helldusk_armour",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "3",
+      "itemType": "magic",
+      "itemId": "belt_storm_giant",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    }
+  ],
+  "spellsKnown": [],
+  "customSpells": []
+}

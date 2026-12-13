@@ -1,0 +1,1349 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Валеріон Арканум (Valerion Arcanum) — Лист персонажа (Кодекс Триєдності)</title>
+  <style>
+    @page { size: A4; margin: 11mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: #1c1610;
+      background: #fffdf8;
+      margin: 0;
+      padding: 0;
+      font-size: 9.8pt;
+      line-height: 1.35;
+    }
+    .sheet-page { max-width: 190mm; margin: 0 auto; }
+    .print-bar {
+      background: #1d1726;
+      color: #f4d06f;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: sans-serif;
+      margin-bottom: 10px;
+    }
+    .print-bar button {
+      background: #d4af37;
+      color: #120d08;
+      border: none;
+      padding: 7px 14px;
+      font-weight: 700;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    @media print { .print-bar { display: none !important; } body { background: #fff; } }
+    .hdr {
+      display: grid;
+      grid-template-columns: 78px 1fr;
+      gap: 12px;
+      border-bottom: 2.5px solid #6b4c1e;
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      align-items: center;
+    }
+    .hdr-crest { width: 76px; height: 76px; }
+    .hdr h1 { margin: 0 0 3px; font-size: 17pt; color: #3a2408; }
+    .hdr-sub { font-size: 9pt; color: #4d3b27; }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-bottom: 9px; }
+    .box {
+      border: 1.4px solid #9d7b46;
+      border-radius: 6px;
+      padding: 7px 9px;
+      background: #fffaf0;
+      break-inside: avoid;
+      margin-bottom: 8px;
+    }
+    .box h2 {
+      margin: 0 0 5px;
+      font-size: 9.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #6b4c1e;
+      border-bottom: 1px solid #d6c096;
+      padding-bottom: 2px;
+    }
+    .stats-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-bottom: 9px; }
+    .stat-card {
+      border: 1.5px solid #6b4c1e;
+      border-radius: 6px;
+      text-align: center;
+      padding: 5px 4px;
+      background: #f9f2e2;
+    }
+    .stat-card .lbl { font-size: 8pt; font-weight: 700; color: #5b401b; }
+    .stat-card .mod { font-size: 14.5pt; font-weight: 700; color: #1c1610; }
+    .stat-card .scr { font-size: 9pt; color: #3a2b17; font-weight: 600; }
+    .stat-card .brk { font-size: 6.7pt; color: #6c5942; margin-top: 2px; line-height: 1.15; }
+    .combat-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 9px; }
+    .c-pill {
+      border: 1.5px solid #8c6a35;
+      border-radius: 6px;
+      padding: 5px;
+      text-align: center;
+      background: #f6eedb;
+    }
+    .c-pill .v { font-size: 12.5pt; font-weight: 700; color: #2b1b08; }
+    .c-pill .k { font-size: 7.2pt; text-transform: uppercase; color: #5e4c36; }
+    table { width: 100%; border-collapse: collapse; font-size: 8.5pt; }
+    th, td { border: 1px solid #c9b38c; padding: 3px 5px; text-align: left; vertical-align: top; }
+    th { background: #efe2c6; font-weight: 700; }
+    .skills-cols { column-count: 2; column-gap: 10px; font-size: 8.3pt; }
+    .sk-row { display: flex; justify-content: space-between; border-bottom: 1px dotted #d9c8a9; padding: 1px 0; }
+    .page-break { page-break-before: always; padding-top: 4px; }
+    .page-title {
+      font-size: 13pt;
+      color: #3a2408;
+      border-bottom: 2px solid #8c6a35;
+      padding-bottom: 3px;
+      margin: 0 0 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .card-entry {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      border: 1px solid #d6c096;
+      border-radius: 6px;
+      padding: 6px 8px;
+      margin-bottom: 6px;
+      background: #fffdf7;
+      break-inside: avoid;
+    }
+    .card-svg { width: 28px; height: 28px; flex-shrink: 0; }
+    .card-body { flex: 1; font-size: 8.8pt; }
+    .card-title { font-weight: 700; color: #2b1b08; font-size: 9.4pt; }
+    .card-meta { font-size: 7.8pt; color: #6b5338; margin: 1px 0 3px; }
+    .summon-card {
+      border: 2px solid #7d4e24;
+      border-radius: 8px;
+      padding: 9px 11px;
+      margin-bottom: 10px;
+      background: #fdf6e7;
+      break-inside: avoid;
+    }
+    .summon-hdr {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1.5px solid #c9a76a;
+      padding-bottom: 5px;
+      margin-bottom: 6px;
+    }
+    .summon-stats {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 4px;
+      text-align: center;
+      margin: 5px 0;
+      font-size: 8.2pt;
+      background: #f5ebd4;
+      padding: 4px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <span>Багатосторінковий A4-лист персонажа (Основний лист + Описи умінь + Гримуар + Предмети + Статблоки створінь)</span>
+    <button onclick="window.print()">Друкувати / Зберегти як PDF</button>
+  </div>
+  <div class="sheet-page">
+    <!-- СТОРІНКА 1: ОСНОВНИЙ БОЙОВИЙ ЛИСТ -->
+    <div class="hdr">
+      <div class="hdr-crest"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <circle cx="60" cy="60" r="55" stroke="#e06d70" stroke-width="2" stroke-dasharray="8 4" opacity="0.7"/>
+      <polygon points="60,8 105,34 105,86 60,112 15,86 15,34" stroke="#d4af37" stroke-width="1.6" opacity="0.55" transform="rotate(45 60 60)"/>
+      <circle cx="60" cy="60" r="40" fill="rgba(16,13,22,0.86)" stroke="#e06d70" stroke-width="2"/>
+      <g transform="translate(28,28)" stroke="#e06d70" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <path d="M32 10l6 9-6 29-6-29 6-9zM22 42h20M32 48v6"/>
+      </g>
+    </svg></div>
+      <div>
+        <h1>Валеріон Арканум (Valerion Arcanum)</h1>
+        <div class="hdr-sub">
+          <strong>Рівень 20</strong> • Воїн (Fighter) [2014] 2 / Воїн (Fighter) [2024] 11 — Майстер бою (Battle Master) [PHB 2024] / Винахідник (Artificer) [2024] 3 — Бойовий коваль (Battle Smith) [Forge of the Artificer] / Чарівник (Wizard) [2024] 4 — Співець клинка (Bladesinger) [Heroes of Faerûn]<br/>
+          <strong>Раса/Вид:</strong> Гітьянки (Githyanki) • <strong>Передісторія:</strong> Солдат (Soldier) • <strong>Світогляд:</strong> Нейтральний (True Neutral)<br/>
+          <strong>Правила Триєдності:</strong> Мультиклас без вимог (BG3) • Магія без ліміту за хід • Старт: Рівні 17–20 (Епік) • Золото: 26400 зм
+        </div>
+      </div>
+    </div>
+
+    <div class="stats-row">
+      
+          <div class="stat-card">
+            <div class="lbl">СИЛ</div>
+            <div class="mod">+5</div>
+            <div class="scr">21</div>
+            <div class="brk">База 15: +2 Походження (+2), +1 Майстер великої зброї (Great Weapon Master) [2024], +1 ASI Рів.10, +1 ASI Рів.10, +1 Епічне благословення: Бойова майстерність (Boon of Combat Prowess)</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">СПР</div>
+            <div class="mod">+1</div>
+            <div class="scr">12</div>
+            <div class="brk">База 12</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">СТА</div>
+            <div class="mod">+6</div>
+            <div class="scr">23</div>
+            <div class="brk">База 14: Встановлено 23 (Амулет вищого здоров'я (Amulet of Greater Health) [BG3])</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">ІНТ</div>
+            <div class="mod">+3</div>
+            <div class="scr">16</div>
+            <div class="brk">База 15: +1 Походження (+1)</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">МУД</div>
+            <div class="mod">+0</div>
+            <div class="scr">10</div>
+            <div class="brk">База 10</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">ХАР</div>
+            <div class="mod">-1</div>
+            <div class="scr">8</div>
+            <div class="brk">База 8</div>
+          </div>
+        
+    </div>
+
+    <div class="combat-strip">
+      <div class="c-pill"><div class="v">22</div><div class="k">КБ (Обладунок пекельного сутінку (Helldusk Armour))</div></div>
+      <div class="c-pill"><div class="v">273</div><div class="k">Макс. ХП</div></div>
+      <div class="c-pill"><div class="v">+1</div><div class="k">Ініціатива (d20)</div></div>
+      <div class="c-pill"><div class="v">30 фт</div><div class="k">Швидкість</div></div>
+      <div class="c-pill"><div class="v">+6</div><div class="k">БМ • Атак: 3 • БД: 1</div></div>
+    </div>
+
+    <div class="grid-2">
+      <div class="box">
+        <h2>Рятівні кидки (Saving Throws)</h2>
+        <div class="skills-cols">
+          
+            <div class="sk-row">
+              <span>● Сила (Strength)</span>
+              <strong>+11</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Спритність (Dexterity)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Статура (Constitution)</span>
+              <strong>+12</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Інтелект (Intelligence)</span>
+              <strong>+3</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Мудрість (Wisdom)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Харизма (Charisma)</span>
+              <strong>-1</strong>
+            </div>
+          
+        </div>
+        <h2 style="margin-top:8px;">Навички (Skills)</h2>
+        <div class="skills-cols">
+          
+            <div class="sk-row">
+              <span>● Атлетика (Athletics)</span>
+              <strong>+11</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Акробатика (Acrobatics)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Спритність рук (Sleight of Hand)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Скритність (Stealth)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Магія (Arcana)</span>
+              <strong>+9</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Історія (History)</span>
+              <strong>+3</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Розслідування (Investigation)</span>
+              <strong>+3</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Природа (Nature)</span>
+              <strong>+3</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Релігія (Religion)</span>
+              <strong>+3</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Догляд за тваринами (Animal Handling)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Проникливість (Insight)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Медицина (Medicine)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Сприйнятливість (Perception)</span>
+              <strong>+6</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Виживання (Survival)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Обман (Deception)</span>
+              <strong>-1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Залякування (Intimidation)</span>
+              <strong>+5</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Виступ (Performance)</span>
+              <strong>-1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Переконання (Persuasion)</span>
+              <strong>-1</strong>
+            </div>
+          
+        </div>
+      </div>
+
+      <div class="box">
+        <h2>Атаки, Майстерності [2024] та Збройові дії [BG3]</h2>
+        <table>
+          <thead><tr><th>Зброя</th><th>Влуч.</th><th>Шкода</th><th>Властивість</th></tr></thead>
+          <tbody>
+            
+              <tr>
+                <td><strong>Велетневбивця Балдурана (Balduran's Giantslayer) [BG3]</strong></td>
+                <td>+14</td>
+                <td>2d6+19 Рубаюча</td>
+                <td>Розсікаючий удар (Cleave)<br/><span style="font-size:7.6pt;color:#5e4c36;">Дотик (Graze): при промаху завдає шкоду рівну модифікатору характеристики атаки.</span></td>
+              </tr>
+            
+              <tr>
+                <td><strong>Беззбройний удар (Unarmed Strike)</strong></td>
+                <td>+11</td>
+                <td>1+5 Дробяча</td>
+                <td>Поштовх / Захоплення (Shove / Grapple)<br/><span style="font-size:7.6pt;color:#5e4c36;">Захоплення або Поштовх [2024]</span></td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <div style="margin-top:6px;font-size:8.4pt;">
+          <strong>Опори:</strong> Вогонь (Fire)<br/>
+          <strong>Володіння:</strong> Усі обладунки та щити; Проста та військова зброя<br/>
+          <strong>Налаштування предметів:</strong> 3/3
+        </div>
+        <div style="margin-top:5px;font-size:8pt;color:#8b1e20;"><strong>Примітки Триєдності:</strong> Правило Ідентичності: дубль ефекту риси «Міцний (Tough) [2014/BG3]» НЕ складається.</div>
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Прогресія рівнів (1–20) та Нотатки</h2>
+      <div style="font-size:8.3pt;column-count:2;column-gap:12px;">
+        
+          <div><strong>Рів.1:</strong> Воїн (Fighter) [2014] (1)</div>
+        
+          <div><strong>Рів.2:</strong> Воїн (Fighter) [2014] (2)</div>
+        
+          <div><strong>Рів.3:</strong> Воїн (Fighter) [2024] (1)</div>
+        
+          <div><strong>Рів.4:</strong> Воїн (Fighter) [2024] (2)</div>
+        
+          <div><strong>Рів.5:</strong> Воїн (Fighter) [2024] (3) — Майстер бою (Battle Master) [PHB 2024]</div>
+        
+          <div><strong>Рів.6:</strong> Воїн (Fighter) [2024] (4)</div>
+        
+          <div><strong>Рів.7:</strong> Воїн (Fighter) [2024] (5)</div>
+        
+          <div><strong>Рів.8:</strong> Воїн (Fighter) [2024] (6)</div>
+        
+          <div><strong>Рів.9:</strong> Воїн (Fighter) [2024] (7)</div>
+        
+          <div><strong>Рів.10:</strong> Воїн (Fighter) [2024] (8)</div>
+        
+          <div><strong>Рів.11:</strong> Воїн (Fighter) [2024] (9)</div>
+        
+          <div><strong>Рів.12:</strong> Воїн (Fighter) [2024] (10)</div>
+        
+          <div><strong>Рів.13:</strong> Воїн (Fighter) [2024] (11)</div>
+        
+          <div><strong>Рів.14:</strong> Винахідник (Artificer) [2024] (1)</div>
+        
+          <div><strong>Рів.15:</strong> Винахідник (Artificer) [2024] (2)</div>
+        
+          <div><strong>Рів.16:</strong> Винахідник (Artificer) [2024] (3) — Бойовий коваль (Battle Smith) [Forge of the Artificer]</div>
+        
+          <div><strong>Рів.17:</strong> Чарівник (Wizard) [2024] (1)</div>
+        
+          <div><strong>Рів.18:</strong> Чарівник (Wizard) [2024] (2)</div>
+        
+          <div><strong>Рів.19:</strong> Чарівник (Wizard) [2024] (3) — Співець клинка (Bladesinger) [Heroes of Faerûn]</div>
+        
+          <div><strong>Рів.20:</strong> Чарівник (Wizard) [2024] (4)</div>
+        
+      </div>
+      <div style="margin-top:5px;font-size:8.4pt;border-top:1px solid #d6c096;padding-top:4px;">Створено за Кодексом Триєдності (без вимог мультикласування, вільна магія BG3).</div>
+    </div>
+
+    <!-- СТОРІНКА 2: ПОВНІ ОПИСИ РАСИ, ПЕРЕДІСТОРІЇ, КЛАСОВИХ УМІНЬ, ПІДКЛАСІВ ТА РИС -->
+    <div class="page-break">
+      <h1 class="page-title">Сторінка умінь: Раса, Передісторія, Класи, Підкласи та Риси</h1>
+
+      <div class="card-entry">
+        <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u6ivm2o" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u6ivm2o)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="13.6" cy="50.4" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="50.4" cy="13.6" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="12.5" cy="44.2" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M22 24c0-7 5-12 10-12s10 5 10 12c0 9-4 18-10 23-6-5-10-14-10-23z"/><path d="M16 20l6 4M48 20l-6 4M26 30l4 2M38 30l-4 2"/>
+      </g>
+    </svg></div>
+        <div class="card-body">
+          <div class="card-title">Раса / Вид: Гітьянки (Githyanki) [2014 / MPMM / BG3]</div>
+          <div class="card-meta">Розмір: Середній • Швидкість: 30 фт • Темний зір: 0 фт</div>
+          <div>• Астральне знання (Astral Knowledge) [BG3/MPMM]: володіння всіма навичками однієї обраної характеристики до ДВ!<br/>• Володіння легкими/середніми обладунками й мечами [2014/BG3], Невидима Рука мага, Посилений стрибок (3-й), Туманний крок (5-й)</div>
+        </div>
+      </div>
+
+      <div class="card-entry">
+        <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ujuq82p" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ujuq82p)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="57.1" cy="25.3" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="6.9" cy="38.7" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="53.6" cy="39.8" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M20 46L44 14M20 14l24 32"/>
+      </g>
+    </svg></div>
+        <div class="card-body">
+          <div class="card-title">Передісторія: Солдат (Soldier) [2014 / 2024 / BG3]</div>
+          <div class="card-meta">Навички: Атлетика (Athletics), Залякування (Intimidation) • Інструменти: Гральний набір (Gaming Set)</div>
+          <div>Ветеран битв. Дає Рису походження: Жорстокий нападник (Savage Attacker) [2024].</div>
+        </div>
+      </div>
+
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uf78v2q" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uf78v2q)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="15.6" cy="11.8" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="48.4" cy="52.2" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="17.0" cy="14.6" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <rect x="18" y="18" width="28" height="28" rx="6"/><circle cx="32" cy="32" r="6"/><path d="M32 18v6M32 40v6M18 32h6M40 32h6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Риса: Міцний (Tough) [2024]</div>
+            <div class="card-meta">Джерело: Риса походження (Origin Feat) • Редакція: 2024</div>
+            <div>+2 максимальних ХП за кожен рівень персонажа (не стакається з Міцний [2014/BG3]).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u8tsk2r" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u8tsk2r)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#d4af37" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#d4af37" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="55.6" cy="43.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="8.4" cy="21.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="30.1" cy="9.1" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M17 46L45 18M17 18l28 28M14 40l8 8M42 40l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Риса: Майстер великої зброї (Great Weapon Master) [2024]</div>
+            <div class="card-meta">Джерело: Рівень 6 (Воїн (Fighter)) • Редакція: 2024</div>
+            <div>+1 СИЛ; +БМ до шкоди кожним ударом важкою зброєю (без −5!) + Бонусна атака при криті/вбивстві.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uj63d2s" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uj63d2s)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="15.6" cy="52.2" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="48.4" cy="11.8" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="25.8" cy="54.2" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <rect x="18" y="18" width="28" height="28" rx="6"/><circle cx="32" cy="32" r="6"/><path d="M32 18v6M32 40v6M18 32h6M40 32h6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Риса: Міцний (Tough) [2014/BG3]</div>
+            <div class="card-meta">Джерело: Рівень 8 (Воїн (Fighter)) • Редакція: 2014 / BG3</div>
+            <div>+2 ХП за рівень (ідентично Міцний [2024], не стакається).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ue5x32t" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ue5x32t)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="28.4" cy="57.7" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="35.6" cy="6.3" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="31.0" cy="55.0" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M32 10l6 14 15 2-11 10 3 15-13-7-13 7 3-15-11-10 15-2 6-14z"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Риса: Епічне благословення: Бойова майстерність (Boon of Combat Prowess)</div>
+            <div class="card-meta">Джерело: Рівень 20 (Чарівник (Wizard)) • Редакція: 2024 (19+)</div>
+            <div>+1 до характеристики (до 30!); 1/хід промах перетворюється на ВЛУЧАННЯ.</div>
+          </div>
+        </div>
+      
+
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uj32q2u" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uj32q2u)"/>
+      <circle cx="32" cy="32" r="28" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="9.3" cy="44.6" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="54.7" cy="19.4" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="54.8" cy="34.7" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M17 46L45 18M17 18l28 28M14 40l8 8M42 40l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Бойовий стиль: Оборона (Defense)</div>
+            <div>+1 до Класу броні (Armor Class) при носінні обладунків.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uc2q82v" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uc2q82v)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="33.4" cy="58.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="30.6" cy="6.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="39.6" cy="53.7" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M17 46L45 18M17 18l28 28M14 40l8 8M42 40l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Бойовий стиль: Бій великою зброєю (Great Weapon Fighting)</div>
+            <div>Перекид 1 та 2 на кубиках шкоди (2024: мінімум 3) дворучною зброєю.</div>
+          </div>
+        </div>
+      
+
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u57eo2w" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u57eo2w)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#5db2ff" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#5db2ff" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="54.0" cy="45.8" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="10.0" cy="18.2" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="35.9" cy="9.3" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M32 10l6 9-6 29-6-29 6-9zM22 42h20M32 48v6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Підклас: Майстер бою (Battle Master) [PHB 2024]</div>
+            <div class="card-meta">Клас: Воїн (Fighter) [2024]</div>
+            <div>Збройова майстерність (Weapon Mastery) (3–6). Тактичний розум (Tactical Mind). Порив дій (Action Surge) ЗАБОРОНЯЄ Магічну дію (Magic Action)! Незламний (Indomitable) додає рівень Воїна.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uirr02x" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uirr02x)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="23.1" cy="56.4" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="40.9" cy="7.6" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="37.7" cy="54.3" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <circle cx="32" cy="32" r="8"/><path d="M32 13v5M32 46v5M13 32h5M46 32h5M19 19l3.5 3.5M41.5 41.5L45 45M45 19l-3.5 3.5M22.5 41.5L19 45"/><circle cx="32" cy="32" r="16" stroke-dasharray="3 3"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Підклас: Бойовий коваль (Battle Smith) [Forge of the Artificer]</div>
+            <div class="card-meta">Клас: Винахідник (Artificer) [2024]</div>
+            <div>Офіційно вийшов у 'Eberron: Forge of the Artificer'. Оновлені плани/інфузії, крафтинг і новий підклас Картограф (Cartographer).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uadhk2y" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uadhk2y)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="49.7" cy="51.0" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="14.3" cy="13.0" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="53.7" cy="39.6" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M15 18c5-3 12-3 17 0 5-3 12-3 17 0v28c-5-3-12-3-17 0-5-3-12-3-17 0V18zM32 18v28"/><path d="M32 9l2 3 3 1-2 2 1 3-4-1-4 1 1-3-2-2 3-1 2-3z"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Підклас: Співець клинка (Bladesinger) [Heroes of Faerûn]</div>
+            <div class="card-meta">Клас: Чарівник (Wizard) [2024]</div>
+            <div>Школа на 3-му. На 2-му Вчений (Scholar) (Експертність). На 5-му Запам'ятовування заклинання (Memorize Spell) (заміна на КВ!). Потужне замовляння (Potent Cantrip) б'є навіть при промаху.</div>
+          </div>
+        </div>
+      
+
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u9gyp2z" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u9gyp2z)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="43.0" cy="8.4" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="21.0" cy="55.6" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="53.5" cy="23.8" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <path d="M32 10l6 9-6 29-6-29 6-9zM22 42h20M32 48v6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Бойовий стиль (Fighting Style), Друге дихання (Second Wind) та Збройова майстерність [2024]</div>
+            <div class="card-meta">Воїн (Fighter) [2014] • Рівень класу 1</div>
+            <div>Лікування 1d10+рівень БД (2–4 заряди на ДВ у [2024], +1 на КВ) та Тактичний розум.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ue8bx30" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ue8bx30)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#e06d70" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#e06d70" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="35.6" cy="6.3" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="28.4" cy="57.7" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="52.3" cy="42.9" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <path d="M32 10l6 9-6 29-6-29 6-9zM22 42h20M32 48v6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Порив дій (Action Surge)</div>
+            <div class="card-meta">Воїн (Fighter) [2014] • Рівень класу 2</div>
+            <div>+1 Дія 1/КВ (2/КВ на 17-му). Увага: [2014/BG3] дозволяє заклинання; [2024] забороняє Магічну дію.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ul0oj31" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ul0oj31)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="55.2" cy="43.8" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="8.8" cy="20.2" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="49.8" cy="46.6" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M32 10l6 9-6 29-6-29 6-9zM22 42h20M32 48v6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Бойовий стиль (Fighting Style), Друге дихання (Second Wind) та Збройова майстерність [2024]</div>
+            <div class="card-meta">Воїн (Fighter) [2024] • Рівень класу 1</div>
+            <div>Лікування 1d10+рівень БД (2–4 заряди на ДВ у [2024], +1 на КВ) та Тактичний розум.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-udv6w32" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-udv6w32)"/>
+      <circle cx="32" cy="32" r="28" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="23.1" cy="56.4" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="40.9" cy="7.6" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="10.1" cy="24.9" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M32 10l6 9-6 29-6-29 6-9zM22 42h20M32 48v6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Порив дій (Action Surge)</div>
+            <div class="card-meta">Воїн (Fighter) [2024] • Рівень класу 2</div>
+            <div>+1 Дія 1/КВ (2/КВ на 17-му). Увага: [2014/BG3] дозволяє заклинання; [2024] забороняє Магічну дію.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uimk433" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uimk433)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="30.6" cy="58.0" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="33.4" cy="6.0" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="23.1" cy="10.8" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M32 10l6 9-6 29-6-29 6-9zM22 42h20M32 48v6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Додаткова атака (Extra Attack)</div>
+            <div class="card-meta">Воїн (Fighter) [2024] • Рівень класу 5</div>
+            <div>2 атаки за дію Атака (3 атаки на 11-му рівні, 4 атаки на 20-му рівні одного Воїна!).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ug8fp34" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ug8fp34)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="56.1" cy="41.7" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="7.9" cy="22.3" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="10.8" cy="23.1" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M32 10l6 9-6 29-6-29 6-9zM22 42h20M32 48v6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Незламний (Indomitable)</div>
+            <div class="card-meta">Воїн (Fighter) [2024] • Рівень класу 9</div>
+            <div>Перекид проваленого рятівного кидка ([2024]: додає весь рівень Воїна до перекиду!).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u839q35" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u839q35)"/>
+      <circle cx="32" cy="32" r="28" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="55.0" cy="44.2" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="9.0" cy="19.8" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="9.0" cy="32.0" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M32 10l6 9-6 29-6-29 6-9zM22 42h20M32 48v6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Дві додаткові атаки (Two Extra Attacks)</div>
+            <div class="card-meta">Воїн (Fighter) [2024] • Рівень класу 11</div>
+            <div>3 атаки зброєю в одній дії Атака.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ud93z36" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ud93z36)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="39.2" cy="7.0" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="24.8" cy="57.0" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="35.0" cy="54.8" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <circle cx="32" cy="32" r="8"/><path d="M32 13v5M32 46v5M13 32h5M46 32h5M19 19l3.5 3.5M41.5 41.5L45 45M45 19l-3.5 3.5M22.5 41.5L19 45"/><circle cx="32" cy="32" r="16" stroke-dasharray="3 3"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Магічний майстер (Magical Tinkering)</div>
+            <div class="card-meta">Винахідник (Artificer) [2024] • Рівень класу 1</div>
+            <div>Створення дрібних магічних предметів і фокус-інструментів.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u63mc37" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u63mc37)"/>
+      <circle cx="32" cy="32" r="28" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="16.4" cy="11.2" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="47.6" cy="52.8" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="54.6" cy="27.6" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <circle cx="32" cy="32" r="8"/><path d="M32 13v5M32 46v5M13 32h5M46 32h5M19 19l3.5 3.5M41.5 41.5L45 45M45 19l-3.5 3.5M22.5 41.5L19 45"/><circle cx="32" cy="32" r="16" stroke-dasharray="3 3"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Інфузії предметів / Плани (Infuse Item / Replicate Magic Item)</div>
+            <div class="card-meta">Винахідник (Artificer) [2024] • Рівень класу 2</div>
+            <div>Наповнення звичайної зброї/броні магією (+1/+2) та створення магічних предметів.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u5ke238" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u5ke238)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="29.7" cy="57.9" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="34.3" cy="6.1" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="17.3" cy="49.6" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M15 18c5-3 12-3 17 0 5-3 12-3 17 0v28c-5-3-12-3-17 0-5-3-12-3-17 0V18zM32 18v28"/><path d="M32 9l2 3 3 1-2 2 1 3-4-1-4 1 1-3-2-2 3-1 2-3z"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Магічне відновлення (Arcane Recovery) та Ритуальний адепт</div>
+            <div class="card-meta">Чарівник (Wizard) [2024] • Рівень класу 1</div>
+            <div>1/ДВ на КВ відновлює комірки сумарним рівнем до ceil(рівень Чарівника / 2).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ujuhq39" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101c2a" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ujuhq39)"/>
+      <circle cx="32" cy="32" r="28" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="51.3" cy="49.4" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="12.7" cy="14.6" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="50.5" cy="45.6" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M15 18c5-3 12-3 17 0 5-3 12-3 17 0v28c-5-3-12-3-17 0-5-3-12-3-17 0V18zM32 18v28"/><path d="M32 9l2 3 3 1-2 2 1 3-4-1-4 1 1-3-2-2 3-1 2-3z"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Вчений (Scholar) [2024]</div>
+            <div class="card-meta">Чарівник (Wizard) [2024] • Рівень класу 2</div>
+            <div>Експертність в одній з академічних навичок (Магія, Історія, Розслідування, Природа або Релігія).</div>
+          </div>
+        </div>
+      
+    </div>
+
+    <!-- СТОРІНКА 3: ПОВНИЙ ГРИМУАР ЗАКЛИНАНЬ -->
+    
+      <div class="page-break">
+        <h1 class="page-title">Гримуар заклинань (6) • Save DC 17 • Атака +9</h1>
+        <div class="box">
+          <strong>ECL:</strong> 6 •
+          <strong>Комірки (1–9):</strong> [1р: 4] [2р: 3] [3р: 3]
+          
+        </div>
+        
+          <div class="card-entry">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uffn73a" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#ff5c4d" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uffn73a)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#ff5c4d" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#ff5c4d" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="38.3" cy="57.2" r="1.9" fill="#ff5c4d" opacity="0.85"/>
+      <circle cx="25.7" cy="6.8" r="1.9" fill="#ff5c4d" opacity="0.85"/>
+      <circle cx="54.7" cy="28.3" r="1.1" fill="#ff5c4d" opacity="0.55"/>
+      <g stroke="#ff5c4d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#ff5c4d">
+        <path d="M34 11L19 34h12l-3 19 17-24H33l1-18z"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Гуркітливий клинок (Booming Blade) — Замовляння (Cantrip)</div>
+              <div class="card-meta">
+                Школа: evocation • Час: 1 Дія • Дистанція: На себе
+                
+                
+                 • Редакції: 2014 (TCE) / BG3 (Patch 8)
+              </div>
+              <div>Атака зброєю + громова шкода при русі цілі (у Patch 8 BG3 доступно і в межах Extra Attack!).</div>
+            </div>
+          </div>
+        
+          <div class="card-entry">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u1d3b3b" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u1d3b3b)"/>
+      <circle cx="32" cy="32" r="28" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="51.9" cy="15.3" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="12.1" cy="48.7" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="37.1" cy="54.4" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M18 16l14-5 14 5v15c0 10-6 17-14 21-8-4-14-11-14-21V16z"/><circle cx="32" cy="31" r="6"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Щит (Shield) — 1-й рівень</div>
+              <div class="card-meta">
+                Школа: abjuration • Час: 1 Реакція • Дистанція: На себе
+                
+                
+                 • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>+5 КБ до початку ходу + імунітет до Чарівних стріл (не стакається).</div>
+            </div>
+          </div>
+        
+          <div class="card-entry">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ujdhk3c" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#f4b942" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ujdhk3c)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#f4b942" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="54.3" cy="45.4" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="9.7" cy="18.6" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="46.8" cy="49.6" r="1.1" fill="#f4b942" opacity="0.55"/>
+      <g stroke="#f4b942" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#f4b942">
+        <circle cx="32" cy="32" r="15" stroke-dasharray="4 3"/><polygon points="32,14 47,41 17,41"/><circle cx="32" cy="32" r="3" fill="currentColor"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Туманний крок (Misty Step) — 2-й рівень</div>
+              <div class="card-meta">
+                Школа: conjuration • Час: 1 БД • Дистанція: На себе
+                
+                
+                 • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>Телепортація на 30 фт Бонусною дією. У Триєдності не блокує основний каст!</div>
+            </div>
+          </div>
+        
+          <div class="card-entry">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ulf9f3d" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#a3e635" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ulf9f3d)"/>
+      <circle cx="32" cy="32" r="28" stroke="#a3e635" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="14.6" cy="51.3" r="1.9" fill="#a3e635" opacity="0.85"/>
+      <circle cx="49.4" cy="12.7" r="1.9" fill="#a3e635" opacity="0.85"/>
+      <circle cx="53.7" cy="39.6" r="1.1" fill="#a3e635" opacity="0.55"/>
+      <g stroke="#a3e635" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#a3e635">
+        <circle cx="24" cy="36" r="9"/><circle cx="40" cy="26" r="9"/><path d="M29 29l6-2"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Прискорення (Haste) — 3-й рівень</div>
+              <div class="card-meta">
+                Школа: transmutation • Час: 1 Дія • Дистанція: 30 фт
+                
+                
+                 • [КОНЦЕНТРАЦІЯ] • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>[BG3]: +2 КБ, ×2 швидкість, +1 ПОВНА Дія (можна заклинання!).</div>
+            </div>
+          </div>
+        
+          <div class="card-entry">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uhvyj3e" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uhvyj3e)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#5db2ff" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#5db2ff" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="53.3" cy="46.9" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="10.7" cy="17.1" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="47.0" cy="49.4" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M18 16l14-5 14 5v15c0 10-6 17-14 21-8-4-14-11-14-21V16z"/><circle cx="32" cy="31" r="6"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Контрзаклинання (Counterspell) — 3-й рівень</div>
+              <div class="card-meta">
+                Школа: abjuration • Час: 1 Реакція • Дистанція: 60 фт
+                
+                
+                 • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>[2014/BG3]: спалює слот; [2024]: CON-сейв, але не витрачає слот цілі.</div>
+            </div>
+          </div>
+        
+          <div class="card-entry">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ugs7t3f" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#ff5c4d" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ugs7t3f)"/>
+      <circle cx="32" cy="32" r="28" stroke="#ff5c4d" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="47.3" cy="11.0" r="1.9" fill="#ff5c4d" opacity="0.85"/>
+      <circle cx="16.7" cy="53.0" r="1.9" fill="#ff5c4d" opacity="0.85"/>
+      <circle cx="47.1" cy="49.4" r="1.1" fill="#ff5c4d" opacity="0.55"/>
+      <g stroke="#ff5c4d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#ff5c4d">
+        <path d="M34 11L19 34h12l-3 19 17-24H33l1-18z"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Вогняна куля (Fireball) — 3-й рівень</div>
+              <div class="card-meta">
+                Школа: evocation • Час: 1 Дія • Дистанція: 150 фт
+                
+                
+                 • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>8d6 вогняної шкоди в радіусі 20 фт.</div>
+            </div>
+          </div>
+        
+      </div>
+    
+
+    <!-- СТОРІНКА 4: ПОВНИЙ ОПИС ПРЕДМЕТІВ ТА АРТЕФАКТІВ -->
+    
+      <div class="page-break">
+        <h1 class="page-title">Інвентар, Зброя, Обладунки та Магічні предмети (5)</h1>
+        <div class="box">
+          <strong>Золото:</strong> 26400 зм • <strong>Налаштування (Attunement):</strong> 3/3
+        </div>
+        
+            <div class="card-entry">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u3uov3g" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#ff9f1c" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#28190b" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u3uov3g)"/>
+      <circle cx="32" cy="32" r="28" stroke="#ff9f1c" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="34.3" cy="6.1" r="1.9" fill="#ff9f1c" opacity="0.85"/>
+      <circle cx="29.7" cy="57.9" r="1.9" fill="#ff9f1c" opacity="0.85"/>
+      <circle cx="40.1" cy="10.5" r="1.1" fill="#ff9f1c" opacity="0.55"/>
+      <g stroke="#ff9f1c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#ff9f1c">
+        <path d="M46 14L22 38l-6 10 10-6 24-24-4-4z"/><path d="M18 34l10 10"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Велетневбивця Балдурана (Balduran's Giantslayer) [BG3]</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Налаштований ✓ • Легендарний (Legendary) • Зброя</div>
+                <div>Дворучний меч +3: ПОДВОЮЄ модифікатор СИЛ на шкоду + форма Велетня (+27 Тимчасових ХП і перевага на СИЛ)!</div>
+              </div>
+            </div>
+          
+            <div class="card-entry">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ugmyg3h" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#c77dff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#20132b" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ugmyg3h)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#c77dff" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="45.0" cy="54.5" r="1.9" fill="#c77dff" opacity="0.85"/>
+      <circle cx="19.0" cy="9.5" r="1.9" fill="#c77dff" opacity="0.85"/>
+      <circle cx="37.3" cy="54.4" r="1.1" fill="#c77dff" opacity="0.55"/>
+      <g stroke="#c77dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#c77dff">
+        <path d="M16 17l10-5 6 4 6-4 10 5 4 12-7 4v16H19V33l-7-4 4-12z"/><path d="M32 16v33M21 28h22"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Обладунок пекельного сутінку (Helldusk Armour) [BG3]</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Налаштований ✓ • Дуже рідкісний (Very Rare) • Обладунок</div>
+                <div>КБ 21 БЕЗ вимоги володіння важкою бронею! Опір вогню, −3 вхідної шкоди та Політ.</div>
+              </div>
+            </div>
+          
+            <div class="card-entry">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ufdbu3i" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#c77dff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#20132b" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ufdbu3i)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#c77dff" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="20.2" cy="8.8" r="1.9" fill="#c77dff" opacity="0.85"/>
+      <circle cx="43.8" cy="55.2" r="1.9" fill="#c77dff" opacity="0.85"/>
+      <circle cx="34.0" cy="54.9" r="1.1" fill="#c77dff" opacity="0.55"/>
+      <g stroke="#c77dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#c77dff">
+        <path d="M21 15c0 8 5 13 11 13s11-5 11-13"/><polygon points="32,28 41,38 32,49 23,38"/><circle cx="32" cy="38" r="3"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Амулет вищого здоров'я (Amulet of Greater Health) [BG3]</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Налаштований ✓ • Дуже рідкісний (Very Rare) • Амулет</div>
+                <div>Встановлює Статуру (СТА) = 23 + Перевага на рятівні кидки Статури (Концентрацію)!</div>
+              </div>
+            </div>
+          
+            <div class="card-entry">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u7d1s3j" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#4da6ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101b29" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u7d1s3j)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#4da6ff" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="10.4" cy="17.5" r="1.9" fill="#4da6ff" opacity="0.85"/>
+      <circle cx="53.6" cy="46.5" r="1.9" fill="#4da6ff" opacity="0.85"/>
+      <circle cx="35.0" cy="54.8" r="1.1" fill="#4da6ff" opacity="0.55"/>
+      <g stroke="#4da6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#4da6ff">
+        <ellipse cx="32" cy="34" rx="13" ry="11"/><polygon points="32,14 37,20 32,25 27,20"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Перстень захисту (Ring of Protection)</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Потребує Налаштування • Рідкісний (Rare) • Перстень</div>
+                <div>+1 до КБ та +1 до ВСІХ рятівних кидків.</div>
+              </div>
+            </div>
+          
+            <div class="card-entry">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ufsqa3k" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#c77dff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#20132b" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ufsqa3k)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#c77dff" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#c77dff" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="6.0" cy="31.1" r="1.9" fill="#c77dff" opacity="0.85"/>
+      <circle cx="58.0" cy="32.9" r="1.9" fill="#c77dff" opacity="0.85"/>
+      <circle cx="45.5" cy="50.6" r="1.1" fill="#c77dff" opacity="0.55"/>
+      <g stroke="#c77dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#c77dff">
+        <path d="M27 13h10M29 13v7l-9 13c-2 4 1 13 12 13s14-9 12-13l-9-13v-7"/><circle cx="32" cy="36" r="4"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Еліксир сили хмарного велетня (Elixir of Cloud Giant Strength) [BG3]</div>
+                <div class="card-meta">У рюкзаку • Без налаштування • Дуже рідкісний (Very Rare) • Еліксир BG3 • 650 зм</div>
+                <div>Встановлює СИЛ = 27 до наступного Довгого відпочинку!</div>
+              </div>
+            </div>
+          
+      </div>
+    
+
+    <!-- СТОРІНКА 5: СТАТБЛОКИ ТА ЛИСТИ ВИКЛИКАНИХ СТВОРІНЬ -->
+    
+      <div class="page-break">
+        <h1 class="page-title">Викликані створіння, Компаньйони, Фамільяри та Форми (1)</h1>
+        
+          <div class="summon-card">
+            <div class="summon-hdr">
+              <div class="card-svg" style="width:42px;height:42px;"><svg viewBox="0 0 64 64" fill="none" width="42" height="42" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u38f13l" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u38f13l)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#d4af37" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#d4af37" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="21.0" cy="8.4" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="43.0" cy="55.6" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="52.7" cy="21.9" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <polygon points="32,12 46,20 46,42 32,51 18,42 18,20"/><rect x="25" y="25" width="14" height="10" rx="2"/><path d="M25 41h14"/>
+      </g>
+    </svg></div>
+              <div>
+                <div class="card-title" style="font-size:10.5pt;">Сталевий захисник (Steel Defender)</div>
+                <div class="card-meta">Середній конструкт • Джерело: Класовий компаньйон: Винахідник (Бойовий коваль) [рів. 3]</div>
+              </div>
+            </div>
+            <div style="font-size:8.8pt;margin-bottom:4px;">
+              <strong>КБ:</strong> 15 • <strong>ХП:</strong> 20 (2 + ІНТ + 5×рівень Винахідника) • <strong>Швидкість:</strong> 40 фт<br/>
+              <strong>Чуття:</strong> Темний зір 60 фт, пасивна Сприйнятливість 10 + 2×БМ
+            </div>
+            <div class="summon-stats">
+              <div><strong>СИЛ</strong><br/>14 (+2)</div>
+              <div><strong>СПР</strong><br/>12 (+1)</div>
+              <div><strong>СТА</strong><br/>14 (+2)</div>
+              <div><strong>ІНТ</strong><br/>4 (-3)</div>
+              <div><strong>МУД</strong><br/>10 (+0)</div>
+              <div><strong>ХАР</strong><br/>6 (-2)</div>
+            </div>
+            <div style="font-size:8.6pt;">
+              <div>• Пильний (Vigilant): не може бути заскочений зненацька!</div><div>• Магія відновлення: Дією ремонтує себе на 2d8 + БМ (3/ДВ); Лагодження (Mending) лікує повністю на 2d6!</div>
+              <div style="margin-top:3px;"><strong>Дії:</strong></div>
+              <div>⚔ Силовий удар (Force-Empowered Rend): +9 влучання, 1d8 + 6 силової шкоди.</div><div>⚔ Реакція Відхилення атаки (Deflect Attack): накладає Перешкоду на атаку по союзнику в 5 фт!</div>
+            </div>
+          </div>
+        
+      </div>
+    
+  </div>
+</body>
+</html>

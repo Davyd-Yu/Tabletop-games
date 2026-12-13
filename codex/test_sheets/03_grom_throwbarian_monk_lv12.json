@@ -1,0 +1,171 @@
+{
+  "name": "Гром Крушитель (Grom Bonebreaker)",
+  "playerName": "Гравець",
+  "alignment": "Хаотично-добрий (Chaotic Good)",
+  "notes": "Створено за Кодексом Триєдності (без вимог мультикласування, вільна магія BG3).",
+  "targetStartLevel": 12,
+  "tierRuleId": "dmg2014_high",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "avg",
+  "initMode": "d20",
+  "raceId": "orc",
+  "backgroundId": "sailor",
+  "originFeatId": "tavern_brawler_2024",
+  "extraHumanFeatId": "",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 15,
+    "dex": 14,
+    "con": 10,
+    "int": 8,
+    "wis": 14,
+    "cha": 8
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "str",
+  "originAsiPlus1A": "wis",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "arcana",
+    "perception"
+  ],
+  "expertiseSkills": [],
+  "levels": [
+    {
+      "classId": "barbarian",
+      "edition": "bg3",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "barbarian",
+      "edition": "bg3",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "barbarian",
+      "edition": "bg3",
+      "hpMode": "avg",
+      "subclass": "Берсерк (Berserker)",
+      "asiChoice": null
+    },
+    {
+      "classId": "barbarian",
+      "edition": "bg3",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "tavern_brawler_bg3",
+        "featStat": "str"
+      }
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "Воїн відкритої долоні (Warrior of the Open Hand) [PHB 2024]",
+      "asiChoice": null
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "str",
+        "stat2": "str"
+      }
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "rogue",
+      "edition": "bg3",
+      "hpMode": "avg",
+      "subclass": ""
+    },
+    {
+      "classId": "rogue",
+      "edition": "bg3",
+      "hpMode": "avg",
+      "subclass": ""
+    },
+    {
+      "classId": "rogue",
+      "edition": "bg3",
+      "hpMode": "avg",
+      "subclass": "Злодій (Thief)"
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "c3-1",
+      "itemType": "magic",
+      "itemId": "returning_pike",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "c3-2",
+      "itemType": "magic",
+      "itemId": "bracers_of_defense",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c3-3",
+      "itemType": "magic",
+      "itemId": "amulet_of_health",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c3-4",
+      "itemType": "magic",
+      "itemId": "caustic_band",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "c3-5",
+      "itemType": "gear",
+      "itemId": "elixir_bloodlust",
+      "equipped": false,
+      "attuned": false,
+      "fromTier": false
+    }
+  ],
+  "spellsKnown": [],
+  "customSpells": []
+}

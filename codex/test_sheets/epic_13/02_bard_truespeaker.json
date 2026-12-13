@@ -1,0 +1,465 @@
+{
+  "name": "Ліра Істинного Слова (Lyra of True Word)",
+  "epicTitle": "Маестро Світової Гармонії",
+  "playerName": "Гравець",
+  "alignment": "Хаотично-добрий (Chaotic Good)",
+  "notes": "Рівень 28 Істинномовець (Truespeaker), Колегія місяця [2024] + Епічне продовження 26 р. та Багряна віола.",
+  "targetStartLevel": 28,
+  "tierRuleId": "trinity_2024",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "avg",
+  "initMode": "d20",
+  "sheetTheme": "obsidian_gold",
+  "classStyleId": "bard",
+  "raceId": "kitsune",
+  "backgroundId": "entertainer",
+  "originFeatId": "musician_2024",
+  "extraHumanFeatId": "",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 8,
+    "dex": 14,
+    "con": 14,
+    "int": 10,
+    "wis": 12,
+    "cha": 15
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "cha",
+  "originAsiPlus1A": "con",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "perception",
+    "athletics"
+  ],
+  "expertiseSkills": [
+    "persuasion",
+    "performance",
+    "arcana",
+    "perception"
+  ],
+  "levels": [
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "Колегія місяця (College of the Moon) [Heroes of Faerûn]",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "war_caster_2024",
+        "featStat": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "dex"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "dex",
+        "stat2": "dex"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "boon_fate",
+        "featStat": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_spell_lord",
+        "featStat": "cha"
+      },
+      "epicSaveProf": "con",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "cha"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_legendary_skills",
+        "featStat": "cha"
+      },
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": "Колегія місяця (College of the Moon) [Heroes of Faerûn]"
+    },
+    {
+      "classId": "bard",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "cha",
+        "stat2": "dex"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "bard",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "1",
+      "itemType": "magic",
+      "itemId": "relic_crimson_viol",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "2",
+      "itemType": "magic",
+      "itemId": "robe_of_the_archmagi",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "3",
+      "itemType": "weapon",
+      "itemId": "rapier",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    }
+  ],
+  "spellsKnown": [
+    "vicious_mockery",
+    "healing_word",
+    "silvery_barbs",
+    "hypnotic_pattern",
+    "synaptic_static",
+    "ottos_irresistible_dance",
+    "foresight",
+    "epic_sonic_boom",
+    "epic_festival_of_light",
+    "epic_dreamscape"
+  ],
+  "customSpells": []
+}

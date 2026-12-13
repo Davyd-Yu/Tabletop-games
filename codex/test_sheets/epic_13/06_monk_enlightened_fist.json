@@ -1,0 +1,469 @@
+{
+  "name": "Шень Безмежний Потік (Shen Endless Flow)",
+  "epicTitle": "Майстер Останнього Уроку",
+  "playerName": "Гравець",
+  "alignment": "Хаотично-добрий (Chaotic Good)",
+  "notes": "Рівень 29 Просвітлений Кулак (Enlightened Fist): Воїн милосердя [2024], 4 Бонусні дії (1+3), удари 2d8 (2d10 на 30).",
+  "targetStartLevel": 29,
+  "tierRuleId": "trinity_2024",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "avg",
+  "initMode": "d20",
+  "sheetTheme": "emerald_feywild",
+  "classStyleId": "monk",
+  "raceId": "githzerai",
+  "backgroundId": "hermit",
+  "originFeatId": "tavern_brawler_2024",
+  "extraHumanFeatId": "",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 10,
+    "dex": 15,
+    "con": 14,
+    "int": 10,
+    "wis": 15,
+    "cha": 8
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "dex",
+  "originAsiPlus1A": "wis",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "perception",
+    "athletics"
+  ],
+  "expertiseSkills": [],
+  "levels": [
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "Воїн милосердя (Warrior of Mercy) [PHB 2024]",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "dex",
+        "stat2": "dex"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "tavern_brawler_bg3",
+        "featStat": "dex"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "dex",
+        "stat2": "wis"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "wis",
+        "stat2": "wis"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "boon_combat_prowess",
+        "featStat": "dex"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "dex",
+        "stat2": "dex"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_fists_of_fury",
+        "featStat": "dex"
+      },
+      "epicSaveProf": "con",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "dex",
+        "stat2": "dex"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "dex",
+        "stat2": "dex"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_blinding_speed",
+        "featStat": "dex"
+      },
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": "Воїн милосердя (Warrior of Mercy) [PHB 2024]"
+    },
+    {
+      "classId": "monk",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "dex",
+        "stat2": "wis"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": null,
+      "fightingStyle": "",
+      "epicFeatChoice": null,
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    },
+    {
+      "classId": "monk",
+      "edition": "epic",
+      "hpMode": "avg",
+      "hpRoll": 7,
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "dex",
+        "stat2": "wis"
+      },
+      "fightingStyle": "",
+      "epicFeatChoice": {
+        "type": "feat",
+        "featId": "epic_living_armor",
+        "featStat": "dex"
+      },
+      "epicSaveProf": "",
+      "epicTargetSubclass": ""
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "1",
+      "itemType": "magic",
+      "itemId": "gloves_soul_catching",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "2",
+      "itemType": "magic",
+      "itemId": "bracers_of_defense",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "3",
+      "itemType": "magic",
+      "itemId": "cloak_of_protection",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    }
+  ],
+  "spellsKnown": [],
+  "customSpells": []
+}

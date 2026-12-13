@@ -1,0 +1,159 @@
+{
+  "name": "Каель Світанок (Kael Dawnshield)",
+  "playerName": "Гравець",
+  "alignment": "Законослухняно-добрий (Lawful Good)",
+  "notes": "Створено за Кодексом Триєдності (без вимог мультикласування, вільна магія BG3).",
+  "targetStartLevel": 10,
+  "tierRuleId": "trinity_2024",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "avg",
+  "initMode": "d20",
+  "raceId": "half_elf",
+  "backgroundId": "noble",
+  "originFeatId": "alert_2024",
+  "extraHumanFeatId": "",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 15,
+    "dex": 10,
+    "con": 14,
+    "int": 8,
+    "wis": 10,
+    "cha": 15
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "cha",
+  "originAsiPlus1A": "str",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "athletics",
+    "intimidation",
+    "perception"
+  ],
+  "expertiseSkills": [],
+  "levels": [
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg"
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "defense"
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "Клятва відданості (Oath of Devotion) [PHB 2024]"
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "war_caster_2024",
+        "featStat": "cha"
+      }
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg"
+    },
+    {
+      "classId": "paladin",
+      "edition": "r2024",
+      "hpMode": "avg"
+    },
+    {
+      "classId": "sorcerer",
+      "edition": "bg3",
+      "hpMode": "avg",
+      "subclass": "Штормове чародійство (Storm Sorcery)"
+    },
+    {
+      "classId": "sorcerer",
+      "edition": "bg3",
+      "hpMode": "avg"
+    },
+    {
+      "classId": "warlock",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "Відьомський клинок (The Hexblade) [XGE]"
+    },
+    {
+      "classId": "warlock",
+      "edition": "r2014",
+      "hpMode": "avg"
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "c1-1",
+      "itemType": "weapon",
+      "itemId": "longsword",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    },
+    {
+      "uid": "c1-2",
+      "itemType": "armor",
+      "itemId": "plate",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    },
+    {
+      "uid": "c1-3",
+      "itemType": "armor",
+      "itemId": "shield",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    },
+    {
+      "uid": "c1-4",
+      "itemType": "magic",
+      "itemId": "cloak_of_protection",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c1-5",
+      "itemType": "magic",
+      "itemId": "clockwork_amulet",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "c1-6",
+      "itemType": "gear",
+      "itemId": "holy_symbol",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    }
+  ],
+  "spellsKnown": [
+    "eldritch_blast",
+    "booming_blade",
+    "shield",
+    "divine_smite_spell",
+    "bless",
+    "find_steed",
+    "misty_step",
+    "counterspell"
+  ],
+  "customSpells": []
+}

@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Серафін Світанкова Іскра (Seraphin Dawnspark) — Епічний лист (Кодекс Триєдності)</title>
+  <style>
+    @page { size: A4; margin: 9.5mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: #1c1610;
+      background-color: #fffdf8;
+      background-image: repeating-linear-gradient(45deg, rgba(157,123,70,0.03) 0 1px, transparent 1px 18px);
+      margin: 0;
+      padding: 0;
+      font-size: 9.6pt;
+      line-height: 1.34;
+    }
+    .sheet-page {
+      max-width: 192mm;
+      margin: 0 auto;
+      position: relative;
+      padding: 12px 14px; border: 2px solid #7a531d; outline: 1px solid #d97706; outline-offset: 2px; background: #fffdf8;
+    }
+    .print-bar {
+      background: linear-gradient(90deg, #1a1423, #451a03);
+      color: #f4d06f;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: sans-serif;
+      margin-bottom: 10px;
+    }
+    .print-bar button {
+      background: #d4af37;
+      color: #120d08;
+      border: none;
+      padding: 7px 14px;
+      font-weight: 700;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    @media print { .print-bar { display: none !important; } body { background: #fffdf8; } }
+    .ep-corner {
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      pointer-events: none;
+      opacity: 0.88;
+    }
+    .ep-tl { top: 2px; left: 2px; }
+    .ep-tr { top: 2px; right: 2px; transform: scaleX(-1); }
+    .ep-bl { bottom: 2px; left: 2px; transform: scaleY(-1); }
+    .ep-br { bottom: 2px; right: 2px; transform: scale(-1, -1); }
+
+    .hdr {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 12px;
+      border-bottom: 2.5px solid #d97706;
+      padding-bottom: 8px;
+      margin-bottom: 9px;
+      align-items: center;
+      background: linear-gradient(135deg, rgba(217, 119, 6, 0.11), #fffaf0); padding: 10px 12px; border: 1.8px solid #d97706; clip-path: polygon(9px 0, calc(100% - 9px) 0, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0 calc(100% - 9px), 0 9px);
+    }
+    .hdr-crest { width: 90px; height: 90px; }
+    .hdr h1 { margin: 0 0 3px; font-size: 17.5pt; color: #3a2408; }
+    .hdr-sub { font-size: 8.8pt; color: #4d3b27; }
+    .epic-ribbon {
+      display: inline-block;
+      padding: 2px 12px;
+      margin-bottom: 4px;
+      font-size: 7.8pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #7a531d, #d97706);
+      color: #ffffff;
+      border-radius: 3px;
+      clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    }
+    .epic-title-line {
+      font-style: italic;
+      font-weight: 700;
+      color: #d97706;
+      font-size: 10pt;
+      margin-bottom: 2px;
+    }
+    .cls-divider {
+      display: flex;
+      justify-content: center;
+      margin: 4px 0 6px;
+    }
+    .cls-divider svg { width: 290px; height: 18px; }
+
+    .epic-power-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-bottom: 8px;
+      padding: 6px 8px;
+      border: 1.5px solid #d97706;
+      background: linear-gradient(135deg, rgba(217, 119, 6, 0.11), #f9f2e2);
+      clip-path: polygon(9px 0, calc(100% - 9px) 0, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0 calc(100% - 9px), 0 9px);
+    }
+    .ep-box .k { font-size: 7pt; text-transform: uppercase; color: #d97706; font-weight: 700; }
+    .ep-box .v { font-size: 8.4pt; font-weight: 700; color: #3a2408; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-bottom: 8px; }
+    .box {
+      border: 1.4px solid #d97706;
+      border-radius: 0px;
+      clip-path: polygon(9px 0, calc(100% - 9px) 0, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0 calc(100% - 9px), 0 9px);
+      padding: 7px 9px;
+      background: #fffaf0;
+      break-inside: avoid;
+      margin-bottom: 7px;
+    }
+    .box h2 {
+      margin: 0 0 5px;
+      font-size: 9.5pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #d97706;
+      border-bottom: 1px solid #d6c096;
+      padding-bottom: 2px;
+    }
+    .stats-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-bottom: 8px; }
+    .stat-card {
+      border: 1.4px solid #d97706;
+      border-radius: 0px;
+      clip-path: polygon(9px 0, calc(100% - 9px) 0, 100% 9px, 100% calc(100% - 9px), calc(100% - 9px) 100%, 9px 100%, 0 calc(100% - 9px), 0 9px);
+      text-align: center;
+      padding: 5px 4px;
+      background: #f9f2e2;
+    }
+    .stat-card .lbl { font-size: 7.8pt; font-weight: 700; color: #d97706; }
+    .stat-card .mod { font-size: 14.5pt; font-weight: 700; color: #1c1610; }
+    .stat-card .scr { font-size: 9pt; color: #3a2408; font-weight: 600; }
+    .stat-card .brk { font-size: 6.5pt; color: #4d3b27; margin-top: 2px; line-height: 1.15; }
+    .combat-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 8px; }
+    .c-pill {
+      border: 1.4px solid #9d7b46;
+      border-radius: 0px;
+      padding: 5px;
+      text-align: center;
+      background: #f6eedb;
+    }
+    .c-pill .v { font-size: 12pt; font-weight: 700; color: #3a2408; }
+    .c-pill .k { font-size: 7pt; text-transform: uppercase; color: #4d3b27; }
+    table { width: 100%; border-collapse: collapse; font-size: 8.3pt; }
+    th, td { border: 1px solid #d6c096; padding: 3px 5px; text-align: left; vertical-align: top; }
+    th { background: rgba(217, 119, 6, 0.11); font-weight: 700; color: #3a2408; }
+    .skills-cols { column-count: 2; column-gap: 10px; font-size: 8.1pt; }
+    .sk-row { display: flex; justify-content: space-between; border-bottom: 1px dotted #d6c096; padding: 1px 0; }
+    .page-break {
+      page-break-before: always;
+      padding-top: 4px;
+      position: relative;
+      padding: 12px 14px; border: 2px solid #7a531d; outline: 1px solid #d97706; outline-offset: 2px; margin-top: 8px;
+    }
+    .page-title {
+      font-size: 12.5pt;
+      color: #3a2408;
+      border-bottom: 2px solid #d97706;
+      padding-bottom: 3px;
+      padding: 2px 26px 4px; text-align: center;
+      margin: 0 0 7px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .card-entry {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      border: 1px solid #d6c096;
+      border-left: 3.5px solid #d97706;
+      border-radius: 0px;
+      padding: 5px 8px;
+      margin-bottom: 5px;
+      background: #fffdf7;
+      break-inside: avoid;
+    }
+    .card-entry.epic-card {
+      border-color: #d97706;
+      background: linear-gradient(135deg, rgba(217, 119, 6, 0.11), #fffdf7);
+    }
+    .card-svg { width: 28px; height: 28px; flex-shrink: 0; }
+    .card-body { flex: 1; font-size: 8.6pt; }
+    .card-title { font-weight: 700; color: #3a2408; font-size: 9.2pt; }
+    .card-meta { font-size: 7.7pt; color: #4d3b27; margin: 1px 0 2px; }
+    .summon-card {
+      border: 1.4px solid #d97706;
+      border-radius: 0px;
+      padding: 8px 10px;
+      margin-bottom: 8px;
+      background: #fdf6e7;
+      break-inside: avoid;
+    }
+    .summon-hdr {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1.5px solid #d6c096;
+      padding-bottom: 5px;
+      margin-bottom: 5px;
+    }
+    .summon-stats {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 4px;
+      text-align: center;
+      margin: 5px 0;
+      font-size: 8.1pt;
+      background: #f6eedb;
+      padding: 4px;
+      border-radius: 0px;
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <span>Тема: Обсидіан і Золото (Скошені таблички) × Клас: Вознесений / Жрець (Сонячний німб і святий орден) • Рівень 30</span>
+    <button onclick="window.print()">Друкувати / Зберегти як PDF</button>
+  </div>
+  <div class="sheet-page">
+    
+      <div class="ep-corner ep-tl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-tr"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-bl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-br"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+    
+    <!-- СТОРІНКА 1: ОСНОВНИЙ БОЙОВИЙ ЛИСТ -->
+    <div class="hdr">
+      <div class="hdr-crest"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <polygon points="60,2 67,14 78,7 74,20 46,20 42,7 53,14" fill="#fbbf24" opacity="0.9"/><circle cx="60" cy="60" r="57" stroke="#fbbf24" stroke-width="1.3" stroke-dasharray="2 4" opacity="0.8"/>
+      <circle cx="60" cy="60" r="54" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 4" opacity="0.72"/>
+      <polygon points="60,8 105,34 105,86 60,112 15,86 15,34" stroke="#d4af37" stroke-width="1.6" opacity="0.58" transform="rotate(45 60 60)"/>
+      <circle cx="60" cy="60" r="40" fill="rgba(16,13,22,0.88)" stroke="#fbbf24" stroke-width="2.2"/>
+      <g transform="translate(28,28)" stroke="#fbbf24" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+      <div>
+        <div class="epic-ribbon">★ ЕПІЧНА СПАДЩИНА • ФІНАЛЬНИЙ ЯРУС (Рів. 30) ★</div>
+        <h1>Серафін Світанкова Іскра (Seraphin Dawnspark)</h1>
+        <div class="epic-title-line">«Напівбог Аксіоматичного Світла»</div>
+        <div class="hdr-sub">
+          <strong>Рівень 30/30</strong> • Жрець (Cleric) [2014] 20 — Домен порядку (Order Domain) [TCE] / Вознесений (Ascendant) [Epic 10]<br/>
+          <strong>Раса/Вид:</strong> Аасімар (Aasimar) • <strong>Передісторія:</strong> Послушник (Acolyte) • <strong>Світогляд:</strong> Хаотично-добрий (Chaotic Good)<br/>
+          <strong>Триєдність:</strong> Мультиклас без вимог (BG3) • Магія без ліміту за хід • Старт: Рівні 29–30 (Фінальний ярус) • Золото: 305015 зм
+        </div>
+      </div>
+    </div>
+
+    
+      <div class="epic-power-strip">
+        <div class="ep-box">
+          <div class="k">Епічний клас і ресурс</div>
+          <div class="v">Вознесений (Ascendant) (10): Божественних іскор: 5/ДВ • Епічна магія: III ранг • Мін. 10 на d20 з Іскрою</div>
+        </div>
+        <div class="ep-box">
+          <div class="k">Епічна магія (I / II / III)</div>
+          <div class="v">I:3 | II:2 | III:1</div>
+        </div>
+        <div class="ep-box">
+          <div class="k">Класове оформлення</div>
+          <div class="v">Вознесений / Жрець</div>
+        </div>
+        <div class="ep-box">
+          <div class="k">Стеля характеристик</div>
+          <div class="v">До 30 • Налаштувань: 3/3</div>
+        </div>
+      </div>
+    
+
+    <div class="stats-row">
+      
+          <div class="stat-card">
+            <div class="lbl">СИЛ</div>
+            <div class="mod">+2</div>
+            <div class="scr">14</div>
+            <div class="brk">База 14</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">СПР</div>
+            <div class="mod">+0</div>
+            <div class="scr">10</div>
+            <div class="brk">База 10</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">СТА</div>
+            <div class="mod">+5</div>
+            <div class="scr">21</div>
+            <div class="brk">База 14: +1 Походження (+1), +1 Стійкий: Статура (Resilient: Constitution), +1 ASI Рів.12, +1 ASI Рів.16, +1 ASI Рів.16, +1 Епічне ASI Рів.27, +1 Епічне ASI Рів.29</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">ІНТ</div>
+            <div class="mod">+0</div>
+            <div class="scr">10</div>
+            <div class="brk">База 10</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">МУД</div>
+            <div class="mod">+10</div>
+            <div class="scr">30</div>
+            <div class="brk">База 15: +2 Походження (+2), +1 ASI Рів.4, +1 ASI Рів.4, +1 ASI Рів.12, +1 Епічне благословення: Пам'ять заклинань (Boon of Spell Recall), +1 Епічне ASI Рів.21, +1 Епічне ASI Рів.21, +1 Епічне ASI Рів.23, +1 Епічне ASI Рів.23, +1 Епічне ASI Рів.25, +1 Епічне ASI Рів.25, +1 Епічне ASI Рів.27, +1 Епічне ASI Рів.29, +1 Книга піднесених діянь (Book of Exalted Deeds)</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">ХАР</div>
+            <div class="mod">+1</div>
+            <div class="scr">12</div>
+            <div class="brk">База 12</div>
+          </div>
+        
+    </div>
+
+    <div class="combat-strip">
+      <div class="c-pill"><div class="v">25</div><div class="k">КБ (Егіда Вічного (Aegis of the Eternal))</div></div>
+      <div class="c-pill"><div class="v">303</div><div class="k">Макс. ХП</div></div>
+      <div class="c-pill"><div class="v">+0</div><div class="k">Ініціатива (d20)</div></div>
+      <div class="c-pill"><div class="v">30 фт</div><div class="k">Швидкість</div></div>
+      <div class="c-pill"><div class="v">+9</div><div class="k">БМ • Атак: 1 • БД: 1</div></div>
+    </div>
+
+    <div class="cls-divider"><svg viewBox="0 0 360 22" fill="none"><line x1="6" y1="11" x2="158" y2="11" stroke="#7a531d" stroke-width="1.7"/><line x1="202" y1="11" x2="354" y2="11" stroke="#7a531d" stroke-width="1.7"/><circle cx="180" cy="11" r="8" stroke="#d97706" stroke-width="1.8"/><path d="M180 2v18M171 11h18" stroke="#7a531d" stroke-width="1.6"/></svg></div>
+
+    <div class="grid-2">
+      <div class="box">
+        <h2>Рятівні кидки (Saving Throws)</h2>
+        <div class="skills-cols">
+          
+            <div class="sk-row">
+              <span>○ Сила (Strength)</span>
+              <strong>+6</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Спритність (Dexterity)</span>
+              <strong>+4</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Статура (Constitution)</span>
+              <strong>+18</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Інтелект (Intelligence)</span>
+              <strong>+13</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Мудрість (Wisdom)</span>
+              <strong>+23</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Харизма (Charisma)</span>
+              <strong>+14</strong>
+            </div>
+          
+        </div>
+        <h2 style="margin-top:7px;">Навички (Skills)</h2>
+        <div class="skills-cols">
+          
+            <div class="sk-row">
+              <span>● Атлетика (Athletics)</span>
+              <strong>+11</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Акробатика (Acrobatics)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Спритність рук (Sleight of Hand)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Скритність (Stealth)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Магія (Arcana)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Історія (History)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Розслідування (Investigation)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Природа (Nature)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Релігія (Religion)</span>
+              <strong>+9</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Догляд за тваринами (Animal Handling)</span>
+              <strong>+10</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Проникливість (Insight)</span>
+              <strong>+19</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Медицина (Medicine)</span>
+              <strong>+10</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Сприйнятливість (Perception)</span>
+              <strong>+19</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Виживання (Survival)</span>
+              <strong>+10</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Обман (Deception)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Залякування (Intimidation)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Виступ (Performance)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Переконання (Persuasion)</span>
+              <strong>+1</strong>
+            </div>
+          
+        </div>
+      </div>
+
+      <div class="box">
+        <h2>Атаки, Майстерності [2024] та Збройові дії [BG3]</h2>
+        <table>
+          <thead><tr><th>Зброя</th><th>Влуч.</th><th>Шкода</th><th>Властивість</th></tr></thead>
+          <tbody>
+            
+              <tr>
+                <td><strong>Беззбройний удар (Unarmed Strike)</strong></td>
+                <td>+11</td>
+                <td>1+2 Дробяча</td>
+                <td>Поштовх / Захоплення (Shove / Grapple)<br/><span style="font-size:7.4pt;color:#4d3b27;">Захоплення або Поштовх [2024]</span></td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <div style="margin-top:5px;font-size:8.2pt;">
+          <strong>Опори/Імунітети:</strong> Некротична (Necrotic), Промениста (Radiant), Уся не-Епічна шкода<br/>
+          <strong>Володіння:</strong> Легкі, середні обладунки, щити; Проста зброя<br/>
+          <strong>Налаштування (Attunement):</strong> 3/3
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Прогресія рівнів (1–30) та Нотатки</h2>
+      <div style="font-size:8pt;column-count:3;column-gap:10px;">
+        
+          <div><strong>Рів.1:</strong> Жрець (Cleric) [2014] (1)</div>
+        
+          <div><strong>Рів.2:</strong> Жрець (Cleric) [2014] (2)</div>
+        
+          <div><strong>Рів.3:</strong> Жрець (Cleric) [2014] (3) — Домен порядку (Order Domain) [TCE]</div>
+        
+          <div><strong>Рів.4:</strong> Жрець (Cleric) [2014] (4)</div>
+        
+          <div><strong>Рів.5:</strong> Жрець (Cleric) [2014] (5)</div>
+        
+          <div><strong>Рів.6:</strong> Жрець (Cleric) [2014] (6)</div>
+        
+          <div><strong>Рів.7:</strong> Жрець (Cleric) [2014] (7)</div>
+        
+          <div><strong>Рів.8:</strong> Жрець (Cleric) [2014] (8)</div>
+        
+          <div><strong>Рів.9:</strong> Жрець (Cleric) [2014] (9)</div>
+        
+          <div><strong>Рів.10:</strong> Жрець (Cleric) [2014] (10)</div>
+        
+          <div><strong>Рів.11:</strong> Жрець (Cleric) [2014] (11)</div>
+        
+          <div><strong>Рів.12:</strong> Жрець (Cleric) [2014] (12)</div>
+        
+          <div><strong>Рів.13:</strong> Жрець (Cleric) [2014] (13)</div>
+        
+          <div><strong>Рів.14:</strong> Жрець (Cleric) [2014] (14)</div>
+        
+          <div><strong>Рів.15:</strong> Жрець (Cleric) [2014] (15)</div>
+        
+          <div><strong>Рів.16:</strong> Жрець (Cleric) [2014] (16)</div>
+        
+          <div><strong>Рів.17:</strong> Жрець (Cleric) [2014] (17)</div>
+        
+          <div><strong>Рів.18:</strong> Жрець (Cleric) [2014] (18)</div>
+        
+          <div><strong>Рів.19:</strong> Жрець (Cleric) [2014] (19)</div>
+        
+          <div><strong>Рів.20:</strong> Жрець (Cleric) [2014] (20)</div>
+        
+          <div><strong>Рів.21:</strong> Вознесений (Ascendant) [Epic] (1)</div>
+        
+          <div><strong>Рів.22:</strong> Вознесений (Ascendant) [Epic] (2)</div>
+        
+          <div><strong>Рів.23:</strong> Вознесений (Ascendant) [Epic] (3)</div>
+        
+          <div><strong>Рів.24:</strong> Вознесений (Ascendant) [Epic] (4)</div>
+        
+          <div><strong>Рів.25:</strong> Вознесений (Ascendant) [Epic] (5)</div>
+        
+          <div><strong>Рів.26:</strong> Вознесений (Ascendant) [Epic] (6)</div>
+        
+          <div><strong>Рів.27:</strong> Вознесений (Ascendant) [Epic] (7)</div>
+        
+          <div><strong>Рів.28:</strong> Вознесений (Ascendant) [Epic] (8)</div>
+        
+          <div><strong>Рів.29:</strong> Вознесений (Ascendant) [Epic] (9)</div>
+        
+          <div><strong>Рів.30:</strong> Вознесений (Ascendant) [Epic] (10)</div>
+        
+      </div>
+      <div style="margin-top:5px;font-size:8.2pt;border-top:1px solid #d6c096;padding-top:4px;">Рівень 30 Вознесений (Ascendant), Домен порядку (Order Domain 26 р. з Campaign Codex), Божественний супутник.</div>
+    </div>
+
+    <!-- СТОРІНКА 2: ПОВНІ ОПИСИ РАСИ, ПЕРЕДІСТОРІЇ, БАЗОВИХ ТА ЕПІЧНИХ ВМІНЬ, ПІДКЛАСІВ І РИС -->
+    <div class="page-break">
+      
+      <div class="ep-corner ep-tl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-tr"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-bl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-br"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+    
+      <h1 class="page-title">Сторінка умінь: Раса, Класи, Епічні класи (21–30), Підкласи та Риси</h1>
+      <div class="cls-divider"><svg viewBox="0 0 360 22" fill="none"><line x1="6" y1="11" x2="158" y2="11" stroke="#7a531d" stroke-width="1.7"/><line x1="202" y1="11" x2="354" y2="11" stroke="#7a531d" stroke-width="1.7"/><circle cx="180" cy="11" r="8" stroke="#d97706" stroke-width="1.8"/><path d="M180 2v18M171 11h18" stroke="#7a531d" stroke-width="1.6"/></svg></div>
+
+      <div class="card-entry">
+        <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ukmnznp" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ukmnznp)"/>
+      <circle cx="32" cy="32" r="28" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="6.7" cy="37.8" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="57.3" cy="26.2" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="10.1" cy="39.2" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M12 24c6-7 14-5 20 4 6-9 14-11 20-4-4 10-11 16-20 19-9-3-16-9-20-19z"/><circle cx="32" cy="18" r="4"/>
+      </g>
+    </svg></div>
+        <div class="card-body">
+          <div class="card-title">Раса / Вид: Аасімар (Aasimar) [2014 / 2024]</div>
+          <div class="card-meta">Розмір: Середній • Швидкість: 30 фт • Темний зір: 60 фт</div>
+          <div>• Небесний опір (некротика й промениста), Цілющі руки (лікування рівне БМ d4 або рівню)<br/>• Небесне одкровення (3-й): Крила (Політ 30 фт), Промениста душа або Внутрішнє сяйво Бонусною дією!</div>
+        </div>
+      </div>
+
+      <div class="card-entry">
+        <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u22dnnq" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u22dnnq)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="15.3" cy="12.1" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="48.7" cy="51.9" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="15.2" cy="47.7" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <circle cx="32" cy="28" r="10"/><path d="M32 12v38M22 40h20"/>
+      </g>
+    </svg></div>
+        <div class="card-body">
+          <div class="card-title">Передісторія: Послушник (Acolyte) [2014 / 2024 / BG3]</div>
+          <div class="card-meta">Навички: Проникливість (Insight), Релігія (Religion) • Інструменти: Набір каліграфа (Calligrapher's Supplies)</div>
+          <div>Служитель храму. Дає Рису походження: Посвячений у магію (Жрець) [2024].</div>
+        </div>
+      </div>
+
+      
+        <div class="card-entry ">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u5aeqnr" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u5aeqnr)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="32.0" cy="6.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="32.0" cy="58.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="53.8" cy="39.4" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <circle cx="32" cy="28" r="10"/><path d="M32 12v38M22 40h20"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Риса: Цілитель (Healer) [2024]</div>
+            <div class="card-meta">Джерело: Риса походження (Origin Feat) • Редакція: 2024</div>
+            <div>Перекид 1 на кубиках лікування + Дією використання Набору цілителя для витрати Кістки здоров'я союзника (+БМ).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry ">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u2s5cns" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u2s5cns)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#d4af37" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#d4af37" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="25.7" cy="57.2" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="38.3" cy="6.8" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="54.4" cy="37.1" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <rect x="18" y="18" width="28" height="28" rx="6"/><circle cx="32" cy="32" r="6"/><path d="M32 18v6M32 40v6M18 32h6M40 32h6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Риса: Стійкий: Статура (Resilient: Constitution)</div>
+            <div class="card-meta">Джерело: Рівень 8 (Жрець (Cleric)) • Редакція: 2014 / 2024 / BG3</div>
+            <div>+1 СТА та володіння рятівними кидками Статури (найкращий захист Концентрації!).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ub3ent" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ub3ent)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="53.8" cy="17.8" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="10.2" cy="46.2" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="11.5" cy="21.6" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M32 10l6 14 15 2-11 10 3 15-13-7-13 7 3-15-11-10 15-2 6-14z"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Риса: Епічне благословення: Пам'ять заклинань (Boon of Spell Recall)</div>
+            <div class="card-meta">Джерело: Рівень 19 (Жрець (Cleric)) • Редакція: 2024 (19+)</div>
+            <div>+1 ІНТ/МУД/ХАР (до 30); при касті заклинань 1–4 рівня з коміркою має шанс не витратити слот (якщо 1d4 = рівню слота).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ufevanu" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ufevanu)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="49.1" cy="51.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="14.9" cy="12.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="54.8" cy="34.7" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="28" r="10"/><path d="M32 12v38M22 40h20"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Епічна риса: Дарувальник життя (Giver of Life)</div>
+            <div class="card-meta">Джерело: Епічний рів. 21 (Вознесений (Ascendant)) • Редакція: Epic Legacy HH2</div>
+            <div>Усе ваше зцілення подвоюється, а воскресіння не вимагає діамантів для союзників 1/ДВ.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uglwmnv" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uglwmnv)"/>
+      <circle cx="32" cy="32" r="28" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="10.0" cy="45.8" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="54.0" cy="18.2" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="29.8" cy="54.9" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <polygon points="32,12 48,38 16,38"/><polygon points="32,52 16,26 48,26"/><circle cx="32" cy="32" r="4"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Епічна риса: Надзвичайна зосередженість (Extraordinary Focus)</div>
+            <div class="card-meta">Джерело: Епічний рів. 25 (Вознесений (Ascendant)) • Редакція: Epic Legacy HH2</div>
+            <div>Епічна перевага на перевірки Концентрації +1 до всіх сейвів; можете тримати концентрацію навіть без свідомості.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-udooxnw" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-udooxnw)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="14.9" cy="51.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="49.1" cy="12.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="54.9" cy="29.5" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M32 10l6 14 15 2-11 10 3 15-13-7-13 7 3-15-11-10 15-2 6-14z"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Епічна риса: Парагон (Paragon)</div>
+            <div class="card-meta">Джерело: Епічний рів. 29 (Вознесений (Ascendant)) • Редакція: Epic Legacy HH2</div>
+            <div>+1 до Бонусу майстерності (зростає до +7..+9!) для всіх атак, навичок, сейвів і DC.</div>
+          </div>
+        </div>
+      
+
+      
+
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uho7lnx" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uho7lnx)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="14.3" cy="51.0" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="49.7" cy="13.0" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="38.7" cy="54.0" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Підклас: Домен порядку (Order Domain) [TCE]</div>
+            <div class="card-meta">Клас: Жрець (Cleric) [2014]</div>
+            <div>Домен на 1-му рівні! Божественний канал (Channel Divinity) 1/2/3 заряди.</div>
+          </div>
+        </div>
+      
+
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ufqiny" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ufqiny)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="7.4" cy="23.5" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="56.6" cy="40.5" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="25.0" cy="53.9" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Епічне продовження підкласу (26 р.): Епічний Домен порядку (Axiomatic Law)</div>
+            <div class="card-meta">Вознесений (Ascendant) • Для: Домен порядку (Order Domain) [TCE] • Джерело: Epic Legacy CC (ст. 206)</div>
+            <div>Додає заклинання Поневолення (Enslave); поки активна Божественна іскра, генерує ауру 60 фт, що дозволяє примусово змінити будь-який d20 у зоні на 11!</div>
+          </div>
+        </div>
+      
+
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ujhgtnz" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ujhgtnz)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="48.0" cy="11.5" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="16.0" cy="52.5" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="32.6" cy="55.0" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Божественний орден (Divine Order) [2024] / Домен [2014/BG3]</div>
+            <div class="card-meta">Жрець (Cleric) [2014] • Рівень класу 1</div>
+            <div>Захисник (важка броня й бойова зброя) або Тауматург (+1 замовляння і +МУД до Магії/Релігії).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ucbz6o0" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ucbz6o0)"/>
+      <circle cx="32" cy="32" r="28" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="25.3" cy="6.9" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="38.7" cy="57.1" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="54.9" cy="30.0" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Божественний канал (Channel Divinity) та Вигнання нежиті (Turn Undead)</div>
+            <div class="card-meta">Жрець (Cleric) [2014] • Рівень класу 2</div>
+            <div>Магічний ефект домену або вигнання/знищення нежиті на 30 фт.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uh3ceo1" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uh3ceo1)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="18.2" cy="10.0" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="45.8" cy="54.0" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="48.5" cy="48.1" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Знищення нежиті / Обпалення нежиті (Sear Undead) [2024]</div>
+            <div class="card-meta">Жрець (Cleric) [2014] • Рівень класу 5</div>
+            <div>[2024]: Вигнання нежиті додатково завдає (МУД)d8 променистої шкоди всій нежиті в зоні!</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uqyio2" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uqyio2)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#e06d70" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#e06d70" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="56.9" cy="24.4" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="7.1" cy="39.6" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="9.2" cy="35.2" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Божественне втручання (Divine Intervention)</div>
+            <div class="card-meta">Жрець (Cleric) [2014] • Рівень класу 10</div>
+            <div>[2024]: Дією кастує будь-яке заклинання Жреця ≤5 рівня без комірки та матеріальних компонентів (1/ДВ)!</div>
+          </div>
+        </div>
+      
+
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ubyrfo3" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ubyrfo3)"/>
+      <circle cx="32" cy="32" r="28" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="8.8" cy="20.2" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="55.2" cy="43.8" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="42.1" cy="52.7" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[21 р.] Діяння віри (Acts of Faith)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>Використовує Мудрість замість характеристики будь-якої навички з володінням; доменні закляття ≤4 рівня кастуються як 5-го рівня.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uehyro4" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uehyro4)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="9.3" cy="19.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="54.7" cy="44.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="47.8" cy="15.3" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[21 р.] Епічне вдосконалення та Риса (21 р.)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>+2 ІРП (ліміт 30), 1 Епічна риса і +1 володіння рятівним кидком.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ubi10o5" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ubi10o5)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="6.9" cy="38.7" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="57.1" cy="25.3" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="9.1" cy="30.4" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[22 р.] Божественна іскра (Divine Spark) та Епічне чаклування</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>Бонусною дією активує Іскру (d20 &lt; 10 стає 10 для атак/сейвів/навичок). Доступ до Епічних заклять I рангу.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ubw5to6" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ubw5to6)"/>
+      <circle cx="32" cy="32" r="28" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="16.0" cy="52.5" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="48.0" cy="11.5" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="55.0" cy="32.7" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[23 р.] Епічне вдосконалення характеристик (23 р.)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>+2 до характеристик (ліміт 30).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ukzoqo7" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ukzoqo7)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#fbbf24" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="20.2" cy="8.8" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="43.8" cy="55.2" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="31.0" cy="55.0" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[24 р.] Напівбожественність (Quasi-Deity)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>Епічні закляття II рангу; зняття Концентрації ціною додаткової комірки та безсмертя.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ufjqto8" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ufjqto8)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="36.5" cy="57.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="27.5" cy="6.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="13.9" cy="46.2" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[25 р.] Епічне вдосконалення та Риса (25 р.)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>+2 до характеристик (ліміт 30) і 1 Епічна риса.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uff09o9" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uff09o9)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="55.9" cy="42.2" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="8.1" cy="21.8" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="28.9" cy="9.2" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[26 р.] Епічний домен (Epic Domain)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>Доступ до Епічних заклять III рангу та 26-рівневе вміння Домену Жерця.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ufdkgoa" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ufdkgoa)"/>
+      <circle cx="32" cy="32" r="28" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="11.5" cy="16.0" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="52.5" cy="48.0" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="39.8" cy="10.3" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[27 р.] Епічне вдосконалення характеристик (27 р.)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>+2 до характеристик (ліміт 30). Бонус майстерності +8.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ugzflob" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ugzflob)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="38.7" cy="6.9" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="25.3" cy="57.1" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="33.9" cy="9.1" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[28 р.] Напівбог (Demigod)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>4 Божественні іскри за ДВ; аура божественної величі.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uhk2ioc" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uhk2ioc)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="6.3" cy="36.1" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="57.7" cy="27.9" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="54.8" cy="34.7" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[29 р.] Епічне вдосконалення та Риса (29 р.)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>+2 до характеристик (ліміт 30) і 1 Епічна риса.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u553kod" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u553kod)"/>
+      <circle cx="32" cy="32" r="28" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="40.9" cy="56.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="23.1" cy="7.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="9.0" cy="32.0" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="24" r="9"/><path d="M32 10v5M32 33v21M22 43h20M16 24h7M41 24h7"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[30 р.] Вознесіння (Ascendancy)</div>
+            <div class="card-meta">Вознесений (Ascendant) [Epic Legacy]</div>
+            <div>5 Іскор за ДВ та вершина божественного апофеозу.</div>
+          </div>
+        </div>
+      
+    </div>
+
+    <!-- СТОРІНКА 3: ПОВНИЙ ГРИМУАР ЗАКЛИНАНЬ (0–9 КОЛА ТА ЕПІЧНА МАГІЯ I–III РАНГУ) -->
+    
+      <div class="page-break">
+        
+      <div class="ep-corner ep-tl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-tr"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-bl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-br"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+    
+        <h1 class="page-title">Гримуар заклинань (12) • Save DC 29 • Атака +21</h1>
+        <div class="cls-divider"><svg viewBox="0 0 360 22" fill="none"><line x1="6" y1="11" x2="158" y2="11" stroke="#7a531d" stroke-width="1.7"/><line x1="202" y1="11" x2="354" y2="11" stroke="#7a531d" stroke-width="1.7"/><circle cx="180" cy="11" r="8" stroke="#d97706" stroke-width="1.8"/><path d="M180 2v18M171 11h18" stroke="#7a531d" stroke-width="1.6"/></svg></div>
+        <div class="box">
+          <strong>ECL:</strong> 20 •
+          <strong>Комірки (1–9):</strong> [1р: 4] [2р: 3] [3р: 3] [4р: 3] [5р: 3] [6р: 2] [7р: 2] [8р: 1] [9р: 1]
+           • <strong>Епічні слоти:</strong> [I:3 II:2 III:1]
+          
+        </div>
+        
+          <div class="card-entry ">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u4vy5oe" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#9ee6ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u4vy5oe)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#9ee6ff" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#9ee6ff" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="7.3" cy="24.0" r="1.9" fill="#9ee6ff" opacity="0.85"/>
+      <circle cx="56.7" cy="40.0" r="1.9" fill="#9ee6ff" opacity="0.85"/>
+      <circle cx="32.9" cy="9.0" r="1.1" fill="#9ee6ff" opacity="0.55"/>
+      <g stroke="#9ee6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#9ee6ff">
+        <path d="M12 32c6-9 13-13 20-13s14 4 20 13c-6 9-13 13-20 13s-14-4-20-13z"/><circle cx="32" cy="32" r="6"/><circle cx="32" cy="32" r="2" fill="currentColor"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Наставляння (Guidance) — Замовляння (Cantrip)</div>
+              <div class="card-meta">
+                Школа: divination • Час: 1 Дія • Дистанція: Дотик
+                
+                
+                 • [КОНЦЕНТРАЦІЯ] • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>+1d4 до перевірки навички (Правило Ідентичності: не стакається з другим Наставлянням).</div>
+            </div>
+          </div>
+        
+          <div class="card-entry ">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u3tbkof" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#ff5c4d" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u3tbkof)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#ff5c4d" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="57.5" cy="37.0" r="1.9" fill="#ff5c4d" opacity="0.85"/>
+      <circle cx="6.5" cy="27.0" r="1.9" fill="#ff5c4d" opacity="0.85"/>
+      <circle cx="9.5" cy="36.8" r="1.1" fill="#ff5c4d" opacity="0.55"/>
+      <g stroke="#ff5c4d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#ff5c4d">
+        <path d="M34 11L19 34h12l-3 19 17-24H33l1-18z"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Священне полум'я (Sacred Flame) — Замовляння (Cantrip)</div>
+              <div class="card-meta">
+                Школа: evocation • Час: 1 Дія • Дистанція: 60 фт
+                
+                
+                 • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>Рятівний кидок СПР; 1d8–4d8 променистої шкоди, ігнорує укриття.</div>
+            </div>
+          </div>
+        
+          <div class="card-entry ">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u5943og" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#f472b6" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u5943og)"/>
+      <circle cx="32" cy="32" r="28" stroke="#f472b6" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="19.4" cy="54.7" r="1.9" fill="#f472b6" opacity="0.85"/>
+      <circle cx="44.6" cy="9.3" r="1.9" fill="#f472b6" opacity="0.85"/>
+      <circle cx="49.0" cy="47.5" r="1.1" fill="#f472b6" opacity="0.55"/>
+      <g stroke="#f472b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#f472b6">
+        <path d="M32 49S15 38 15 25a9 9 0 0 1 17-4 9 9 0 0 1 17 4c0 13-17 24-17 24z"/><circle cx="32" cy="27" r="3"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Благословення (Bless) — 1-й рівень</div>
+              <div class="card-meta">
+                Школа: enchantment • Час: 1 Дія • Дистанція: 30 фт
+                
+                
+                 • [КОНЦЕНТРАЦІЯ] • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>+1d4 до атак і рятівних кидків 3+ союзникам.</div>
+            </div>
+          </div>
+        
+          <div class="card-entry ">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uixbnoh" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#f4b942" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uixbnoh)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#f4b942" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#f4b942" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="19.0" cy="54.5" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="45.0" cy="9.5" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="49.6" cy="17.2" r="1.1" fill="#f4b942" opacity="0.55"/>
+      <g stroke="#f4b942" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#f4b942">
+        <circle cx="32" cy="32" r="15" stroke-dasharray="4 3"/><polygon points="32,14 47,41 17,41"/><circle cx="32" cy="32" r="3" fill="currentColor"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Духовні вартові (Spirit Guardians) — 3-й рівень</div>
+              <div class="card-meta">
+                Школа: conjuration • Час: 1 Дія • Дистанція: На себе (15 фт)
+                
+                
+                 • [КОНЦЕНТРАЦІЯ] • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>3d8 променистої/некротичної шкоди в аурі 15 фт (+рух еманації [2024] 1/раунд).</div>
+            </div>
+          </div>
+        
+          <div class="card-entry ">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ugtmqoi" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5eead4" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ugtmqoi)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#5eead4" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="32.9" cy="6.0" r="1.9" fill="#5eead4" opacity="0.85"/>
+      <circle cx="31.1" cy="58.0" r="1.9" fill="#5eead4" opacity="0.85"/>
+      <circle cx="27.9" cy="9.4" r="1.1" fill="#5eead4" opacity="0.55"/>
+      <g stroke="#5eead4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5eead4">
+        <path d="M22 28a10 10 0 1 1 20 0c0 5-3 8-4 11H26c-1-3-4-6-4-11z"/><circle cx="28" cy="28" r="2" fill="currentColor"/><circle cx="36" cy="28" r="2" fill="currentColor"/><path d="M28 43v5M32 43v5M36 43v5"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Відродження (Revivify) — 3-й рівень</div>
+              <div class="card-meta">
+                Школа: necromancy • Час: 1 Дія • Дистанція: Дотик
+                
+                
+                 • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>Оживляє союзника протягом 1 хвилини (діамант 300 зм).</div>
+            </div>
+          </div>
+        
+          <div class="card-entry ">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u9qmcoj" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u9qmcoj)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#5db2ff" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#5db2ff" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="13.3" cy="50.1" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="50.7" cy="13.9" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="28.9" cy="9.2" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M18 16l14-5 14 5v15c0 10-6 17-14 21-8-4-14-11-14-21V16z"/><circle cx="32" cy="31" r="6"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Зцілення (Heal) — 6-й рівень</div>
+              <div class="card-meta">
+                Школа: abjuration • Час: 1 Дія • Дистанція: 60 фт
+                
+                
+                 • Редакції: 2014 / 2024 / BG3
+              </div>
+              <div>Миттєво відновлює 70 ХП і знімає сліпоту/глухоту/хвороби.</div>
+            </div>
+          </div>
+        
+          <div class="card-entry ">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u28yjok" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#f4b942" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u28yjok)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#f4b942" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="8.8" cy="43.8" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="55.2" cy="20.2" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="46.5" cy="49.9" r="1.1" fill="#f4b942" opacity="0.55"/>
+      <g stroke="#f4b942" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#f4b942">
+        <circle cx="32" cy="32" r="15" stroke-dasharray="4 3"/><polygon points="32,14 47,41 17,41"/><circle cx="32" cy="32" r="3" fill="currentColor"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Виклик небожителя (Conjure Celestial) — 7-й рівень</div>
+              <div class="card-meta">
+                Школа: conjuration • Час: 1 Дія • Дистанція: 90 фт
+                
+                
+                 • [КОНЦЕНТРАЦІЯ] • Редакції: 2014 / 2024
+              </div>
+              <div>[2024]: потужний стовп світла 4d12 лікування або 6d12 променистої шкоди!</div>
+            </div>
+          </div>
+        
+          <div class="card-entry ">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uey3nol" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uey3nol)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#5db2ff" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#5db2ff" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="22.3" cy="56.1" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="41.7" cy="7.9" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="46.0" cy="13.7" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M18 16l14-5 14 5v15c0 10-6 17-14 21-8-4-14-11-14-21V16z"/><circle cx="32" cy="31" r="6"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Священна аура (Holy Aura) — 8-й рівень</div>
+              <div class="card-meta">
+                Школа: abjuration • Час: 1 Дія • Дистанція: На себе (30 фт)
+                
+                
+                 • [КОНЦЕНТРАЦІЯ] • Редакції: 2014 / 2024
+              </div>
+              <div>Перевага на ВСІ рятівні кидки союзників і перешкода атакам по них.</div>
+            </div>
+          </div>
+        
+          <div class="card-entry ">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ui2jpom" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#5db2ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ui2jpom)"/>
+      <circle cx="32" cy="32" r="28" stroke="#5db2ff" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="41.7" cy="7.9" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="22.3" cy="56.1" r="1.9" fill="#5db2ff" opacity="0.85"/>
+      <circle cx="55.0" cy="31.1" r="1.1" fill="#5db2ff" opacity="0.55"/>
+      <g stroke="#5db2ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#5db2ff">
+        <path d="M18 16l14-5 14 5v15c0 10-6 17-14 21-8-4-14-11-14-21V16z"/><circle cx="32" cy="31" r="6"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Масове зцілення (Mass Heal) — 9-й рівень</div>
+              <div class="card-meta">
+                Школа: abjuration • Час: 1 Дія • Дистанція: 60 фт
+                
+                
+                 • Редакції: 2014 / 2024
+              </div>
+              <div>Розподіляє 700 ХП лікування між союзниками.</div>
+            </div>
+          </div>
+        
+          <div class="card-entry epic-card">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u9kweon" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#f4b942" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u9kweon)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#f4b942" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#f4b942" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="56.6" cy="23.5" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="7.4" cy="40.5" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="27.5" cy="9.4" r="1.1" fill="#f4b942" opacity="0.55"/>
+      <g stroke="#f4b942" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#f4b942">
+        <circle cx="32" cy="32" r="15" stroke-dasharray="4 3"/><polygon points="32,14 47,41 17,41"/><circle cx="32" cy="32" r="3" fill="currentColor"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Божественний супутник (Divine Companion) — Епічне заклинання 1-го рангу</div>
+              <div class="card-meta">
+                Школа: conjuration • Час: 1 год • Дистанція: 10 фт
+                 • Тривалість: Постійно
+                 • Компоненти: В, С
+                 • Редакції: Epic Legacy CC I ранг (Вознесений)
+              </div>
+              <div>Прикликає невразливу істоту з чистої божественної сутності (додає силу обраної характеристики Вознесеного).</div>
+            </div>
+          </div>
+        
+          <div class="card-entry epic-card">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u9qlzoo" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#ff5c4d" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u9qlzoo)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#ff5c4d" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="22.3" cy="56.1" r="1.9" fill="#ff5c4d" opacity="0.85"/>
+      <circle cx="41.7" cy="7.9" r="1.9" fill="#ff5c4d" opacity="0.85"/>
+      <circle cx="38.9" cy="10.1" r="1.1" fill="#ff5c4d" opacity="0.55"/>
+      <g stroke="#ff5c4d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#ff5c4d">
+        <path d="M34 11L19 34h12l-3 19 17-24H33l1-18z"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Апокаліпсис (Apocalypse) — Епічне заклинання 3-го рангу</div>
+              <div class="card-meta">
+                Школа: evocation • Час: 1 Дія / 1 год • Дистанція: 1 миля
+                 • Тривалість: 1 год
+                 • Компоненти: В, С, М
+                 • [РИТУАЛ] • Редакції: Epic Legacy III ранг (Ритуал)
+              </div>
+              <div>Обрушує метеорити, чуму й арканні блискавки в радіусі 1 милі на 40d12 шкоди.</div>
+            </div>
+          </div>
+        
+          <div class="card-entry epic-card">
+            <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ug1uyop" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#f4b942" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ug1uyop)"/>
+      <circle cx="32" cy="32" r="28" stroke="#f4b942" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="7.3" cy="24.0" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="56.7" cy="40.0" r="1.9" fill="#f4b942" opacity="0.85"/>
+      <circle cx="50.1" cy="17.8" r="1.1" fill="#f4b942" opacity="0.55"/>
+      <g stroke="#f4b942" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#f4b942">
+        <circle cx="32" cy="32" r="15" stroke-dasharray="4 3"/><polygon points="32,14 47,41 17,41"/><circle cx="32" cy="32" r="3" fill="currentColor"/>
+      </g>
+    </svg></div>
+            <div class="card-body">
+              <div class="card-title">Диво (Miracle) — Епічне заклинання 3-го рангу</div>
+              <div class="card-meta">
+                Школа: conjuration • Час: 1 Дія • Дистанція: Необмежена
+                 • Тривалість: Миттєво
+                 • Компоненти: В
+                 • [РИТУАЛ] • Редакції: Epic Legacy III ранг (Ритуал)
+              </div>
+              <div>Істинна божественна інтервенція: може повернути вимерлий народ, змінити закон реальності або воскресити вбитих богів.</div>
+            </div>
+          </div>
+        
+      </div>
+    
+
+    <!-- СТОРІНКА 4: ПОВНИЙ ОПИС ПРЕДМЕТІВ, РЕЛІКВІЙ ТА ФАНТАСТИЧНИХ МАШИН -->
+    
+      <div class="page-break">
+        
+      <div class="ep-corner ep-tl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-tr"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-bl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-br"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+    
+        <h1 class="page-title">Інвентар, Зброя, Обладунки, Магічні предмети та Реліквії (3)</h1>
+        <div class="cls-divider"><svg viewBox="0 0 360 22" fill="none"><line x1="6" y1="11" x2="158" y2="11" stroke="#7a531d" stroke-width="1.7"/><line x1="202" y1="11" x2="354" y2="11" stroke="#7a531d" stroke-width="1.7"/><circle cx="180" cy="11" r="8" stroke="#d97706" stroke-width="1.8"/><path d="M180 2v18M171 11h18" stroke="#7a531d" stroke-width="1.6"/></svg></div>
+        <div class="box">
+          <strong>Золото:</strong> 305015 зм • <strong>Налаштування (Attunement):</strong> 3/3
+        </div>
+        
+            <div class="card-entry epic-card">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ueigtoq" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#ff4d6d" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#2a0e16" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ueigtoq)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#ff4d6d" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#ff4d6d" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="27.5" cy="57.6" r="1.9" fill="#ff4d6d" opacity="0.85"/>
+      <circle cx="36.5" cy="6.4" r="1.9" fill="#ff4d6d" opacity="0.85"/>
+      <circle cx="9.0" cy="33.2" r="1.1" fill="#ff4d6d" opacity="0.55"/>
+      <g stroke="#ff4d6d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#ff4d6d">
+        <path d="M16 17l10-5 6 4 6-4 10 5 4 12-7 4v16H19V33l-7-4 4-12z"/><path d="M32 16v33M21 28h22"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Егіда Вічного (Aegis of the Eternal)</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Налаштований ✓ • Артефакт / Реліквія (Artifact / Relic) • Обладунок (Лати)</div>
+                <div>Незламні лати-реліквія (КБ = 25!, +3 до всіх сейвів). Недолік (Bane): ви змушені вічно захищати слабких і приймати виклик будь-якого Епічного ворога.</div>
+              </div>
+            </div>
+          
+            <div class="card-entry ">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u6zf5or" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#4da6ff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#101b29" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u6zf5or)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#4da6ff" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="38.7" cy="6.9" r="1.9" fill="#4da6ff" opacity="0.85"/>
+      <circle cx="25.3" cy="57.1" r="1.9" fill="#4da6ff" opacity="0.85"/>
+      <circle cx="53.7" cy="39.6" r="1.1" fill="#4da6ff" opacity="0.55"/>
+      <g stroke="#4da6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#4da6ff">
+        <path d="M21 15c0 8 5 13 11 13s11-5 11-13"/><polygon points="32,28 41,38 32,49 23,38"/><circle cx="32" cy="38" r="3"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Амулет благочестивого +2 (Amulet of the Devout +2)</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Налаштований ✓ • Рідкісний (Rare) • Амулет</div>
+                <div>+2 до Складності й атак заклинань + 1 додаткове використання Божественного каналу!</div>
+              </div>
+            </div>
+          
+            <div class="card-entry epic-card">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u5cjdos" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#ff4d6d" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#2a0e16" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u5cjdos)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#ff4d6d" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="55.2" cy="20.2" r="1.9" fill="#ff4d6d" opacity="0.85"/>
+      <circle cx="8.8" cy="43.8" r="1.9" fill="#ff4d6d" opacity="0.85"/>
+      <circle cx="52.6" cy="42.2" r="1.1" fill="#ff4d6d" opacity="0.55"/>
+      <g stroke="#ff4d6d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#ff4d6d">
+        <path d="M16 17h13c2 0 3 2 3 4v26c-3-2-10-2-16 0V17zM48 17H35c-2 0-3 2-3 4v26c3-2 10-2 16 0V17z"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Книга піднесених діянь (Book of Exalted Deeds)</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Налаштований ✓ • Артефакт / Реліквія (Artifact / Relic) • Артефакт</div>
+                <div>+2 МУД (до 24), +1 слот Жерця/Паладина і незламне світло доброчесності.</div>
+              </div>
+            </div>
+          
+      </div>
+    
+
+    <!-- СТОРІНКА 5: СТАТБЛОКИ ТА ЛИСТИ ВИКЛИКАНИХ СТВОРІНЬ, КОНСТРУКТІВ І ТИТАНІВ -->
+    
+      <div class="page-break">
+        
+      <div class="ep-corner ep-tl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-tr"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-bl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+      <div class="ep-corner ep-br"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V14l8-8h44" stroke="#3a2408" stroke-width="2.2"/><circle cx="20" cy="20" r="10" stroke="#d97706" stroke-width="1.8"/><path d="M20 7v26M7 20h26" stroke="#3a2408" stroke-width="1.5"/><path d="M12 12l16 16M28 12L12 28" stroke="#d97706" stroke-width="1" opacity="0.7"/></svg></div>
+    
+        <h1 class="page-title">Викликані створіння, Конструкти, Титани та Форми (2)</h1>
+        <div class="cls-divider"><svg viewBox="0 0 360 22" fill="none"><line x1="6" y1="11" x2="158" y2="11" stroke="#7a531d" stroke-width="1.7"/><line x1="202" y1="11" x2="354" y2="11" stroke="#7a531d" stroke-width="1.7"/><circle cx="180" cy="11" r="8" stroke="#d97706" stroke-width="1.8"/><path d="M180 2v18M171 11h18" stroke="#7a531d" stroke-width="1.6"/></svg></div>
+        
+          <div class="summon-card">
+            <div class="summon-hdr">
+              <div class="card-svg" style="width:42px;height:42px;"><svg viewBox="0 0 64 64" fill="none" width="42" height="42" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-udb3mot" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-udb3mot)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="29.3" cy="57.9" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="34.7" cy="6.1" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="16.6" cy="49.1" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M12 24c6-7 14-5 20 4 6-9 14-11 20-4-4 10-11 16-20 19-9-3-16-9-20-19z"/><circle cx="32" cy="18" r="4"/>
+      </g>
+    </svg></div>
+              <div>
+                <div class="card-title" style="font-size:10.5pt;">Небожитель: Коатль / Стовп світла (Conjure Celestial)</div>
+                <div class="card-meta">Середній небожитель [2014] / Небесний стовп [2024] • Джерело: Заклинання Виклик небожителя (Conjure Celestial)</div>
+              </div>
+            </div>
+            <div style="font-size:8.6pt;margin-bottom:4px;">
+              <strong>КБ:</strong> 19 • <strong>ХП:</strong> 97 (13d8 + 39) • <strong>Швидкість:</strong> 30 фт, Політ 90 фт<br/>
+              <strong>Чуття / Захисти:</strong> Справжній зір 120 фт
+            </div>
+            <div class="summon-stats">
+              <div><strong>СИЛ</strong><br/>16 (+3)</div>
+              <div><strong>СПР</strong><br/>20 (+5)</div>
+              <div><strong>СТА</strong><br/>17 (+3)</div>
+              <div><strong>ІНТ</strong><br/>18 (+4)</div>
+              <div><strong>МУД</strong><br/>20 (+5)</div>
+              <div><strong>ХАР</strong><br/>18 (+4)</div>
+            </div>
+            <div style="font-size:8.4pt;">
+              <div>• [2014]: Імунітет до прорицання, телепатія, Щит розуму, безкоштовне Мале відновлення і Благословення.</div><div>• [2024]: Небесний стовп 10×40 фт лікує союзників на 4d12 + 10 або б'є ворогів на 6d12 променистої шкоди (DC 29)!</div>
+              <div style="margin-top:3px;"><strong>Дії:</strong></div>
+              <div>⚔ Укус (Коатль): +8 влучання, 1d6 + 5 колючої + СИЛ/СТА-сейв від отруєння/свідомості.</div>
+            </div>
+          </div>
+        
+          <div class="summon-card">
+            <div class="summon-hdr">
+              <div class="card-svg" style="width:42px;height:42px;"><svg viewBox="0 0 64 64" fill="none" width="42" height="42" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uf4htou" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uf4htou)"/>
+      <circle cx="32" cy="32" r="28" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="56.7" cy="24.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="7.3" cy="40.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="54.7" cy="35.5" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M12 24c6-7 14-5 20 4 6-9 14-11 20-4-4 10-11 16-20 19-9-3-16-9-20-19z"/><circle cx="32" cy="18" r="4"/>
+      </g>
+    </svg></div>
+              <div>
+                <div class="card-title" style="font-size:10.5pt;">Божественний супутник (Divine Companion)</div>
+                <div class="card-meta">Мала божественна сутність • Джерело: Епічне заклинання I рангу: Божественний супутник (Вознесений)</div>
+              </div>
+            </div>
+            <div style="font-size:8.6pt;margin-bottom:4px;">
+              <strong>КБ:</strong> Невразливий (чиста божественна сутність) • <strong>ХП:</strong> Не може бути пораненим або примусово переміщеним • <strong>Швидкість:</strong> Політ 60 фт (супроводжує кастера)<br/>
+              <strong>Чуття / Захисти:</strong> Істинний зір 120 фт, телепатія 1 миля
+            </div>
+            <div class="summon-stats">
+              <div><strong>СИЛ</strong><br/>20 (+5)</div>
+              <div><strong>СПР</strong><br/>20 (+5)</div>
+              <div><strong>СТА</strong><br/>20 (+5)</div>
+              <div><strong>ІНТ</strong><br/>20 (+5)</div>
+              <div><strong>МУД</strong><br/>24 (+7)</div>
+              <div><strong>ХАР</strong><br/>24 (+7)</div>
+            </div>
+            <div style="font-size:8.4pt;">
+              <div>• Маніфестація Вознесеного: підсилює обрану характеристику божественною аурою та підтримує союзників без ризику загибелі.</div>
+              <div style="margin-top:3px;"><strong>Дії:</strong></div>
+              <div>⚔ Святий імпульс: підсилення Божественної іскри або зняття ефекту в радіусі 30 фт (Save DC 29).</div>
+            </div>
+          </div>
+        
+      </div>
+    
+  </div>
+</body>
+</html>

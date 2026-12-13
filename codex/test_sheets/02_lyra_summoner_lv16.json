@@ -1,0 +1,235 @@
+{
+  "name": "Ліра Некрозір (Lyra Stargrave)",
+  "playerName": "Гравець",
+  "alignment": "Хаотично-нейтральний (Chaotic Neutral)",
+  "notes": "Створено за Кодексом Триєдності (без вимог мультикласування, вільна магія BG3).",
+  "targetStartLevel": 16,
+  "tierRuleId": "trinity_2024",
+  "goldMode": "avg",
+  "rolledGoldBonus": 0,
+  "extraGoldGp": 0,
+  "spentGoldGp": 0,
+  "hpGlobalMode": "avg",
+  "initMode": "d20",
+  "raceId": "drow",
+  "backgroundId": "sage",
+  "originFeatId": "magic_initiate_wizard_2024",
+  "extraHumanFeatId": "",
+  "statMethod": "standard",
+  "baseStats": {
+    "str": 8,
+    "dex": 14,
+    "con": 14,
+    "int": 15,
+    "wis": 13,
+    "cha": 8
+  },
+  "originAsiMode": "2_1",
+  "originAsiPlus2": "int",
+  "originAsiPlus1A": "wis",
+  "originAsiPlus1B": "dex",
+  "extraSkills": [
+    "arcana",
+    "nature",
+    "stealth"
+  ],
+  "expertiseSkills": [],
+  "levels": [
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "Школа некромантії (School of Necromancy) [PHB]",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": {
+        "type": "asi",
+        "stat1": "int",
+        "stat2": "int"
+      }
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": {
+        "type": "feat",
+        "featId": "resilient_con",
+        "featStat": "con"
+      }
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "wizard",
+      "edition": "r2014",
+      "hpMode": "avg",
+      "subclass": "",
+      "asiChoice": null
+    },
+    {
+      "classId": "druid",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": ""
+    },
+    {
+      "classId": "druid",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": ""
+    },
+    {
+      "classId": "druid",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "subclass": "Коло зірок (Circle of the Stars) [PHB 2024]"
+    },
+    {
+      "classId": "ranger",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": ""
+    },
+    {
+      "classId": "ranger",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "archery",
+      "subclass": ""
+    },
+    {
+      "classId": "ranger",
+      "edition": "r2024",
+      "hpMode": "avg",
+      "fightingStyle": "",
+      "subclass": "Повелитель звірів (Beast Master) [PHB 2024]"
+    }
+  ],
+  "inventory": [
+    {
+      "uid": "c2-1",
+      "itemType": "armor",
+      "itemId": "half_plate",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    },
+    {
+      "uid": "c2-2",
+      "itemType": "magic",
+      "itemId": "arcane_grimoire_2",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c2-3",
+      "itemType": "magic",
+      "itemId": "winged_boots",
+      "equipped": true,
+      "attuned": true,
+      "fromTier": true
+    },
+    {
+      "uid": "c2-4",
+      "itemType": "magic",
+      "itemId": "horn_of_valhalla",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "c2-5",
+      "itemType": "magic",
+      "itemId": "bag_of_holding",
+      "equipped": false,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "c2-6",
+      "itemType": "magic",
+      "itemId": "clockwork_amulet",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "c2-7",
+      "itemType": "magic",
+      "itemId": "cloak_of_billowing",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": true
+    },
+    {
+      "uid": "c2-8",
+      "itemType": "gear",
+      "itemId": "spellbook",
+      "equipped": true,
+      "attuned": false,
+      "fromTier": false
+    }
+  ],
+  "spellsKnown": [
+    "fire_bolt",
+    "guidance",
+    "find_familiar",
+    "animate_dead",
+    "conjure_animals",
+    "conjure_minor_elementals",
+    "conjure_elemental",
+    "summon_fey",
+    "summon_undead",
+    "counterspell"
+  ],
+  "customSpells": []
+}

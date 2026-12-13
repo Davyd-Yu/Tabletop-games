@@ -1,0 +1,1358 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <title>Лекс Дев'ять Тузів (Lex Nine-Aces) — Епічний лист (Кодекс Триєдності)</title>
+  <style>
+    @page { size: A4; margin: 9.5mm; }
+    * { box-sizing: border-box; }
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      color: #1a0b0e;
+      background-color: #fffafb;
+      background-image: repeating-linear-gradient(-45deg, rgba(159,18,57,0.035) 0 2px, transparent 2px 14px);
+      margin: 0;
+      padding: 0;
+      font-size: 9.6pt;
+      line-height: 1.34;
+    }
+    .sheet-page {
+      max-width: 192mm;
+      margin: 0 auto;
+      position: relative;
+      padding: 12px 14px; border: 2px solid #991b1b; outline: 1px solid #9f1239; outline-offset: 2px; background: #fffafb;
+    }
+    .print-bar {
+      background: linear-gradient(90deg, #160b0f, #4c0519);
+      color: #fda4af;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: sans-serif;
+      margin-bottom: 10px;
+    }
+    .print-bar button {
+      background: #e11d48;
+      color: #fff5f7;
+      border: none;
+      padding: 7px 14px;
+      font-weight: 700;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    @media print { .print-bar { display: none !important; } body { background: #fffafb; } }
+    .ep-corner {
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      pointer-events: none;
+      opacity: 0.88;
+    }
+    .ep-tl { top: 2px; left: 2px; }
+    .ep-tr { top: 2px; right: 2px; transform: scaleX(-1); }
+    .ep-bl { bottom: 2px; left: 2px; transform: scaleY(-1); }
+    .ep-br { bottom: 2px; right: 2px; transform: scale(-1, -1); }
+
+    .hdr {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 12px;
+      border-bottom: 2.5px double #9f1239;
+      padding-bottom: 8px;
+      margin-bottom: 9px;
+      align-items: center;
+      background: linear-gradient(135deg, rgba(159, 18, 57, 0.11), #fff5f6); padding: 10px 12px; border: 1.8px solid #9f1239; clip-path: polygon(0 0, 100% 0, 98% 100%, 2% 100%);
+    }
+    .hdr-crest { width: 90px; height: 90px; }
+    .hdr h1 { margin: 0 0 3px; font-size: 17.5pt; color: #7f1d1d; }
+    .hdr-sub { font-size: 8.8pt; color: #52252c; }
+    .epic-ribbon {
+      display: inline-block;
+      padding: 2px 12px;
+      margin-bottom: 4px;
+      font-size: 7.8pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #991b1b, #9f1239);
+      color: #ffffff;
+      border-radius: 3px;
+      clip-path: polygon(10% 0, 100% 0, 90% 100%, 0 100%);
+    }
+    .epic-title-line {
+      font-style: italic;
+      font-weight: 700;
+      color: #9f1239;
+      font-size: 10pt;
+      margin-bottom: 2px;
+    }
+    .cls-divider {
+      display: flex;
+      justify-content: center;
+      margin: 4px 0 6px;
+    }
+    .cls-divider svg { width: 290px; height: 18px; }
+
+    .epic-power-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      margin-bottom: 8px;
+      padding: 6px 8px;
+      border: 1.5px solid #9f1239;
+      background: linear-gradient(135deg, rgba(159, 18, 57, 0.11), #fdecee);
+      clip-path: polygon(0 0, 100% 0, 98% 100%, 2% 100%);
+    }
+    .ep-box .k { font-size: 7pt; text-transform: uppercase; color: #9f1239; font-weight: 700; }
+    .ep-box .v { font-size: 8.4pt; font-weight: 700; color: #7f1d1d; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-bottom: 8px; }
+    .box {
+      border: 3px double #9f1239;
+      border-radius: 2px;
+      clip-path: polygon(0 0, 100% 0, 98% 100%, 2% 100%);
+      padding: 7px 9px;
+      background: #fff5f6;
+      break-inside: avoid;
+      margin-bottom: 7px;
+    }
+    .box h2 {
+      margin: 0 0 5px;
+      font-size: 9.5pt;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #9f1239;
+      border-bottom: 1px solid #e2b8c0;
+      padding-bottom: 2px;
+    }
+    .stats-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin-bottom: 8px; }
+    .stat-card {
+      border: 3px double #9f1239;
+      border-radius: 2px;
+      clip-path: polygon(0 0, 100% 0, 98% 100%, 2% 100%);
+      text-align: center;
+      padding: 5px 4px;
+      background: #fdecee;
+    }
+    .stat-card .lbl { font-size: 7.8pt; font-weight: 700; color: #9f1239; }
+    .stat-card .mod { font-size: 14.5pt; font-weight: 700; color: #1a0b0e; }
+    .stat-card .scr { font-size: 9pt; color: #7f1d1d; font-weight: 600; }
+    .stat-card .brk { font-size: 6.5pt; color: #52252c; margin-top: 2px; line-height: 1.15; }
+    .combat-strip { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 8px; }
+    .c-pill {
+      border: 3px double #9f1239;
+      border-radius: 2px;
+      padding: 5px;
+      text-align: center;
+      background: #fce7ea;
+    }
+    .c-pill .v { font-size: 12pt; font-weight: 700; color: #7f1d1d; }
+    .c-pill .k { font-size: 7pt; text-transform: uppercase; color: #52252c; }
+    table { width: 100%; border-collapse: collapse; font-size: 8.3pt; }
+    th, td { border: 1px solid #e2b8c0; padding: 3px 5px; text-align: left; vertical-align: top; }
+    th { background: rgba(159, 18, 57, 0.11); font-weight: 700; color: #7f1d1d; }
+    .skills-cols { column-count: 2; column-gap: 10px; font-size: 8.1pt; }
+    .sk-row { display: flex; justify-content: space-between; border-bottom: 1px dotted #e2b8c0; padding: 1px 0; }
+    .page-break {
+      page-break-before: always;
+      padding-top: 4px;
+      position: relative;
+      padding: 12px 14px; border: 2px solid #991b1b; outline: 1px solid #9f1239; outline-offset: 2px; margin-top: 8px;
+    }
+    .page-title {
+      font-size: 12.5pt;
+      color: #7f1d1d;
+      border-bottom: 2px double #9f1239;
+      padding-bottom: 3px;
+      padding: 2px 26px 4px; text-align: center;
+      margin: 0 0 7px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .card-entry {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      border: 1px solid #e2b8c0;
+      border-left: 3.5px solid #9f1239;
+      border-radius: 2px;
+      padding: 5px 8px;
+      margin-bottom: 5px;
+      background: #fff9fa;
+      break-inside: avoid;
+    }
+    .card-entry.epic-card {
+      border-color: #9f1239;
+      background: linear-gradient(135deg, rgba(159, 18, 57, 0.11), #fff9fa);
+    }
+    .card-svg { width: 28px; height: 28px; flex-shrink: 0; }
+    .card-body { flex: 1; font-size: 8.6pt; }
+    .card-title { font-weight: 700; color: #7f1d1d; font-size: 9.2pt; }
+    .card-meta { font-size: 7.7pt; color: #52252c; margin: 1px 0 2px; }
+    .summon-card {
+      border: 3px double #9f1239;
+      border-radius: 2px;
+      padding: 8px 10px;
+      margin-bottom: 8px;
+      background: #fdf0f2;
+      break-inside: avoid;
+    }
+    .summon-hdr {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1.5px solid #e2b8c0;
+      padding-bottom: 5px;
+      margin-bottom: 5px;
+    }
+    .summon-stats {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 4px;
+      text-align: center;
+      margin: 5px 0;
+      font-size: 8.1pt;
+      background: #fce7ea;
+      padding: 4px;
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="print-bar">
+    <span>Тема: Багряна Цитадель (Готичний манускрипт) × Клас: Аферист Реальності / Плут (Клинки тіні та дзеркальні ромби) • Рівень 30</span>
+    <button onclick="window.print()">Друкувати / Зберегти як PDF</button>
+  </div>
+  <div class="sheet-page">
+    
+      <div class="ep-corner ep-tl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+      <div class="ep-corner ep-tr"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+      <div class="ep-corner ep-bl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+      <div class="ep-corner ep-br"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+    
+    <!-- СТОРІНКА 1: ОСНОВНИЙ БОЙОВИЙ ЛИСТ -->
+    <div class="hdr">
+      <div class="hdr-crest"><svg viewBox="0 0 120 120" fill="none" aria-hidden="true">
+      <polygon points="60,2 67,14 78,7 74,20 46,20 42,7 53,14" fill="#fbbf24" opacity="0.9"/><circle cx="60" cy="60" r="57" stroke="#fbbf24" stroke-width="1.3" stroke-dasharray="2 4" opacity="0.8"/>
+      <circle cx="60" cy="60" r="54" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 4" opacity="0.72"/>
+      <polygon points="60,8 105,34 105,86 60,112 15,86 15,34" stroke="#d4af37" stroke-width="1.6" opacity="0.58" transform="rotate(15 60 60)"/>
+      <circle cx="60" cy="60" r="40" fill="rgba(16,13,22,0.88)" stroke="#fbbf24" stroke-width="2.2"/>
+      <g transform="translate(28,28)" stroke="#fbbf24" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+      <div>
+        <div class="epic-ribbon">★ ЕПІЧНА СПАДЩИНА • ФІНАЛЬНИЙ ЯРУС (Рів. 30) ★</div>
+        <h1>Лекс Дев'ять Тузів (Lex Nine-Aces)</h1>
+        <div class="epic-title-line">«Шахрай Викривленої Реальності»</div>
+        <div class="hdr-sub">
+          <strong>Рівень 30/30</strong> • Плут (Rogue) [2014] 17 — Картяр (Cardsharp) [Epic Legacy CC] / Плут (Rogue) [BG3] 3 — Злодій (Thief) / Аферист Реальності (Grifter) [Epic 10]<br/>
+          <strong>Раса/Вид:</strong> Вінторіо — Червоний (Red Vintorio) [Epic Legacy] • <strong>Передісторія:</strong> Шарлатан (Charlatan) • <strong>Світогляд:</strong> Хаотично-добрий (Chaotic Good)<br/>
+          <strong>Триєдність:</strong> Мультиклас без вимог (BG3) • Магія без ліміту за хід • Старт: Рівні 29–30 (Фінальний ярус) • Золото: 305023 зм
+        </div>
+      </div>
+    </div>
+
+    
+      <div class="epic-power-strip">
+        <div class="ep-box">
+          <div class="k">Епічний клас і ресурс</div>
+          <div class="v">Аферист Реальності (Grifter) (10): Прихована атака: 20d6 • Глибокий поріз (≥КБ+10 = ×2/×4!)</div>
+        </div>
+        <div class="ep-box">
+          <div class="k">Епічна магія (I / II / III)</div>
+          <div class="v">Немає Епічних слотів</div>
+        </div>
+        <div class="ep-box">
+          <div class="k">Класове оформлення</div>
+          <div class="v">Аферист Реальності / Плут</div>
+        </div>
+        <div class="ep-box">
+          <div class="k">Стеля характеристик</div>
+          <div class="v">До 30 • Налаштувань: 3/3</div>
+        </div>
+      </div>
+    
+
+    <div class="stats-row">
+      
+          <div class="stat-card">
+            <div class="lbl">СИЛ</div>
+            <div class="mod">-1</div>
+            <div class="scr">8</div>
+            <div class="brk">База 8</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">СПР</div>
+            <div class="mod">+9</div>
+            <div class="scr">28</div>
+            <div class="brk">База 15: +2 Походження (+2), +1 ASI Рів.4, +1 ASI Рів.4, +1 Ельфійська влучність (Elven Accuracy), +1 Епічне ASI Рів.21, +1 Епічне ASI Рів.21, +1 Епічне ASI Рів.23, +1 Епічне ASI Рів.23, +1 Епічне ASI Рів.25, +1 Епічне ASI Рів.25, +1 Епічне ASI Рів.27, +1 Епічне ASI Рів.29</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">СТА</div>
+            <div class="mod">+2</div>
+            <div class="scr">14</div>
+            <div class="brk">База 14</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">ІНТ</div>
+            <div class="mod">+1</div>
+            <div class="scr">12</div>
+            <div class="brk">База 12</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">МУД</div>
+            <div class="mod">+0</div>
+            <div class="scr">10</div>
+            <div class="brk">База 10</div>
+          </div>
+        
+          <div class="stat-card">
+            <div class="lbl">ХАР</div>
+            <div class="mod">+5</div>
+            <div class="scr">20</div>
+            <div class="brk">База 14: +1 Походження (+1), +1 ASI Рів.12, +1 ASI Рів.16, +1 ASI Рів.16, +1 Епічне ASI Рів.27, +1 Епічне ASI Рів.29</div>
+          </div>
+        
+    </div>
+
+    <div class="combat-strip">
+      <div class="c-pill"><div class="v">26</div><div class="k">КБ (Обладунок бааліста (Bhaalist Armour))</div></div>
+      <div class="c-pill"><div class="v">213</div><div class="k">Макс. ХП</div></div>
+      <div class="c-pill"><div class="v">+14</div><div class="k">Ініціатива (d20)</div></div>
+      <div class="c-pill"><div class="v">45 фт</div><div class="k">Швидкість</div></div>
+      <div class="c-pill"><div class="v">+8</div><div class="k">БМ • Атак: 1 • БД: 2</div></div>
+    </div>
+
+    <div class="cls-divider"><svg viewBox="0 0 360 22" fill="none"><path d="M8 11h148l12-7 12 7 12-7 12 7h148" stroke="#991b1b" stroke-width="1.7"/><circle cx="180" cy="11" r="3" fill="#9f1239"/></svg></div>
+
+    <div class="grid-2">
+      <div class="box">
+        <h2>Рятівні кидки (Saving Throws)</h2>
+        <div class="skills-cols">
+          
+            <div class="sk-row">
+              <span>○ Сила (Strength)</span>
+              <strong>-1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Спритність (Dexterity)</span>
+              <strong>+17</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Статура (Constitution)</span>
+              <strong>+10</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Інтелект (Intelligence)</span>
+              <strong>+9</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Мудрість (Wisdom)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Харизма (Charisma)</span>
+              <strong>+5</strong>
+            </div>
+          
+        </div>
+        <h2 style="margin-top:7px;">Навички (Skills)</h2>
+        <div class="skills-cols">
+          
+            <div class="sk-row">
+              <span>● Атлетика (Athletics)</span>
+              <strong>+7</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Акробатика (Acrobatics)</span>
+              <strong>+9</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>◆ Спритність рук (Sleight of Hand)</span>
+              <strong>+25</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Скритність (Stealth)</span>
+              <strong>+9</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Магія (Arcana)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Історія (History)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Розслідування (Investigation)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Природа (Nature)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Релігія (Religion)</span>
+              <strong>+1</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Догляд за тваринами (Animal Handling)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Проникливість (Insight)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Медицина (Medicine)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>● Сприйнятливість (Perception)</span>
+              <strong>+8</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Виживання (Survival)</span>
+              <strong>+0</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>◆ Обман (Deception)</span>
+              <strong>+21</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Залякування (Intimidation)</span>
+              <strong>+5</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>○ Виступ (Performance)</span>
+              <strong>+5</strong>
+            </div>
+          
+            <div class="sk-row">
+              <span>◆ Переконання (Persuasion)</span>
+              <strong>+21</strong>
+            </div>
+          
+        </div>
+      </div>
+
+      <div class="box">
+        <h2>Атаки, Майстерності [2024] та Збройові дії [BG3]</h2>
+        <table>
+          <thead><tr><th>Зброя</th><th>Влуч.</th><th>Шкода</th><th>Властивість</th></tr></thead>
+          <tbody>
+            
+              <tr>
+                <td><strong>Багряне лихо (Crimson Mischief) [BG3]</strong></td>
+                <td>+21</td>
+                <td>1d6+11 Колюча + 1d4 Некротична</td>
+                <td>Кровопролитний удар (Flourish)<br/><span style="font-size:7.4pt;color:#52252c;">Дратівливість (Vex): дає перевагу на ваш наступний кидок атаки по цій цілі.</span></td>
+              </tr>
+            
+              <tr>
+                <td><strong>Беззбройний удар (Unarmed Strike)</strong></td>
+                <td>+9</td>
+                <td>1-1 Дробяча</td>
+                <td>Поштовх / Захоплення (Shove / Grapple)<br/><span style="font-size:7.4pt;color:#52252c;">Захоплення або Поштовх [2024]</span></td>
+              </tr>
+            
+          </tbody>
+        </table>
+        <div style="margin-top:5px;font-size:8.2pt;">
+          <strong>Опори/Імунітети:</strong> Немає<br/>
+          <strong>Володіння:</strong> Легкі обладунки; Проста зброя, ручні арбалети, довгі мечі, рапіри, короткі мечі<br/>
+          <strong>Налаштування (Attunement):</strong> 3/3 • <strong>Прихована атака:</strong> 20d6
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="box">
+      <h2>Прогресія рівнів (1–30) та Нотатки</h2>
+      <div style="font-size:8pt;column-count:3;column-gap:10px;">
+        
+          <div><strong>Рів.1:</strong> Плут (Rogue) [2014] (1)</div>
+        
+          <div><strong>Рів.2:</strong> Плут (Rogue) [2014] (2)</div>
+        
+          <div><strong>Рів.3:</strong> Плут (Rogue) [2014] (3) — Картяр (Cardsharp) [Epic Legacy CC]</div>
+        
+          <div><strong>Рів.4:</strong> Плут (Rogue) [2014] (4)</div>
+        
+          <div><strong>Рів.5:</strong> Плут (Rogue) [2014] (5)</div>
+        
+          <div><strong>Рів.6:</strong> Плут (Rogue) [2014] (6)</div>
+        
+          <div><strong>Рів.7:</strong> Плут (Rogue) [2014] (7)</div>
+        
+          <div><strong>Рів.8:</strong> Плут (Rogue) [2014] (8)</div>
+        
+          <div><strong>Рів.9:</strong> Плут (Rogue) [2014] (9)</div>
+        
+          <div><strong>Рів.10:</strong> Плут (Rogue) [2014] (10)</div>
+        
+          <div><strong>Рів.11:</strong> Плут (Rogue) [2014] (11)</div>
+        
+          <div><strong>Рів.12:</strong> Плут (Rogue) [2014] (12)</div>
+        
+          <div><strong>Рів.13:</strong> Плут (Rogue) [2014] (13)</div>
+        
+          <div><strong>Рів.14:</strong> Плут (Rogue) [2014] (14)</div>
+        
+          <div><strong>Рів.15:</strong> Плут (Rogue) [2014] (15)</div>
+        
+          <div><strong>Рів.16:</strong> Плут (Rogue) [2014] (16)</div>
+        
+          <div><strong>Рів.17:</strong> Плут (Rogue) [2014] (17)</div>
+        
+          <div><strong>Рів.18:</strong> Плут (Rogue) [BG3] (1)</div>
+        
+          <div><strong>Рів.19:</strong> Плут (Rogue) [BG3] (2)</div>
+        
+          <div><strong>Рів.20:</strong> Плут (Rogue) [BG3] (3) — Злодій (Thief)</div>
+        
+          <div><strong>Рів.21:</strong> Аферист Реальності (Grifter) [Epic] (1)</div>
+        
+          <div><strong>Рів.22:</strong> Аферист Реальності (Grifter) [Epic] (2)</div>
+        
+          <div><strong>Рів.23:</strong> Аферист Реальності (Grifter) [Epic] (3)</div>
+        
+          <div><strong>Рів.24:</strong> Аферист Реальності (Grifter) [Epic] (4)</div>
+        
+          <div><strong>Рів.25:</strong> Аферист Реальності (Grifter) [Epic] (5)</div>
+        
+          <div><strong>Рів.26:</strong> Аферист Реальності (Grifter) [Epic] (6)</div>
+        
+          <div><strong>Рів.27:</strong> Аферист Реальності (Grifter) [Epic] (7)</div>
+        
+          <div><strong>Рів.28:</strong> Аферист Реальності (Grifter) [Epic] (8)</div>
+        
+          <div><strong>Рів.29:</strong> Аферист Реальності (Grifter) [Epic] (9)</div>
+        
+          <div><strong>Рів.30:</strong> Аферист Реальності (Grifter) [Epic] (10)</div>
+        
+      </div>
+      <div style="margin-top:5px;font-size:8.2pt;border-top:1px solid #e2b8c0;padding-top:4px;">Рівень 30 Аферист Реальності (Grifter): Картяр [Epic Legacy CC] + Злодій [BG3 3] (2 Бонусні дії + 20d6 Прихована атака + Глибокий поріз ×2/×4).</div>
+    </div>
+
+    <!-- СТОРІНКА 2: ПОВНІ ОПИСИ РАСИ, ПЕРЕДІСТОРІЇ, БАЗОВИХ ТА ЕПІЧНИХ ВМІНЬ, ПІДКЛАСІВ І РИС -->
+    <div class="page-break">
+      
+      <div class="ep-corner ep-tl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+      <div class="ep-corner ep-tr"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+      <div class="ep-corner ep-bl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+      <div class="ep-corner ep-br"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+    
+      <h1 class="page-title">Сторінка умінь: Раса, Класи, Епічні класи (21–30), Підкласи та Риси</h1>
+      <div class="cls-divider"><svg viewBox="0 0 360 22" fill="none"><path d="M8 11h148l12-7 12 7 12-7 12 7h148" stroke="#991b1b" stroke-width="1.7"/><circle cx="180" cy="11" r="3" fill="#9f1239"/></svg></div>
+
+      <div class="card-entry">
+        <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uf8qvu1" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uf8qvu1)"/>
+      <circle cx="32" cy="32" r="28" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="56.9" cy="24.4" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="7.1" cy="39.6" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="31.1" cy="9.0" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M32 17c-8-7-18-3-16 8 2 7 9 9 16 7 7 2 14 0 16-7 2-11-8-15-16-8z"/><path d="M32 32c-6 3-11 9-8 15 3 4 7 1 8-3 1 4 5 7 8 3 3-6-2-12-8-15z"/>
+      </g>
+    </svg></div>
+        <div class="card-body">
+          <div class="card-title">Раса / Вид: Вінторіо — Червоний (Red Vintorio) [Epic Legacy] [Epic Legacy CC]</div>
+          <div class="card-meta">Розмір: Середній • Швидкість: 30 фт • Темний зір: 60 фт</div>
+          <div>• Епічний гуманоїд (Epic Humanoid): вважається Епічною істотою, +2 ХАР (макс. 30 за умовами Епічної раси).<br/>• Подвоєний Бонус майстерності для перевірок Переконання (Persuasion); заміна атак на емоційну дипломатію.<br/>• Червоний Вінторіо: потужний резонуючий бас, опір магічному зачаруванню та формування емоційних зв'язків.</div>
+        </div>
+      </div>
+
+      <div class="card-entry">
+        <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uhdgyu2" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uhdgyu2)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="52.2" cy="48.4" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="11.8" cy="15.6" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="49.0" cy="47.5" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M38 14a16 16 0 1 0 10 26 12 12 0 1 1-10-26z"/>
+      </g>
+    </svg></div>
+        <div class="card-body">
+          <div class="card-title">Передісторія: Шарлатан (Charlatan) [2014 / 2024 / BG3]</div>
+          <div class="card-meta">Навички: Обман (Deception), Спритність рук (Sleight of Hand) • Інструменти: Набір для фальсифікації (Forgery Kit)</div>
+          <div>Майстер афер і маскування. Дає Рису походження: Вправний (Skilled) [2024].</div>
+        </div>
+      </div>
+
+      
+        <div class="card-entry ">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ucin5u3" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ucin5u3)"/>
+      <circle cx="32" cy="32" r="28" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="30.6" cy="58.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="33.4" cy="6.0" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="20.9" cy="11.8" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <circle cx="32" cy="32" r="14"/><path d="M32 14l4 14 14 4-14 4-4 14-4-14-14-4 14-4z"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Риса: Везунчик (Lucky) [2024]</div>
+            <div class="card-meta">Джерело: Риса походження (Origin Feat) • Редакція: 2024</div>
+            <div>Очки удачі = БМ на ДВ: Перевага на свій d20 або Перешкода ворогу.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry ">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u8m2iu4" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#d4af37" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#1f1910" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u8m2iu4)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#d4af37" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#d4af37" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="51.9" cy="48.7" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="12.1" cy="15.3" r="1.9" fill="#d4af37" opacity="0.85"/>
+      <circle cx="31.8" cy="55.0" r="1.1" fill="#d4af37" opacity="0.55"/>
+      <g stroke="#d4af37" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#d4af37">
+        <path d="M17 46L45 18M17 18l28 28M14 40l8 8M42 40l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Риса: Ельфійська влучність (Elven Accuracy)</div>
+            <div class="card-meta">Джерело: Рівень 8 (Плут (Rogue)) • Редакція: 2014 / XGE</div>
+            <div>+1 СПР/ІНТ/МУД/ХАР; при Перевазі на атаках СПР/ІНТ/МУД/ХАР кидає 3-й d20 (супер-перевага!).</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ukgkku5" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ukgkku5)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="21.4" cy="8.2" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="42.6" cy="55.8" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="12.1" cy="20.5" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M38 14a16 16 0 1 0 10 26 12 12 0 1 1-10-26z"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Епічна риса: Танцівник тіней (Shadowdancer)</div>
+            <div class="card-meta">Джерело: Епічний рів. 21 (Аферист Реальності (Grifter)) • Редакція: Epic Legacy CC</div>
+            <div>+15 фт швидкості, телепорт між тінями на 120 фт Бонусною дією та Епічна перевага на Скритність.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u53gyu6" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u53gyu6)"/>
+      <circle cx="32" cy="32" r="28" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="6.3" cy="35.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="57.7" cy="28.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="45.7" cy="50.4" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <circle cx="32" cy="32" r="14"/><path d="M32 14l4 14 14 4-14 4-4 14-4-14-14-4 14-4z"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Епічна риса: Бездоганні інстинкти (Flawless Instincts)</div>
+            <div class="card-meta">Джерело: Епічний рів. 25 (Аферист Реальності (Grifter)) • Редакція: Epic Legacy HH2</div>
+            <div>+1 КБ, +3 Ініціативи, Ухилення (Evasion) від СПР-ефектів та імунітет до засідки.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uiti4u7" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uiti4u7)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="19.4" cy="9.3" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="44.6" cy="54.7" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="45.2" cy="50.9" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <rect x="18" y="18" width="28" height="28" rx="6"/><circle cx="32" cy="32" r="6"/><path d="M32 18v6M32 40v6M18 32h6M40 32h6"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Епічна риса: Легендарні навички (Legendary Skills)</div>
+            <div class="card-meta">Джерело: Епічний рів. 29 (Аферист Реальності (Grifter)) • Редакція: Epic Legacy HH2</div>
+            <div>+2 володіння навичками та +2 Експертності; дозволяє вивчати Епічні навички (Lucid Dreaming, Planar Manipulation, Prognostication).</div>
+          </div>
+        </div>
+      
+
+      
+
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uev12u8" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uev12u8)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="12.1" cy="15.3" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="51.9" cy="48.7" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="47.7" cy="48.8" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Підклас: Картяр (Cardsharp) [Epic Legacy CC]</div>
+            <div class="card-meta">Клас: Плут (Rogue) [2014]</div>
+            <div>Прихована атака (Sneak Attack) 1/хід (працює в чужий хід Реакцією!). Хитра дія на 2-му. Ухилення на 7-му.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u8bahu9" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#2ec4b6" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#0e2221" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u8bahu9)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#2ec4b6" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#2ec4b6" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="10.0" cy="45.8" r="1.9" fill="#2ec4b6" opacity="0.85"/>
+      <circle cx="54.0" cy="18.2" r="1.9" fill="#2ec4b6" opacity="0.85"/>
+      <circle cx="43.3" cy="12.0" r="1.1" fill="#2ec4b6" opacity="0.55"/>
+      <g stroke="#2ec4b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#2ec4b6">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Підклас: Злодій (Thief)</div>
+            <div class="card-meta">Клас: Плут (Rogue) [BG3]</div>
+            <div>Злодій (Thief) 3 (Швидкі руки) дає ДРУГУ Бонусну дію! Убивця (Assassin) 3 оновлює Дію та Бонусну дію при старті бою з засідки.</div>
+          </div>
+        </div>
+      
+
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uerigua" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uerigua)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#fbbf24" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#fbbf24" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="36.5" cy="57.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="27.5" cy="6.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="10.0" cy="25.3" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Епічне продовження підкласу (26 р.): Епічний Картяр (Reality Deckmaster)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) • Для: Картяр (Cardsharp) [Epic Legacy CC] • Джерело: Epic Legacy CC (ст. 19–21)</div>
+            <div>Поєднує кидки карт із Викривленням реальності (Reality Grifting): кожна карта у руці може спрацювати разом із Глибоким порізом.</div>
+          </div>
+        </div>
+      
+
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ukhr3ub" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ukhr3ub)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="8.2" cy="21.4" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="55.8" cy="42.6" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="54.5" cy="27.1" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Експертність (Expertise), Прихована атака (Sneak Attack) та Злодійський жаргон</div>
+            <div class="card-meta">Плут (Rogue) [2014] • Рівень класу 1</div>
+            <div>+1d6..+10d6 шкоди 1/хід при Перевазі або союзнику в 5 фт від цілі.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-udc9guc" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-udc9guc)"/>
+      <circle cx="32" cy="32" r="28" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="9.3" cy="44.6" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="54.7" cy="19.4" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="25.7" cy="9.9" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Хитра дія (Cunning Action)</div>
+            <div class="card-meta">Плут (Rogue) [2014] • Рівень класу 2</div>
+            <div>Ривок (Dash), Відхід (Disengage) або Ховання (Hide) Бонусною дією щоходу!</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u1ga7ud" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u1ga7ud)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="33.8" cy="6.1" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="30.2" cy="57.9" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="37.1" cy="54.4" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Неймовірне ухилення (Uncanny Dodge) та Підступний удар (Cunning Strike) [2024]</div>
+            <div class="card-meta">Плут (Rogue) [2014] • Рівень класу 5</div>
+            <div>Реакцією зменшує шкоду атаки вдвічі; [2024] обмінює d6 Прихованої атаки на Отруєння, Збиття або Відступ.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uaz0nue" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uaz0nue)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#e06d70" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#e06d70" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="18.6" cy="9.7" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="45.4" cy="54.3" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="23.8" cy="10.5" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Ухилення (Evasion)</div>
+            <div class="card-meta">Плут (Rogue) [2014] • Рівень класу 7</div>
+            <div>0 шкоди при успіху СПР-сейву, половина при провалі.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u5bc6uf" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#e06d70" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#241115" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u5bc6uf)"/>
+      <circle cx="32" cy="32" r="28" stroke="#e06d70" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="8.2" cy="42.6" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="55.8" cy="21.4" r="1.9" fill="#e06d70" opacity="0.85"/>
+      <circle cx="9.8" cy="26.1" r="1.1" fill="#e06d70" opacity="0.55"/>
+      <g stroke="#e06d70" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#e06d70">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Надійний талант (Reliable Talent)</div>
+            <div class="card-meta">Плут (Rogue) [2014] • Рівень класу 11</div>
+            <div>[2024 на 7-му!, 2014 на 11-му]: Будь-який кидок d20 &lt; 10 на навичці з володінням стає 10!</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u9dt0ug" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#2ec4b6" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#0e2221" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u9dt0ug)"/>
+      <circle cx="32" cy="32" r="28" stroke="#2ec4b6" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="53.6" cy="46.5" r="1.9" fill="#2ec4b6" opacity="0.85"/>
+      <circle cx="10.4" cy="17.5" r="1.9" fill="#2ec4b6" opacity="0.85"/>
+      <circle cx="9.1" cy="29.6" r="1.1" fill="#2ec4b6" opacity="0.55"/>
+      <g stroke="#2ec4b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#2ec4b6">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Експертність (Expertise), Прихована атака (Sneak Attack) та Злодійський жаргон</div>
+            <div class="card-meta">Плут (Rogue) [BG3] • Рівень класу 1</div>
+            <div>+1d6..+10d6 шкоди 1/хід при Перевазі або союзнику в 5 фт від цілі.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ugjanuh" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#2ec4b6" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#0e2221" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ugjanuh)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#2ec4b6" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="33.8" cy="57.9" r="1.9" fill="#2ec4b6" opacity="0.85"/>
+      <circle cx="30.2" cy="6.1" r="1.9" fill="#2ec4b6" opacity="0.85"/>
+      <circle cx="50.7" cy="18.6" r="1.1" fill="#2ec4b6" opacity="0.55"/>
+      <g stroke="#2ec4b6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#2ec4b6">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">Хитра дія (Cunning Action)</div>
+            <div class="card-meta">Плут (Rogue) [BG3] • Рівень класу 2</div>
+            <div>Ривок (Dash), Відхід (Disengage) або Ховання (Hide) Бонусною дією щоходу!</div>
+          </div>
+        </div>
+      
+
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u8xwdui" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u8xwdui)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="56.1" cy="22.3" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="7.9" cy="41.7" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="54.9" cy="29.9" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[21 р.] Брудний трюк (Cheap Shot)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>Епічні можливості раптових ударів; базова Прихована атака 10d6.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u4mwcuj" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u4mwcuj)"/>
+      <circle cx="32" cy="32" r="28" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="38.3" cy="6.8" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="25.7" cy="57.2" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="44.1" cy="12.4" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[21 р.] Епічне вдосконалення та Риса (21 р.)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>+2 ІРП (ліміт 30), 1 Епічна риса і +1 володіння рятівним кидком.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-uhhgauk" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-uhhgauk)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="13.6" cy="50.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="50.4" cy="13.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="38.5" cy="9.9" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[22 р.] Викривлення реальності (Reality Grifting) та Підступні таланти</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>Прихована атака стрибає до 12d6; відкриває Комбінації Викривлення реальності через навички.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u8tr3ul" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u8tr3ul)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="27.5" cy="6.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="36.5" cy="57.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="54.3" cy="26.4" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[23 р.] Епічне вдосконалення характеристик (23 р.)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>+2 до характеристик (ліміт 30). Прихована атака 13d6.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ukpn2um" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ukpn2um)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="43.8" cy="55.2" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="20.2" cy="8.8" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="53.0" cy="41.5" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[24 р.] Глибокий поріз (Cut Deep)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>Коли кидок атаки перевищує КБ цілі на 10+, атака завдає ПОДВІЙНОЇ шкоди (або ЧЕТВЕРНОЇ при криті!). Прихована атака 14d6.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-udpffun" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-udpffun)"/>
+      <circle cx="32" cy="32" r="28" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="35.2" cy="6.2" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="28.8" cy="57.8" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="14.4" cy="46.8" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[25 р.] Епічне вдосконалення та Риса (25 р.)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>+2 до характеристик (ліміт 30), 1 Епічна риса. Прихована атака 15d6.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u7pmbuo" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u7pmbuo)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="53.6" cy="46.5" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="10.4" cy="17.5" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="46.4" cy="49.9" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[26 р.] Епічний шахрайський архетип (Epic Roguish Archetype)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>26-рівневе вміння підкласу Плута. Прихована атака 16d6.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u4r1mup" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u4r1mup)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="41.3" cy="7.7" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="22.7" cy="56.3" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="27.5" cy="9.4" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[27 р.] Епічне вдосконалення характеристик (27 р.)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>+2 до характеристик (ліміт 30). Прихована атака 17d6.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ujvu7uq" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ujvu7uq)"/>
+      <rect x="8" y="8" width="48" height="48" rx="9" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" transform="rotate(0 32 32)"/>
+      <circle cx="7.3" cy="40.0" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="56.7" cy="24.0" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="37.1" cy="54.4" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[28 р.] Досконалий клинок (Perfect Blade)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>Атаки неможливо відвернути чи зменшити; Прихована атака 18d6.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ug5ezur" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ug5ezur)"/>
+      <circle cx="32" cy="32" r="28" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="58.0" cy="32.0" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="6.0" cy="32.0" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="23.2" cy="53.2" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[29 р.] Епічне вдосконалення та Риса (29 р.)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>+2 до характеристик (ліміт 30), 1 Епічна риса. Прихована атака 19d6.</div>
+          </div>
+        </div>
+      
+        <div class="card-entry epic-card">
+          <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u72z1us" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#281506" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u72z1us)"/>
+      <polygon points="32,4 56,18 56,46 32,60 8,46 8,18" stroke="#fbbf24" stroke-width="1.3" stroke-opacity="0.58"/>
+      <circle cx="46.5" cy="10.4" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="17.5" cy="53.6" r="1.9" fill="#fbbf24" opacity="0.85"/>
+      <circle cx="9.9" cy="38.4" r="1.1" fill="#fbbf24" opacity="0.55"/>
+      <g stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#fbbf24">
+        <path d="M45 13L25 37l-7 12 12-7 21-22-6-7z"/><path d="M21 35l8 8"/>
+      </g>
+    </svg></div>
+          <div class="card-body">
+            <div class="card-title">[30 р.] Недоторканний (Untouchable)</div>
+            <div class="card-meta">Аферист Реальності (Grifter) [Epic Legacy]</div>
+            <div>Прихована атака 20d6 (у комбо з Cut Deep = до 80d6 за критичний удар!).</div>
+          </div>
+        </div>
+      
+    </div>
+
+    <!-- СТОРІНКА 3: ПОВНИЙ ГРИМУАР ЗАКЛИНАНЬ (0–9 КОЛА ТА ЕПІЧНА МАГІЯ I–III РАНГУ) -->
+    
+
+    <!-- СТОРІНКА 4: ПОВНИЙ ОПИС ПРЕДМЕТІВ, РЕЛІКВІЙ ТА ФАНТАСТИЧНИХ МАШИН -->
+    
+      <div class="page-break">
+        
+      <div class="ep-corner ep-tl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+      <div class="ep-corner ep-tr"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+      <div class="ep-corner ep-bl"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+      <div class="ep-corner ep-br"><svg viewBox="0 0 64 64" fill="none"><path d="M6 58V6h52" stroke="#7f1d1d" stroke-width="2.2"/><polygon points="20,10 30,20 20,30 10,20" fill="#9f1239" fill-opacity="0.25" stroke="#9f1239" stroke-width="1.6"/><path d="M26 26l14 14" stroke="#7f1d1d" stroke-width="1.4" stroke-dasharray="3 3"/></svg></div>
+    
+        <h1 class="page-title">Інвентар, Зброя, Обладунки, Магічні предмети та Реліквії (3)</h1>
+        <div class="cls-divider"><svg viewBox="0 0 360 22" fill="none"><path d="M8 11h148l12-7 12 7 12-7 12 7h148" stroke="#991b1b" stroke-width="1.7"/><circle cx="180" cy="11" r="3" fill="#9f1239"/></svg></div>
+        <div class="box">
+          <strong>Золото:</strong> 305023 зм • <strong>Налаштування (Attunement):</strong> 3/3
+        </div>
+        
+            <div class="card-entry epic-card">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u1rbaut" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#ff4d6d" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#2a0e16" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u1rbaut)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#ff4d6d" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#ff4d6d" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="9.0" cy="44.2" r="1.9" fill="#ff4d6d" opacity="0.85"/>
+      <circle cx="55.0" cy="19.8" r="1.9" fill="#ff4d6d" opacity="0.85"/>
+      <circle cx="33.5" cy="9.0" r="1.1" fill="#ff4d6d" opacity="0.55"/>
+      <g stroke="#ff4d6d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#ff4d6d">
+        <path d="M22 46V26a3 3 0 0 1 6 0v8M28 24a3 3 0 0 1 6 0v10M34 25a3 3 0 0 1 6 0v11M40 29a3 3 0 0 1 5 2v15H22"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Розплітач Долі (Unraveler of Fate)</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Налаштований ✓ • Артефакт / Реліквія (Artifact / Relic) • Руки (Рукавиця Порожнечі)</div>
+                <div>Спритність = 28 (якщо вища — зберігається), +2 до влучання, атаки ігнорують Епічний опір і знімають позитивні магічні бафи при влучанні.</div>
+              </div>
+            </div>
+          
+            <div class="card-entry ">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-ukp9luu" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#ff9f1c" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#28190b" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-ukp9luu)"/>
+      <circle cx="32" cy="32" r="28" stroke="#ff9f1c" stroke-width="1.3" stroke-opacity="0.55" stroke-dasharray="6 3"/>
+      <circle cx="48.7" cy="12.1" r="1.9" fill="#ff9f1c" opacity="0.85"/>
+      <circle cx="15.3" cy="51.9" r="1.9" fill="#ff9f1c" opacity="0.85"/>
+      <circle cx="35.2" cy="54.8" r="1.1" fill="#ff9f1c" opacity="0.55"/>
+      <g stroke="#ff9f1c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#ff9f1c">
+        <path d="M42 18L24 36l-4 8 8-4 18-18-4-4z"/><path d="M21 33l8 8"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Багряне лихо (Crimson Mischief) [BG3]</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Налаштований ✓ • Легендарний (Legendary) • Зброя</div>
+                <div>Короткий меч +2: +1d4 некротики та +7 колючої при атаці з Перевагою!</div>
+              </div>
+            </div>
+          
+            <div class="card-entry ">
+              <div class="card-svg"><svg viewBox="0 0 64 64" fill="none" width="28" height="28" aria-hidden="true">
+      <defs>
+        <radialGradient id="g-u8j3guv" cx="50%" cy="50%" r="55%">
+          <stop offset="0%" stop-color="#c77dff" stop-opacity="0.22"/>
+          <stop offset="100%" stop-color="#20132b" stop-opacity="0.92"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29" fill="url(#g-u8j3guv)"/>
+      <polygon points="32,3 61,32 32,61 3,32" stroke="#c77dff" stroke-width="1.2" stroke-opacity="0.55"/><circle cx="32" cy="32" r="23" stroke="#c77dff" stroke-width="1" stroke-opacity="0.35"/>
+      <circle cx="48.7" cy="51.9" r="1.9" fill="#c77dff" opacity="0.85"/>
+      <circle cx="15.3" cy="12.1" r="1.9" fill="#c77dff" opacity="0.85"/>
+      <circle cx="53.8" cy="39.2" r="1.1" fill="#c77dff" opacity="0.55"/>
+      <g stroke="#c77dff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" color="#c77dff">
+        <path d="M20 15l7 4h10l7-4 5 11-6 4v18H21V30l-6-4 5-11z"/>
+      </g>
+    </svg></div>
+              <div class="card-body">
+                <div class="card-title">Обладунок бааліста (Bhaalist Armour) [BG3]</div>
+                <div class="card-meta">Одягнено/Екіпіровано • Налаштований ✓ • Дуже рідкісний (Very Rare) • Обладунок</div>
+                <div>Легка броня 14+СПР, +2 Ініціативи та Аура вбивства (усі вороги в 7 фт ВРАЗЛИВІ до колючої шкоди ×2!).</div>
+              </div>
+            </div>
+          
+      </div>
+    
+
+    <!-- СТОРІНКА 5: СТАТБЛОКИ ТА ЛИСТИ ВИКЛИКАНИХ СТВОРІНЬ, КОНСТРУКТІВ І ТИТАНІВ -->
+    
+  </div>
+</body>
+</html>
