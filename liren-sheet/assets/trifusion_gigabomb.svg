@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg5" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#2d1328"/>
+      <stop offset="65%" stop-color="#120c18"/>
+      <stop offset="100%" stop-color="#07050a"/>
+    </radialGradient>
+    <radialGradient id="core5" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#38e8ff"/>
+      <stop offset="75%" stop-color="#ff4b6e"/>
+      <stop offset="100%" stop-color="#581242" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brass5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7dca1"/>
+      <stop offset="50%" stop-color="#ba8034"/>
+      <stop offset="100%" stop-color="#583711"/>
+    </linearGradient>
+    <filter id="bombGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg5)"/>
+  <!-- Outer Gyroscopic Rings -->
+  <ellipse cx="300" cy="300" rx="205" ry="85" transform="rotate(-25 300 300)" fill="none" stroke="url(#brass5)" stroke-width="8"/>
+  <ellipse cx="300" cy="300" rx="205" ry="85" transform="rotate(25 300 300)" fill="none" stroke="url(#brass5)" stroke-width="8"/>
+  <!-- Sphere Body -->
+  <circle cx="300" cy="300" r="140" fill="#1b1624" stroke="url(#brass5)" stroke-width="12"/>
+  <path d="M160 300 L440 300 M300 160 L300 440" stroke="url(#brass5)" stroke-width="6"/>
+  <!-- Unstable Plutgnomium Core -->
+  <circle cx="300" cy="300" r="78" fill="url(#core5)" filter="url(#bombGlow)"/>
+  <circle cx="300" cy="300" r="56" fill="none" stroke="#ffffff" stroke-opacity="0.7" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <!-- Timer Dial at Top -->
+  <rect x="262" y="128" width="76" height="36" rx="8" fill="#130f18" stroke="url(#brass5)" stroke-width="4"/>
+  <text x="300" y="152" text-anchor="middle" fill="#ff4b6e" font-family="monospace" font-size="18" font-weight="bold">00:03</text>
+  <!-- Rivets -->
+  <circle cx="215" cy="215" r="6" fill="#f7dca1"/><circle cx="385" cy="215" r="6" fill="#f7dca1"/>
+  <circle cx="215" cy="385" r="6" fill="#f7dca1"/><circle cx="385" cy="385" r="6" fill="#f7dca1"/>
+  <text x="300" y="555" text-anchor="middle" fill="#ff4b6e" font-family="Georgia, serif" font-size="20" letter-spacing="2">ТРИФУЗІЙНА ГІГА-БОМБА</text>
+</svg>

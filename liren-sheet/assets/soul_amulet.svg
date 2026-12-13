@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="50%" r="68%">
+      <stop offset="0%" stop-color="#241736"/>
+      <stop offset="65%" stop-color="#110d19"/>
+      <stop offset="100%" stop-color="#07060a"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe79e"/>
+      <stop offset="50%" stop-color="#c89038"/>
+      <stop offset="100%" stop-color="#694213"/>
+    </linearGradient>
+    <filter id="gemGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg2)"/>
+  <!-- Chain -->
+  <path d="M165 30 Q300 185 435 30" fill="none" stroke="url(#gold)" stroke-width="8" stroke-dasharray="12 5"/>
+  <!-- Outer Filigree Ring -->
+  <circle cx="300" cy="315" r="168" fill="#171221" stroke="url(#gold)" stroke-width="14"/>
+  <circle cx="300" cy="315" r="142" fill="none" stroke="#f7dca1" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="300" cy="315" r="110" fill="#100c18" stroke="url(#gold)" stroke-width="7"/>
+  <!-- Central Soul Core -->
+  <polygon points="300,248 352,285 332,350 268,350 248,285" fill="#38e8ff" filter="url(#gemGlow)" opacity="0.85"/>
+  <polygon points="300,268 332,292 320,335 280,335 268,292" fill="#e9fbff" opacity="0.8"/>
+  <!-- Ring of 12 Multicolored Soul Gems -->
+  <g filter="url(#gemGlow)">
+    <circle cx="300" cy="175" r="14" fill="#ff4b6e"/>
+    <circle cx="370" cy="194" r="13" fill="#ff9e3d"/>
+    <circle cx="421" cy="245" r="14" fill="#ffe169"/>
+    <circle cx="440" cy="315" r="14" fill="#44e59b"/>
+    <circle cx="421" cy="385" r="13" fill="#38e8ff"/>
+    <circle cx="370" cy="436" r="14" fill="#5282ff"/>
+    <circle cx="300" cy="455" r="14" fill="#b67cff"/>
+    <circle cx="230" cy="436" r="13" fill="#ff65d8"/>
+    <circle cx="179" cy="385" r="14" fill="#ff5959"/>
+    <circle cx="160" cy="315" r="14" fill="#70f3ff"/>
+    <circle cx="179" cy="245" r="13" fill="#a7ff69"/>
+    <circle cx="230" cy="194" r="14" fill="#ffd269"/>
+  </g>
+  <!-- Inner Micro Gems -->
+  <circle cx="300" cy="215" r="7" fill="#fff"/>
+  <circle cx="388" cy="265" r="7" fill="#38e8ff"/>
+  <circle cx="388" cy="365" r="7" fill="#44e59b"/>
+  <circle cx="300" cy="415" r="7" fill="#b67cff"/>
+  <circle cx="212" cy="365" r="7" fill="#ff4b6e"/>
+  <circle cx="212" cy="265" r="7" fill="#ffe169"/>
+  <text x="300" y="555" text-anchor="middle" fill="#d4a259" font-family="Georgia, serif" font-size="22" letter-spacing="3">РОДИННИЙ АМУЛЕТ ДУШ</text>
+</svg>

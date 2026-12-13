@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <radialGradient id="bg3" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#142336"/>
+      <stop offset="65%" stop-color="#0d111a"/>
+      <stop offset="100%" stop-color="#06070b"/>
+    </radialGradient>
+    <linearGradient id="brass3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fae0a8"/>
+      <stop offset="50%" stop-color="#bf8333"/>
+      <stop offset="100%" stop-color="#5d3b14"/>
+    </linearGradient>
+    <filter id="arcGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg3)"/>
+  <!-- Diagonal Rifle-Staff Silhouette -->
+  <g transform="rotate(-32 300 300)">
+    <!-- Stock & Wand Sheath Arm Mount -->
+    <path d="M55 292 L175 278 L185 325 L75 340 Z" fill="#3a2315" stroke="url(#brass3)" stroke-width="5"/>
+    <!-- Central Staff Core -->
+    <rect x="170" y="282" width="265" height="36" rx="6" fill="#231c2e" stroke="url(#brass3)" stroke-width="5"/>
+    <!-- Glowing Arcane Rail -->
+    <line x1="185" y1="300" x2="465" y2="300" stroke="#38e8ff" stroke-width="6" filter="url(#arcGlow)"/>
+    <!-- Sniper Scope & Lenses -->
+    <rect x="235" y="246" width="110" height="24" rx="6" fill="#181520" stroke="url(#brass3)" stroke-width="4"/>
+    <circle cx="345" cy="258" r="10" fill="#38e8ff" filter="url(#arcGlow)"/>
+    <!-- Wand Sheath Clamps -->
+    <rect x="210" y="274" width="18" height="52" rx="3" fill="url(#brass3)"/>
+    <rect x="330" y="274" width="18" height="52" rx="3" fill="url(#brass3)"/>
+    <!-- Staff of the Magi Crown Head -->
+    <path d="M435 262 C470 245, 515 265, 532 300 C515 335, 470 355, 435 338 Z" fill="none" stroke="url(#brass3)" stroke-width="8"/>
+    <polygon points="468,300 495,274 522,300 495,326" fill="#b67cff" filter="url(#arcGlow)"/>
+    <circle cx="495" cy="300" r="10" fill="#ffffff"/>
+  </g>
+  <text x="300" y="555" text-anchor="middle" fill="#38e8ff" font-family="Georgia, serif" font-size="20" letter-spacing="2">ПОСОХ МАГІВ + ВБУДОВАНИЙ ЖЕЗЛ</text>
+</svg>
