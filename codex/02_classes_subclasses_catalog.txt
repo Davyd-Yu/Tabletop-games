@@ -1,0 +1,601 @@
+================================================================================
+КОДЕКС ТРИЄДНОСТІ: ПОВНИЙ КАТАЛОГ КЛАСІВ ТА ОФІЦІЙНИХ ПІДКЛАСІВ
+D&D 2014 × D&D 2024 (вкл. Eberron 2025/2026 & Forgotten Realms) × BG3 (Patch 8)
+================================================================================
+
+УВАГА: Згідно з Аксіомою 1, кожен клас у кожній з трьох редакцій вважається
+ОКРЕМИМ класом. Нижче наведено всі 13 класів (12 базових + Artificer), ключові
+відмінності між редакціями, правила перехресного мультикласування та ПОВНИЙ
+перелік усіх офіційних підкласів.
+
+--------------------------------------------------------------------------------
+1. ВАРВАР (BARBARIAN) — Хіт-дайс d12 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: 3-й рівень підкласу. Rage працює лише для СИЛ-атак ближнього бою;
+        тримається, лише якщо атакував або отримав шкоду. Brutal Critical (9/13/17).
+[2024]: 3-й рівень підкласу. Weapon Mastery (2). Rage тримається до 10 хвилин
+        Бонусною Дією без атак, дає перевагу на частину навичок (Primal Knowledge).
+        Brutal Strike (9/13/17) замість Brutal Critical (+1d10/+2d10 + ефекти).
+[BG3]:  3-й рівень підкласу. Доступний Throw (кидок ворогів/предметів як атака),
+        синергія з Tavern Brawler [BG3].
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Кількість використань Rage НЕ сумується (береться максимум із прогресій, +1
+  за КВ повертається як у 2024).
+- Різні ефекти Rage різних підкласів (наприклад, Bear Totem [2014] + Berserker
+  Frenzy [BG3]) МОЖУТЬ працювати в одному стані Rage, але базовий бонус шкоди
+  (+2/+3/+4) не подвоюється.
+- Unarmored Defense (10 + СПР + СТА): НЕ стакається з жодним іншим Unarmored Defense.
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (8):
+  1. Path of the Berserker (PHB)
+  2. Path of the Totem Warrior (PHB)
+  3. Path of the Battlerager (SCAG)
+  4. Path of the Ancestral Guardian (XGE)
+  5. Path of the Storm Herald (XGE)
+  6. Path of the Zealot (XGE)
+  7. Path of the Beast (TCE)
+  8. Path of Wild Magic (TCE)
+• D&D 2024 (4):
+  1. Path of the Berserker (PHB 2024 — без виснаження!)
+  2. Path of the Wild Heart (PHB 2024)
+  3. Path of the World Tree (PHB 2024 — новий)
+  4. Path of the Zealot (PHB 2024)
+• Baldur's Gate 3 (4):
+  1. Berserker (Frenzied Strike та Enraged Throw за БД!)
+  2. Wildheart (Beast Hearts + Animal Aspects)
+  3. Wild Magic (рандомні ефекти без негативних)
+  4. Path of the Giant (Patch 8 — збільшення розміру та Elemental Cleaver)
+
+--------------------------------------------------------------------------------
+2. БАРД (BARD) — Кістка здоров'я d8 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: 3-й рівень підкласу. Bardic Inspiration (БД, на 10 хв). Font of Inspiration
+        на 5-му (повернення на КВ). Countercharm = Дія.
+[2024]: 3-й рівень підкласу. Bardic Inspiration тримається 1 ГОДИНУ і можна
+        витратити на кидок ПІСЛЯ провалу (як Реакцію/вільний тригер). Countercharm
+        = Реакція. Magical Secrets (10+) дозволяє брати заклинання зі списків
+        Bard, Cleric, Druid, Wizard!
+[BG3]:  3-й рівень підкласу. Реакція на використання Bardic Inspiration,
+        пришвидшена пісня/відпочинок (Song of Rest = додатковий КВ для групи!).
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Пул Bardic Inspiration спільний (рівний макс. модифікатору ХАР, але не менше
+  1; не подвоюється між Bard [2014], [2024] і [BG3]). Розмір кубика — найвищий
+  серед узятих рівнів Барда.
+- Song of Rest [BG3] (додатковий миттєвий Короткий Відпочинок) зараховується
+  у ліміт 3 КВ/ДВ або працює як бонусний 1/ДВ за рішенням Майстра (рекомендовано
+  1/ДВ понад базовий ліміт 2, тобто всього 3 КВ).
+- Комірки заклинань: Full Caster (1×рівень для кожного Барда).
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (8):
+  1. College of Lore (PHB)
+  2. College of Valor (PHB)
+  3. College of Glamour (XGE)
+  4. College of Swords (XGE)
+  5. College of Whispers (XGE)
+  6. College of Eloquence (TCE)
+  7. College of Creation (TCE)
+  8. College of Spirits (VRGR)
+• D&D 2024 (5):
+  1. College of Dance (PHB 2024 — новий, рукопашний та Unarmored Defense)
+  2. College of Glamour (PHB 2024)
+  3. College of Lore (PHB 2024)
+  4. College of Valor (PHB 2024 — Extra Attack з заміною атаки на cantrip!)
+  5. College of the Moon (Forgotten Realms: Heroes of Faerûn — новий)
+• Baldur's Gate 3 (4):
+  1. College of Lore (Cutting Words як реакція)
+  2. College of Valour (Combat Inspiration)
+  3. College of Swords (Slashing Flourish — 2 атаки по різних або 2 стріли в 1 ціль!)
+  4. College of Glamour (Patch 8 — Mantle of Inspiration & Majesty)
+
+--------------------------------------------------------------------------------
+3. ЖРЕЦЬ (CLERIC) — Кістка здоров'я d8 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 1-му рівні! Channel Divinity 1/2/3 на рівнях 2/6/18.
+[2024]: Підклас на 3-му рівні! На 1-му рівні Divine Order (Protector або
+        Thaumaturge). Channel Divinity 2/3/4 на 2/6/18, 1 заряд повертається на КВ.
+        Divine Intervention (10-й): кастить будь-яке заклинання Cleric <=5 рівня
+        як Дію без комірки і без матеріальних компонентів.
+[BG3]:  Підклас на 1-му рівні. Divine Intervention 1 раз за КАМПАНІЮ (або гру).
+        Особливий канал божественності (напр., Tempest максимізує Electrical/Thunder,
+        синергія з Wet!).
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Cleric [2014] і [BG3] відкривають домен на 1-му рівні, тоді як Cleric [2024] —
+  на 3-му. Це робить 1-рівневі діпи в Cleric [2014]/[BG3] можливими, але
+  Cleric [2024] на 1-му рівні дає Divine Order (важка броня або +МУД до релігії/аркани).
+- Channel Divinity: спільна кількість використань = максимальна з прогресій
+  взятих класів (не сумується). Ефекти доменів (наприклад, Destructive Wrath
+  Tempest [BG3] + Radiance of the Dawn Light [2024]) — окремі витрати цього пулу.
+- Divine Intervention [BG3] — одноразове на всю кампанію (не оновлюється через
+  мультиклас у 2014/2024).
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (14):
+  1. Knowledge Domain (PHB)
+  2. Life Domain (PHB)
+  3. Light Domain (PHB)
+  4. Nature Domain (PHB)
+  5. Tempest Domain (PHB)
+  6. Trickery Domain (PHB)
+  7. War Domain (PHB)
+  8. Death Domain (DMG)
+  9. Arcana Domain (SCAG)
+  10. Forge Domain (XGE)
+  11. Grave Domain (XGE)
+  12. Order Domain (TCE / GGtR)
+  13. Peace Domain (TCE)
+  14. Twilight Domain (TCE)
+• D&D 2024 (5):
+  1. Life Domain (PHB 2024)
+  2. Light Domain (PHB 2024)
+  3. Trickery Domain (PHB 2024)
+  4. War Domain (PHB 2024 — War Priest без концентрації на Shield of Faith!)
+  5. Knowledge Domain (Forgotten Realms: Heroes of Faerûn — оновлений)
+• Baldur's Gate 3 (8):
+  1. Life Domain (Preserve Life)
+  2. Light Domain (Warding Flare & Radiance of the Dawn)
+  3. Trickery Domain (Blessing of the Trickster)
+  4. Knowledge Domain (Knowledge of the Ages)
+  5. Nature Domain (Dampen Elements)
+  6. Tempest Domain (Destructive Wrath + синергія з Wet)
+  7. War Domain (War Priest charges з 1-го рівня)
+  8. Death Domain (Patch 8 — Reaper & Touch of Death)
+
+--------------------------------------------------------------------------------
+4. ДРУЇД (DRUID) — Кістка здоров'я d8 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 2-му рівні. Wild Shape (2/КВ) змінює ХП на ХП звіра (окремий
+        пул!). Заборона металевих обладунків (лорно).
+[2024]: Підклас на 3-му рівні. На 1-му рівні Primal Order (Magician/Warden).
+        Wild Shape (2/3/4 на 2/6/17): персонаж зберігає СВОЇ ХП і отримує
+        Тимчасові ХП = рівень Друїда (або 3×рівень для Moon), можна говорити у
+        формі! Металеві обладунки дозволені.
+[BG3]:  Підклас на 2-му рівні. Wild Shape дає ХП звіра (як 2014), але в багатьох
+        умовах діють Tavern Brawler [BG3] (для беззбройних атак звіра) та Moon
+        Strike/Owlbear.
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Заряди Wild Shape: беруться за максимальним значенням одного з класів
+  Друїда (не подвоюються).
+- При перетворенні форма звіра працює за правилами того Друїда, чию фічу
+  Wild Shape активовано (2014/BG3 — ХП звіра; 2024 — Temp HP + власні ХП).
+  НЕ можна активувати два Wild Shape одночасно.
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (7):
+  1. Circle of the Land (PHB)
+  2. Circle of the Moon (PHB)
+  3. Circle of Dreams (XGE)
+  4. Circle of the Shepherd (XGE)
+  5. Circle of Spores (TCE / GGtR)
+  6. Circle of Stars (TCE)
+  7. Circle of Wildfire (TCE)
+• D&D 2024 (4):
+  1. Circle of the Land (PHB 2024 — спрощені кола, Aid/Misty Step тощо)
+  2. Circle of the Moon (PHB 2024 — AC 13+WIS, Temp HP = 3×lvl)
+  3. Circle of the Sea (PHB 2024 — новий, Wrath of the Sea аура)
+  4. Circle of the Stars (PHB 2024)
+• Baldur's Gate 3 (4):
+  1. Circle of the Land (Natural Recovery)
+  2. Circle of the Moon (Combat Wild Shape, Owlbear, Myrmidons)
+  3. Circle of the Spores (Symbiotic Entity)
+  4. Circle of Stars (Patch 8 — Starry Forms: Archer, Chalice, Dragon)
+
+--------------------------------------------------------------------------------
+5. ВОЇН (FIGHTER) — Кістка здоров'я d10 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 3-му. Action Surge дозволяє ВСЕ, включно з заклинанням!
+        Second Wind 1/КВ. Indomitable — перекидання сейву.
+[2024]: Підклас на 3-му. Weapon Mastery (3–6). Tactical Mind (витрата Second
+        Wind на перевірку навички!). Second Wind 2–4 заряди. Action Surge ПРЯМО
+        ЗАБОРОНЯЄ Magic Action! Indomitable дає бонус = рівень Воїна до перекидання!
+[BG3]:  Підклас на 3-му. Action Surge дає повноцінну Дію (каст заклинань дозволено).
+        Усі зброї мають Weapon Actions.
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Action Surge: Якщо у персонажа є і Fighter [2014]/[BG3] 2, і Fighter [2024] 2,
+  загальна кількість використань Action Surge = 1 за КВ (на 17-му рівні одного з
+  Воїнів — 2 за КВ). Гравець перед використанням оголошує, яку редакцію
+  активує: [2014]/[BG3] (дозволяє Magic Action) або [2024] (забороняє Magic Action).
+  Або простіше: заборонено витрачати два Action Surge в одному ході (за правилами
+  Action Surge, 1 раз за хід).
+- Extra Attack: НЕ стакається! Працює лише найвища з наявних (2 атаки на 5-му,
+  3 атаки на 11-му рівні ОДНОГО Воїна, 4 атаки на 20-му рівні ОДНОГО Воїна).
+- Fighting Style: Однакові стилі (наприклад, Defense +1 AC двічі) НЕ стакаються;
+  різні (Defense + Dueling + Archery) працюють разом.
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (10):
+  1. Battle Master (PHB)
+  2. Champion (PHB)
+  3. Eldritch Knight (PHB)
+  4. Purple Dragon Knight / Banneret (SCAG)
+  5. Arcane Archer (XGE)
+  6. Cavalier (XGE)
+  7. Samurai (XGE)
+  8. Echo Knight (EGtW)
+  9. Psi Warrior (TCE)
+  10. Rune Knight (TCE)
+• D&D 2024 (5):
+  1. Battle Master (PHB 2024)
+  2. Champion (PHB 2024)
+  3. Eldritch Knight (PHB 2024 — War Magic на 7-му замінює 1 атаку на cantrip!)
+  4. Psi Warrior (PHB 2024)
+  5. Purple Dragon Knight (Forgotten Realms: Heroes of Faerûn — оновлений)
+• Baldur's Gate 3 (4):
+  1. Battle Master (Superiority Dice)
+  2. Champion (Крит на 19-20)
+  3. Eldritch Knight (Weapon Bond — повертається після кидка! Топ для Throw)
+  4. Arcane Archer (Patch 8 — магічні стріли + Banishing Arrow)
+
+--------------------------------------------------------------------------------
+6. МОНАХ (MONK) — Кістка здоров'я d8 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 3-му. Martial Arts d4->d10. Ki points (рівень). Patient Defense
+        і Step of the Wind завжди коштують 1 Ki. Stunning Strike без ліміту/хід.
+[2024]: Підклас на 3-му. Martial Arts d6->d12! Focus Points = рівень. Uncanny
+        Metabolism (1/ДВ відновлює всі Focus на ініціативі!). Patient Defense і
+        Step of the Wind безкоштовні без Focus (а за 1 Focus — посилені!).
+        Deflect Attacks (працює і проти ближнього бою!). Stunning Strike 1/хід.
+[BG3]:  Підклас на 3-му. Ki points; Step of the Wind дає безкоштовні стрибки весь
+        хід (в парі з бонусним стрибком BG3 — неймовірна мобільність). Open Hand
+        Manifestations додають 1d4+МУД психічної/променистої/некротичної шкоди,
+        і Tavern Brawler [BG3] подвоює СИЛ до кожної атаки!
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Ki [2014/BG3] та Focus [2024] утворюють ЄДИНИЙ пул духовних очок, розмір
+  якого дорівнює НАЙБІЛЬШОМУ рівню одного з класів Монаха (або сумарний рівень
+  усіх Монахів лише за окремою домовленістю столу, але за замовчуванням — макс.
+  рівень одного класу Монаха, щоб уникнути абузу дублювання). РЕКОМЕНДОВАНО:
+  сумарні рівні Монахів до 20 дають спільний пул = сума рівнів Монаха (адже
+  ресурс лінійний: 1 очко за рівень), але Martial Arts Die береться за найвищим
+  рівнем ОДНОГО класу Монаха, а Extra Attack не стакається!
+- Unarmored Defense: не стакається з іншим Unarmored Defense або з бронею.
+- Stunning Strike [2024] обмежений 1/хід; Stunning Strike [2014]/[BG3] не має
+  цього ліміту, якщо ви атакуєте через ресурси Монаха [2014/BG3].
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (10):
+  1. Way of the Open Hand (PHB)
+  2. Way of Shadow (PHB)
+  3. Way of the Four Elements (PHB)
+  4. Way of the Long Death (SCAG)
+  5. Way of the Sun Soul (SCAG / XGE)
+  6. Way of the Drunken Master (XGE)
+  7. Way of the Kensei (XGE)
+  8. Way of the Astral Self (TCE)
+  9. Way of Mercy (TCE)
+  10. Way of the Ascendant Dragon (FTD)
+• D&D 2024 (4):
+  1. Warrior of Mercy (PHB 2024)
+  2. Warrior of Shadow (PHB 2024)
+  3. Warrior of the Elements (PHB 2024 — дальність 15 фт беззбройно!)
+  4. Warrior of the Open Hand (PHB 2024)
+• Baldur's Gate 3 (4):
+  1. Way of the Open Hand (Wholeness of Body, Resonating Ki, Manifestations)
+  2. Way of Shadow (Shadow Step безкоштовно в тіні!)
+  3. Way of the Four Elements (Fangs of the Fire Snake тощо)
+  4. Way of the Drunken Master (Patch 8 — Intoxicating Strike & сп'яніння)
+
+--------------------------------------------------------------------------------
+7. ПАЛАДИН (PALADIN) — Кістка здоров'я d10 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 3-му. Half-caster (floor(lvl/2)), кастинг з 2-го рівня.
+        Divine Smite без Бонусної Дії на будь-яку кількість атак за хід.
+[2024]: Підклас на 3-му. Half-caster (ceil(lvl/2)), кастинг з 1-го рівня + Weapon
+        Mastery (2)! Lay on Hands — Бонусна Дія. Divine Smite — заклинання
+        (Бонусна Дія, 1/хід, 1/ДВ без слоту). Find Steed безкоштовно 1/ДВ.
+[BG3]:  Підклас з 1-го РІВНЯ! При порушенні клятви переходить в Oathbreaker.
+        Divine Smite працює як вільна реакція при влучанні (можна багато разів
+        за хід). Half-caster (floor(lvl/2)).
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Aura of Protection (6-й рівень): однакове вміння, НЕ стакається (+ХАР раз,
+  а не двічі).
+- Divine Smite: [2014]/[BG3] не витрачають БД; [2024] витрачає БД, але може
+  бити беззбройними/метальними атаками. Не можна накласти два Divine Smite на
+  одну атаку.
+- Комірки: Paladin [2024] рахується як ceil(рівень/2) (1-й рівень = +1 до
+  лічильника заклинача!), тоді як Paladin [2014] і [BG3] = floor(рівень/2).
+- Унікально: Paladin [BG3] дає підклас уже на 1-му рівні!
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (9):
+  1. Oath of Devotion (PHB)
+  2. Oath of the Ancients (PHB)
+  3. Oath of Vengeance (PHB)
+  4. Oathbreaker (DMG)
+  5. Oath of the Crown (SCAG)
+  6. Oath of Conquest (XGE)
+  7. Oath of Redemption (XGE)
+  8. Oath of Glory (TCE / MOoT)
+  9. Oath of the Watchers (TCE)
+• D&D 2024 (5):
+  1. Oath of Devotion (PHB 2024)
+  2. Oath of Glory (PHB 2024)
+  3. Oath of the Ancients (PHB 2024)
+  4. Oath of Vengeance (PHB 2024)
+  5. Oath of the Noble Genies (Forgotten Realms: Heroes of Faerûn — новий)
+• Baldur's Gate 3 (5):
+  1. Oath of the Ancients (Healing Radiance)
+  2. Oath of Devotion (Sacred Weapon)
+  3. Oath of Vengeance (Vow of Enmity — можна на себе для переваги по всіх!)
+  4. Oathbreaker (таємний/альтернативний підкласс за порушення клятви)
+  5. Oath of the Crown (Patch 8 — Righteous Clarity & Spirit Guardians)
+
+--------------------------------------------------------------------------------
+8. СЛІДОПИТ (RANGER) — Кістка здоров'я d10 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 3-му. Half-caster (floor(lvl/2)), кастинг з 2-го. Favored Enemy
+        / Natural Explorer (слабкі базові фічі без опцій Tasha).
+[2024]: Підклас на 3-му. Half-caster (ceil(lvl/2)), кастинг з 1-го + Weapon
+        Mastery (2). Безкоштовні касти Hunter's Mark (2-6/ДВ), Deft Explorer,
+        Expertise, Roving (+10 фт швидкості).
+[BG3]:  Підклас на 3-му. Natural Explorer дає опір стихії (Fire/Cold/Poison) або
+        Find Familiar/Heavy Armor. Gloom Stalker 3 + Assassin [BG3] 3 — класика.
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Ranger [2024] вкладає ceil(рівень/2) у спільні слоти, [2014] і [BG3] — floor(рівень/2).
+- Навичка Expertise від Deft Explorer [2024] та Canny [2014 TCE] не можуть дати
+  подвійний БМ на одну й ту ж навичку двічі (можна обрати різні навички).
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (8):
+  1. Beast Master (PHB)
+  2. Hunter (PHB)
+  3. Gloom Stalker (XGE)
+  4. Horizon Walker (XGE)
+  5. Monster Slayer (XGE)
+  6. Fey Wanderer (TCE)
+  7. Swarmkeeper (TCE)
+  8. Drakewarden (FTD)
+• D&D 2024 (5):
+  1. Beast Master (PHB 2024)
+  2. Fey Wanderer (PHB 2024)
+  3. Gloom Stalker (PHB 2024 — Dread Ambusher оновлений, WIS/ДВ)
+  4. Hunter (PHB 2024)
+  5. Winter Walker (Forgotten Realms: Heroes of Faerûn — новий)
+• Baldur's Gate 3 (4):
+  1. Hunter (Colossus Slayer / Volley / Whirlwind Attack)
+  2. Beast Master (звірі скалюються з рівнем, Ворон/Ведмідь/Павук)
+  3. Gloom Stalker (Dread Ambusher +3 Ініціатива + додаткова атака)
+  4. Swarmkeeper (Patch 8 — Legion of Bees / Cloud of Jellyfish / Flurry of Moths)
+
+--------------------------------------------------------------------------------
+9. ПЛУТ (ROGUE) — Кістка здоров'я d8 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 3-му. Sneak Attack 1/хід (можна Реакцією в чужий хід!).
+        Cunning Action на 2-му. Evasion на 7-му.
+[2024]: Підклас на 3-му. Weapon Mastery (2). Cunning Strike (5-й рівень): обмін
+        кубиків Sneak Attack на отруєння, збиття з ніг (Trip) або вихід (Withdraw)!
+[BG3]:  Підклас на 3-му. Thief 3-го рівня (Fast Hands) дає ДРУГУ БОНУСНУ ДІЮ!
+        Assassin 3 при першому ударі з засідки оновлює Дію і Бонусну Дію при
+        вході в бій!
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Sneak Attack: Якщо персонаж має Rogue [2014], Rogue [2024] та Rogue [BG3],
+  кубики Sneak Attack НЕ складаються на одну атаку, ПРОТЕ можна застосувати
+  один раз за хід найвищу з наявних прогресій — АБО (за правилами таблиці)
+  кожен Rogue-клас має окреме обмеження «1/хід», і якщо в ході є кілька
+  атак (чи реакція), можна активувати різноредакційний Sneak Attack лише
+  один раз на сумарний хід (Правило Ідентичності: ефект Sneak Attack — 1 раз
+  за хід в межах свого ходу, але може спрацювати в чужий хід Реакцією).
+  Якщо використано Rogue [2024] — можна витрачати кубики цього ж Sneak Attack
+  на Cunning Strike.
+- Fast Hands (Thief [BG3] 3): дає +1 Бонусну Дію за хід (разом 2 БД). Це
+  унікальне вміння, і воно працює з усіма іншими класами.
+- Evasion: не стакається.
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (9):
+  1. Arcane Trickster (PHB)
+  2. Assassin (PHB)
+  3. Thief (PHB)
+  4. Mastermind (SCAG / XGE)
+  5. Swashbuckler (SCAG / XGE)
+  6. Inquisitive (XGE)
+  7. Scout (XGE)
+  8. Phantom (TCE)
+  9. Soulknife (TCE)
+• D&D 2024 (5):
+  1. Arcane Trickster (PHB 2024)
+  2. Assassin (PHB 2024)
+  3. Soulknife (PHB 2024)
+  4. Thief (PHB 2024 — використання магічних предметів/сувоїв БД!)
+  5. Scion of the Three (Forgotten Realms: Heroes of Faerûn — новий)
+• Baldur's Gate 3 (4):
+  1. Thief (Fast Hands = +1 Бонусна Дія!)
+  2. Assassin (Assassinate: авто-крит проти здивованих + відновлення дій!)
+  3. Arcane Trickster (Mage Hand Legerdemain)
+  4. Swashbuckler (Patch 8 — Fancy Footwork, Rakish Audacity, Dirty Tricks)
+
+--------------------------------------------------------------------------------
+10. ЧАРОДІЙ (SORCERER) — Кістка здоров'я d6 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 1-му! Metamagic на 3-му. Quickened Spell коштує 2 SP.
+        Twinned Spell дозволяє дублювати одноцільові бафи (напр., Haste на двох!).
+[2024]: Підклас на 3-му! Innate Sorcery (1-й рівень, БД: +1 до DC заклинань і
+        перевага на атаки заклинаннями!). Metamagic на 2-му рівні. Twinned Spell
+        сильно ослаблено (тільки апкаст на додаткову ціль).
+[BG3]:  Підклас на 1-му! Quickened Spell коштує 3 Sorcery Points (через відсутність
+        обмеження на каст за хід!). Twinned Spell працює як у 2014 (можна
+        твінити Haste!). Draconic/Storm синергують з Wet.
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- Sorcery Points (Font of Magic): спільний пул = МАКСИМАЛЬНИЙ рівень одного з
+  класів Sorcerer (або сума рівнів Sorcerer, але оскільки немає жодних обмежень
+  на заклинання за хід, Quickened Spell за замовчуванням коштує 3 SP — як у BG3!
+  Якщо у персонажа взято Sorcerer [2024] + Sorcerer [2014], доступні обидва
+  варіанти Twinned Spell — але на одну дію не можна витратити два Metamagic,
+  крім Empowered/Seeking, які прямо це дозволяють).
+- Вміння Quickened Spell із відсутністю ліміту заклинань за хід дає змогу
+  кастити 2+ повноцінних заклинання на хід, тому вартість Quickened Spell
+  уніфікована до 3 Sorcery Points (баланс BG3) або 2 SP (для чистого [2014]/[2024]
+  без абузу Haste — за вибором Майстра; стандарт Кодексу = 3 SP).
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (8):
+  1. Draconic Bloodline (PHB)
+  2. Wild Magic (PHB)
+  3. Storm Sorcery (SCAG / XGE)
+  4. Divine Soul (XGE)
+  5. Shadow Magic (XGE)
+  6. Aberrant Mind (TCE)
+  7. Clockwork Soul (TCE)
+  8. Lunar Sorcery (Dragonlance: Shadow of the Dragon Queen)
+• D&D 2024 (5):
+  1. Aberrant Sorcery (PHB 2024)
+  2. Clockwork Sorcery (PHB 2024)
+  3. Draconic Sorcery (PHB 2024)
+  4. Wild Magic (PHB 2024 — хаос на кожному 1-20 при Tides of Chaos!)
+  5. Spellfire Sorcery (Forgotten Realms: Heroes of Faerûn — новий)
+• Baldur's Gate 3 (4):
+  1. Draconic Bloodline (+ХАР до елементальної шкоди, 13+СПР без броні)
+  2. Wild Magic (Tides of Chaos & Bend Luck)
+  3. Storm Sorcery (Tempestuous Magic: політ БД після будь-якого заклинання!)
+  4. Shadow Magic (Patch 8 — Eyes of the Dark & Hound of Ill Omen)
+
+--------------------------------------------------------------------------------
+11. ЧАКЛУН (WARLOCK) — Кістка здоров'я d8 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 1-му! Eldritch Invocations з 2-го. Pact Boon (Blade/Chain/Tome)
+        на 3-му. Hexblade [XGE] дає ХАР на атаку зброєю уже на 1-му рівні!
+[2024]: Підклас на 3-му! Eldritch Invocations на 1-му (Pact of the Blade уже на
+        1-му рівні дає ХАР на атаку зброєю!). Pact Boons стали інвокаціями.
+        Magical Cunning (1/ДВ повертає половину Pact слотів за 1 хв).
+[BG3]:  Підклас на 1-му! Pact of the Blade (3-й рівень) дає Extra Attack на 5-му
+        рівні (Deepened Pact), яка у BG3 СКЛАДАЛАСЯ з іншим Extra Attack (до Patch 8
+        тільки в не-Honour режимах, в Honour Mode НЕ складається!). Hexblade (Patch 8)
+        на 1-му рівні!
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- PACT MAGIC: Рівні всіх класів Warlock ([2014] + [2024] + [BG3]) СУМУЮТЬСЯ для
+  визначення кількості та рівня комірок Pact Magic! (Щоб не отримати 6 комірок
+  на Короткий Відпочинок на 6-му рівні персонажа).
+- Покровителі (Patrons), Інвокації (Invocations) та Дари Договору (Pact Boons)
+  отримуються окремо за кожним класом Warlock.
+- Deepened Pact [BG3] Extra Attack підпорядковується Правилу Ідентичності
+  (Аксіома 2): НЕ складається з іншими Extra Attack (як у Honour Mode BG3).
+- Agonizing Blast [2014]/[BG3] (для Eldritch Blast) та [2024] (для будь-якого
+  атакуючого замовляння): НЕ можуть додати ХАР до одного й того самого
+  променя Eldritch Blast двічі!
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (9):
+  1. The Archfey (PHB)
+  2. The Fiend (PHB)
+  3. The Great Old One (PHB)
+  4. The Undying (SCAG)
+  5. The Celestial (XGE)
+  6. The Hexblade (XGE)
+  7. The Fathomless (TCE)
+  8. The Genie (TCE)
+  9. The Undead (VRGR)
+• D&D 2024 (4):
+  1. Archfey Patron (PHB 2024 — безкоштовні Misty Step до ХАР/ДВ!)
+  2. Celestial Patron (PHB 2024)
+  3. Fiend Patron (PHB 2024)
+  4. Great Old One Patron (PHB 2024 — психічний контроль, безшумний каст)
+• Baldur's Gate 3 (4):
+  1. The Fiend (Dark One's Blessing)
+  2. The Great Old One (Mortal Reminder: страх по площі при криті!)
+  3. The Archfey (Fey Presence)
+  4. The Hexblade (Patch 8 — Hex Warrior на 1-му, Accursed Specter)
+
+--------------------------------------------------------------------------------
+12. ЧАРІВНИК (WIZARD) — Кістка здоров'я d6 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Підклас на 2-му. Arcane Recovery 1/ДВ. Копіювання сувоїв у книгу закл.
+[2024]: Підклас на 3-му. Scholar на 2-му (Expertise в одній академічній навичці).
+        Memorize Spell на 5-му (заміна 1 підготовленого закл. на КВ!).
+        Savants шкіл дають 2 безкоштовні заклинання своєї школи при отриманні.
+[BG3]:  Підклас на 2-му. Унікальна здатність: Wizard [BG3] може вчити БУДЬ-ЯКЕ
+        заклинання чарівника з сувою, якщо має загальні комірки того рівня
+        (навіть якщо Wizard [BG3] лише 1-го рівня, а інші рівні в Cleric/Bard!).
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- ВАЖЛИВЕ ОБМЕЖЕННЯ ДЛЯ ЗАПОБІГАННЯ ЕКСПЛОЙТУ WIZARD [BG3] 1:
+  Правило Кодексу: вивчати заклинання зі сувоїв і готувати їх у книзі заклинань
+  Wizard можна лише до такого рівня заклинань, який відповідає ВАШОМУ РІВНЮ
+  ЗДАТНОСТІ ПІДГОТОВКИ ЗАКЛИНАНЬ WIZARD (стандарт D&D 2014/2024). Таким чином,
+  1 рівень Wizard [BG3] НЕ дає доступу до Wish або Chain Lightning лише тому,
+  що у вас 11 рівнів Cleric! (Цей баг BG3 офіційно закрито в Кодексі Триєдності).
+- Arcane Recovery: пул відновлення = ceil(найвищий рівень ОДНОГО класу Wizard / 2).
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (13):
+  1. School of Abjuration (PHB)
+  2. School of Conjuration (PHB)
+  3. School of Divination (PHB)
+  4. School of Enchantment (PHB)
+  5. School of Evocation (PHB)
+  6. School of Illusion (PHB)
+  7. School of Necromancy (PHB)
+  8. School of Transmutation (PHB)
+  9. Bladesinging (SCAG / TCE)
+  10. War Magic (XGE)
+  11. Chronurgy Magic (EGtW)
+  12. Graviturgy Magic (EGtW)
+  13. Order of Scribes (TCE)
+• D&D 2024 (5):
+  1. Abjurer (PHB 2024)
+  2. Diviner (PHB 2024)
+  3. Evoker (PHB 2024 — Potent Cantrip працює на всі кантрипи з сейвом і без!)
+  4. Illusionist (PHB 2024 — Illusory Reality покращено, тихі ілюзії)
+  5. Bladesinger (Forgotten Realms: Heroes of Faerûn — оновлений під 2024)
+• Baldur's Gate 3 (9):
+  1. Abjuration School (Arcane Ward до 2×рівень зарядів — супер-танк!)
+  2. Conjuration School (Create Water 1/КВ, Minor Conjuration)
+  3. Divination School (Portent — відновлення через Prophecy на КВ!)
+  4. Enchantment School (Hypnotic Gaze, Split Enchantment)
+  5. Evocation School (Sculpt Spells + Empowered Evocation)
+  6. Illusion School (Improved Minor Illusion за БД!)
+  7. Necromancy School (Grim Harvest + Undead Thralls)
+  8. Transmutation School (подвійне крафтіння зілля + Transmuter's Stone!)
+  9. Bladesinging (Patch 8 — Bladesong & Climax!)
+
+--------------------------------------------------------------------------------
+13. ВИНАХІДНИК (ARTIFICER) — Кістка здоров'я d8 | Мультиклас: Без вимог (BG3)
+--------------------------------------------------------------------------------
+[2014]: Офіційний у ERW / TCE. Підклас на 3-му. Half-caster із округленням ВГОРУ
+        (ceil(lvl/2)) уже в 2014! Infusions.
+[2024]: Офіційне оновлення в книзі "Eberron: Forge of the Artificer" (2025/2026).
+        Підклас на 3-му, оновлені Plans/Infusions, Weapon Mastery / крафтинг
+        магічних предметів і новий підклас Cartographer.
+[BG3]:  Офіційно ВІДСУТНІЙ у базовому Baldur's Gate 3 (існує лише у модах).
+
+СУМІСНІСТЬ МУЛЬТИКЛАСУ:
+- І Artificer [2014], і Artificer [2024] рахуються як ceil(рівень/2) у спільні
+  комірки заклинань.
+- Ліміт активних Infused Items (Infusions / Plans) береться за найвищим
+  рівнем ОДНОГО класу Artificer (не подвоюється), на кожен предмет можна
+  накласти лише 1 інфузію.
+
+ОФІЦІЙНІ ПІДКЛАСИ:
+• D&D 2014 (4):
+  1. Alchemist (ERW / TCE)
+  2. Armorer (TCE)
+  3. Artillerist (ERW / TCE)
+  4. Battle Smith (ERW / TCE)
+• D&D 2024 — Eberron: Forge of the Artificer (5):
+  1. Alchemist (оновлений 2024)
+  2. Armorer (оновлений 2024 — додано Dreadnaught model)
+  3. Artillerist (оновлений 2024)
+  4. Battle Smith (оновлений 2024)
+  5. Cartographer (новий підклас!)
+• Baldur's Gate 3 (0):
+  Офіційно відсутній у грі.
+
+================================================================================
+ПІДСУМОК ПІДКЛАСІВ У БАЗІ:
+- D&D 2014: 112 офіційних підкласів (13 класів, включно з Artificer і DMG/EGtW/FTD/VRGR/DSotDQ)
+- D&D 2024: 61 офіційний підклас (48 PHB 2024 + 8 Forgotten Realms: Heroes of Faerûn + 5 Eberron: Forge of the Artificer)
+- BG3 (Patch 8): 48 офіційних підкласів (по 4 на кожен із 12 класів, +1 додатковий на Pal/Wiz = 50 разом із Oathbreaker & додатковим домен/школами; уточнення: BG3 має 8 доменів Клерика і 9 шкіл Чарівника = разом 56 підкласів у Patch 8!).
+  Разом: понад 220 редакційних варіантів підкласів для комбінування!
+================================================================================
+КІНЕЦЬ ДОКУМЕНТА 02
+================================================================================

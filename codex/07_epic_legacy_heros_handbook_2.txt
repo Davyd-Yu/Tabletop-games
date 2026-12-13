@@ -1,0 +1,142 @@
+================================================================================
+КОДЕКС ТРИЄДНОСТІ: БАЗА ДАНИХ — EPIC LEGACY: HERO'S HANDBOOK 2
+Джерело: Epic Legacy Hero's Handbook 2 (2CGaming, 319 стор.)
+Формат термінів: Українська назва (English Name)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. БАЗОВІ ПРАВИЛА ЕПІЧНОЇ ГРИ (РІВНІ 21–30)
+--------------------------------------------------------------------------------
+- Яруси гри (Tiers of Epic Play):
+  • 21–25 рівень: Епічний ярус (Epic Tier).
+  • 26–29 рівень: Легендарний ярус (Legendary Tier) — відкриває Епічні вміння підкласів (26 р.) і магію III рангу.
+  • 30 рівень: Фінальний ярус (Finale Tier) — вершина престиж-класу.
+- Ліміт характеристик (Ability Score Cap): Підвищується до **30** завдяки Епічним ІРП (21/23/25/27/29 р.) та Епічним рисам (21/25/29 р., які можна обміняти на +4 або +2/+2 до характеристик).
+- Бонус майстерності (Proficiency Bonus) [21–30]:
+  • Рівні 21–22: **+6**
+  • Рівні 23–26: **+7**
+  • Рівні 27–30: **+8**
+- Рятівні кидки (Saving Throws): Кожен Епічний престиж-клас на 21-му рівні дає володіння **1 додатковим рятівним кидком** на вибір.
+- Градації могутності: Не-Епічний (Non-Epic, 1–20), Епічний (Epic, 21–30), Божественний (Deific, боги і світотворчі ефекти).
+- Епічні типи шкоди:
+  • Арканна (Arcane) — «істинна шкода»: ігнорує будь-який опір, імунітет і зменшення шкоди.
+  • Праведна (Righteous) — злі істоти завжди мають вразливість (×2).
+  • Мерзенна (Vile) — добрі істоти завжди мають вразливість (×2).
+  • Втрата хітів (Losing Hit Points) — оминає опори, імунітети й тригери отримання шкоди.
+- Епічна перевага (Epic Advantage) та Епічна перешкода (Epic Disadvantage): Переважають не-епічні аналоги (Епічна перевага ігнорує звичайну перешкоду).
+- Епічні перевірки характеристик (Epic Ability Checks): Надлюдські подвиги з DC 32–70 (1/КВ або ДВ).
+- Легенда персонажа (Legend): Титул, Епічні амбіції, Епічна репутація, Епічне его (Epic Ego).
+
+--------------------------------------------------------------------------------
+2. ДВАНАДЦЯТЬ ЕПІЧНИХ ПРЕСТИЖ-КЛАСІВ (EPIC PRESTIGE CLASSES, РІВНІ 21–30)
+--------------------------------------------------------------------------------
+1. ВАРВАР -> СПУСТОШУВАЧ (REAVER) [1d12, середнє 7 + СТА]
+   - Ресурс: Злоба (Rancor, до 6 рівнів) та Епічні люті (Epic Rages: 6→8).
+   - 21: Overpowering Strikes (Епічна перевага на атаки СИЛ при Безрозсудній атаці, +2d4 шкоди люті +1d4/рів. Злоби).
+   - 22: Злоба (Rancor) та Подвиги сили (Feats of Strength, DC = 8 + БМ + СИЛ).
+   - 24: Вибухова лють (Explosive Rage — миттєво +3 або +6 Злоби при вході в Лють).
+   - 26: Епічний первісний шлях (Epic Primal Path).
+   - 28: Спалах лютості (Flash of Ferocity).
+   - 30: Безмежна могутність (Infinite Might).
+
+2. БАРД -> ІСТИННОМОВЕЦЬ (TRUESPEAKER) [1d8, середнє 5 + СТА]
+   - Ресурс: Шедеври Істинномовлення (Truespeech Masterpieces, 2→6 відомих) та Ліміт ентропії (Entropy Limit, 20→70 кубиків).
+   - 21: Істинномовлення (Truespeaking), Натхненна істинна мова (Inspired Truespeech), Декламація істинних заклять (Truespell Recitation — не-епічні чари не вважаються магією і не контряться, додаючи 1–4 кубики ентропії).
+   - 22: Лексикон істинної пісні (Truesong Lexicon, 2 шедеври + розцвіт/Flourish).
+   - 24: Гармонізація (Harmonize — зняття БМ кубиків ентропії на КВ).
+   - 26: Епічна колегія барда (Epic Bard College).
+   - 28: Непохитний голос (Unshakable Voice).
+   - 30: Маестро істинної мови (Truespeech Maestro).
+
+3. ЖРЕЦЬ -> ВОЗНЕСЕНИЙ (ASCENDANT) [1d8, середнє 5 + СТА]
+   - Ресурс: Божественна іскра (Divine Spark, 1→5 зарядів/ДВ) та Епічні заклинання (до III рангу).
+   - 21: Діяння віри (Acts of Faith — Мудрість замість характеристики навичок із володінням; доменні закляття ≤4 рівня кастуються як 5-ті).
+   - 22: Божественна іскра (мінімум 10 на d20 для атак/сейвів/навичок із володінням) та Епічне чаклування (Epic Spellcasting, I ранг).
+   - 24: Напівбожественність (Quasi-Deity — II ранг, зняття концентрації ціною додаткового слоту, безсмертя).
+   - 26: Епічний домен (Epic Domain, III ранг).
+   - 28: Напівбог (Demigod, 4 Іскри).
+   - 30: Вознесіння (Ascendancy, 5 Іскор).
+
+4. ДРУЇД -> ПЕРВОРОДНИЙ (PRIMORDIAL) [1d8, середнє 5 + СТА]
+   - Ресурс: Первородні еволюції (Primordial Evolutions, 1→5) та Жива магія (Living Magic — об'єднання комірок до 9-го рівня й Дикий образ за слот до CR рівня слота; форма Деревного титана / Arbor Titan).
+   - 24: Мантія дикої природи (Mantle of the Wild — імунітет до зміни форми, Виснаження та Скам'яніння).
+   - 26: Епічне коло друїда (Epic Druid Circle).
+   - 28: Хранитель земель (Landwarden).
+   - 30: Досконалість природи (Nature's Perfection).
+
+5. ВОЇН -> ДРЕДНОУТ (DREADNOUGHT) [1d10, середнє 6 + СТА]
+   - Ресурс: Бойові стійки (Combat Stances, 2→6) та Епічні удари (Epic Strikes — ×2 / ×3 множники шкоди).
+   - 21: Епічний бойовий стиль (Epic Fighting Style — покращення базових стилів).
+   - 22/24/26/28/30: Бойові стійки + Додаткове тренування (Supplemental Training 1–5).
+   - 24: Невтомний воїн (Tireless Warrior). 26: Епічний бойовий архетип. 28: Незрівнянний ветеран (Peerless Veteran). 30: Легендарний чемпіон (Legendary Champion).
+
+6. МОНАХ -> ПРОСВІТЛЕНИЙ КУЛАК (ENLIGHTENED FIST) [1d8, середнє 5 + СТА]
+   - Ресурси: Бойові мистецтва 1d12 (21–23) → 2d6 (24–26) → 2d8 (27–29) → 2d10 (30); Очки Ци/Фокусу 21→30; Потік сили (Flowing Power: +1 [22р.], +2 [25р.], +3 [28р.] додаткові Бонусні дії за хід по 2 Ци!).
+   - 21: Бойова медитація (Battle Meditation 1/2/3), Епічне чернече тренування.
+   - 22/24/26/28: Уроки Просвітленого Кулака (Lessons 1–4).
+   - 26: Епічна чернеча традиція (Epic Monastic Tradition).
+   - 30: Останній урок (The Final Lesson).
+
+7. ПАЛАДИН -> ХРЕСТОНОСЕЦЬ (CRUSADER) [1d10, середнє 6 + СТА]
+   - Ресурси: Священні дари (Sacred Boons 1–5) та продовження комірок заклинань 6–9 кола (30 р.: `4/3/3/3/2/2/2/1/1`, відкриваються на 21/23/25/27 р.!).
+   - 21: Ревна магія (Zealous Magic). 22/24/26/28/30: Великий хрестовий похід (Grand Crusade) та Священні дари.
+   - 26: Епічна священна клятва (Epic Sacred Oath).
+   - 30: Воля Хрестоносця (Will of the Crusader).
+
+8. СЛІДОПИТ -> НИЩИТЕЛЬ (SLAYER) [1d10, середнє 6 + СТА]
+   - Ресурси: Заклятий ворог (Nemesis — без перешкод і з автотрекінгом) та Кубики нищителя (Slayer Dice d12: генерація 4→12/хід, максимум 8d12→24d12!).
+   - 22: Абсолютний хижак (Ultimate Predator). 24: Легендарний слідопит. 26: Епічний архетип слідопита. 28: Майстер полювання. 30: Грізний нищитель (Dread Slayer).
+
+9. ПЛУТ -> АФЕРИСТ РЕАЛЬНОСТІ (GRIFTER) [1d8, середнє 5 + СТА]
+   - Ресурси: Епічна прихована атака (`10d6` [21 р.] → `12d6` [22 р.] → +1d6/рів. до `20d6` [30 р.]!), Викривлення реальності (Reality Grifting) і Комбінації (Grifting Combos навичками) + Епічні навички (2–5).
+   - 21: Брудний трюк (Cheap Shot). 24: Глибокий поріз (Cut Deep — якщо атака ≥ КБ+10, шкода ×2 або ×4!).
+   - 26: Епічний шахрайський архетип. 28: Досконалий клинок (Perfect Blade). 30: Недоторканний (Untouchable).
+
+10. ЧАРОДІЙ -> АРХОНТ (ARCHON) [1d6, середнє 4 + СТА]
+    - Ресурси: Кров аркани (Arcane Lifeblood — створення комірок 6/7/8 рівня за 9/11/13 SP), Епічні заклинання (`2→10` відомих; слоти I/II/III рангу: `2/-/-` [22р.] → `3/1/-` [24р.] → `3/2/-` [25р.] → `3/2/1` [26–30р.]), Верховенство чародійства (Sorcerous Supremacy 1–5).
+    - 24: Циклічність чар (Spell Cycling). 26: Епічне походження чародія. 28: Магічний реактор (Magic Reactor). 30: Переповнювальна могутність (Power Overwhelming).
+
+11. ЧАКЛУН -> ВОЛОДАР (OVERLORD) [1d8, середнє 5 + СТА]
+    - Ресурси: Епічний дар договору (Epic Pact Boon — включно з *Епічним фамільяром / Epic Familiar*), Примус (Coercion), Обов'язкове покровительство (Obligatory Patronage), Епічні інвокації (Epic Invocations 1–5: *Agent of Chaos, Bathed in Blood, Beguiling Aura, Hellfire and Brimstone, Inviolable*).
+    - 26: Епічний потойбічний покровитель. 28: Прояв влади (Assert Authority). 30: Апотеоз (Apotheosis).
+
+12. ЧАРІВНИК -> АРХІМАГ (ARCHMAGE) [1d6, середнє 4 + СТА]
+    - Ресурси: Злиття аркани (Arcane Fusion 5+1 → 9+5 кола одночасно!), Поділ закляття (Spell Division, 24р.), Таємниці аркани (Arcane Mysteries 2→6), Епічна книга заклять + Епічні слоти I/II/III (`2/-/-` [22р.] → `3/2/1` [26–30р.]).
+    - 26: Епічна магічна традиція. 28: Арканне сяйво розуму (Arcane Brilliance). 30: Верховна магія (Supreme Magic — доступ до 8 Секретних заклять Архімага III рангу).
+
+--------------------------------------------------------------------------------
+3. ЕПІЧНІ РИСИ (38 + 1), ЕПІЧНІ НАВИЧКИ, МОВИ ТА 7 ЛЕГЕНДАРНИХ ПІДКЛАСІВ
+--------------------------------------------------------------------------------
+38 Епічних рис Hero's Handbook 2:
+Alchemaestro (+CC), Arcane Insight, Artifact Affinity (+2 слоти Налаштування), Blinding Speed (+30 фт швидкості й реакція), Boundless Creativity, Cavalry Master, Deadshot, Deathbringer (+кд/крит), Devastating Charger, Divine Aspect, Energy Infusion (+елементальна шкода/опір), Epic Multiclassing, Extraordinary Focus (+1 Концентрація/без втрати), Fists of Fury, Flawless Instincts, Force of Will, Giver of Life, Immortality, Impenetrable Bulwark (+2 КБ та зменшення шкоди), Legendary Skills, Living Armor, Lord of War (+2 СИЛ/СПР до 30 + імунітети), Magical Savant, Master of Ceremonies, Master Tactician, Mighty Magic, Mystic Sage, Paragon (+1 до Бонусу майстерності до +9!), Perfect Health (+3 макс. ХП за рівень і імунітети), Perpetual Athlete, Relentless Warrior, Shadowdancer, Sight Beyond Sight (Істинний зір 60 фт), Spell Lord, Spell Reflection, Spellslinger, Superior Initiative (+БМ і перекид Ініціативи), Talespinner, Versatile Mind.
+
+3 Епічні навички:
+- Свідомі сновидіння (Lucid Dreaming, МУД)
+- Планарна маніпуляція (Planar Manipulation, ІНТ)
+- Прогностування (Prognostication, МУД)
+
+5 Епічних мов: Атарасіл (Atharasil — знімає вербальні компоненти), Мова гріха (Sin Tongue), Сімастай (Symastai), Істинна мова (Truespeech), Вітае (Vitae).
+
+7 Легендарних підкласів (з власними уміннями на 26-му рівні):
+- Варвар: Шлях голосу (Path of the Voice)
+- Жрець: Домен богохульства (Blasphemy Domain)
+- Друїд: Коло симбіозу (Circle of Symbiosis — союзник Стихійний Титан)
+- Воїн: Розум війни (Warmind — телекінез)
+- Монах: Шлях приреченого війні (Way of the Warbound)
+- Чаклун: Голод (The Hunger)
+- Чарівник: Школа церебромантії (School of Cerebromancy)
+
+--------------------------------------------------------------------------------
+4. ЕПІЧНА МАГІЯ (70+ ЗАКЛИНАНЬ), 20 РЕЛІКВІЙ ТА МІФІЧНІ ВОРОГИ
+--------------------------------------------------------------------------------
+- I ранг (30 заклять): *Antimagic Ray, Ashran's Arcane Absorption, Catastrophe, Crescent Cleave, Crown of Vermin, Dimensional Mastery, Enigma Masque, Final Death, Flash Freeze, Genesis, Hungry Fissure, Magic Bullet, Mera's Miraculous Lightning Leap, Mortifying Apparition, Night Terror, Phoenix Pyre, Reverse Magic, Sonic Boom, Spell Sequencer, Translocation, Wall of Dissolution, Wave of Calamity, Well of Infinite Darkness* тощо.
+- II ранг (31 закляття): *Anatomy Augmentation (+10 до характеристики, макс 30!), Arcane Embargo, Army of Darkness, Bioclasm, Bloodbane, Caldera, Congruent Spellward, Crimson Winds of Havoc, Dematerialize, Determinism, Energy Renewal, Force Armor, Immortal Legend, Impenetrable Force Field, Implosion, Impossible Labyrinth, Kinetic Control, Necrotic Cyst, Obsidian Tombs, Planar Eviction, Prismatic Deluge, Puppeteer, Ravenous Gluttony, Seal Fate, Storm of Torment, Temporal Stasis, Torrential Avalanche* тощо.
+- III ранг (24 закляття, вкл. 8 Секретів Архімага): *Apocalypse, Cast Down, Celestial Tempest, Dreamscape, Equinox, Hail of Deadly Blossoms, Legacy of Steel, Luck of Ages, Malevolent Fists of Spite, Miracle, Obliterate, Phenomenal Cosmic Power, Pyroclastic Cannon, Release the Kraken, Silent Scythe of Slaying, Soul Harvest, Sphere of Ultimate Destruction, Transmogrification, True Alchemy* + Секрети (*Blackout, Grand Summons, Knowledge Cascade, Microcosm, Obsolescence, Prismatic Weapon, Ray of Ruination, Wall of Fantabulous Wonderment*).
+
+20 Реліквій (незламні, вимагають 21+ рівень і Унікальне налаштування + мають Недолік/Bane):
+*Aegis of the Eternal (Лати), Brand the Burning Cataclysm (Довгий меч), Calligrapher's Chromatic Spellbrush, Crimson Viol, Deck of Infinite Wonders, Dreamcatcher, Enigma of Nyarlathotep, Forge of Creation, Last Chance, Legacy of Wrath, Lexicon of Legendary Legacies, Mortal Memento (Довгий лук), Nemeton Staff of the Hierophants, Shock and Awe, Sin of the All-Father (Щит), Skull of Zek-Hama, Soul Star, Stormcleaver (Глефа), Timewalker's Timepiece, Unraveler of Fate*.
+
+Міфічні вороги (Mythic 1–11): *The Living Fortune (M1), Painted Harlequin (M1), Starlight Sentinel (M2), Alacreus (M3), Elderbeast (M3), Abaddon & Astaroth (M4), Godless Council (M5), Polaris (M6), Time Weaver (M7), Ultraxus (M8), Yggdrasil (M9), Hastur the King in Yellow (M10), Prismatic Wyrm (M11)*.
+================================================================================
+КІНЕЦЬ ДОКУМЕНТА 07
+================================================================================
